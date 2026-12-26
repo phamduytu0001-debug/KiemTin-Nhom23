@@ -1,0 +1,370 @@
+{
+ "ma": "H-37",
+ "ngay": "2026-12-26",
+ "y_nghia": "Tách loại bằng chứng, nhãn AI và vai trò; đọc lại có điều kiện. Không huấn luyện lại, không đổi ngưỡng.",
+ "ban_kiem": {
+  "truoc": "029a744",
+  "hien_tai": "9dacff9"
+ },
+ "hoi_quy_tren_cau_da_xem": {
+  "ghi_chu": "Các bộ này đã dùng để tìm luật nên không phải số độc lập.",
+  "ca_tu_dong": {
+   "dat": 816,
+   "tong": 816
+  },
+  "cau_296": {
+   "truoc": {
+    "dung": 158,
+    "nguoc": 0,
+    "khong_ket_luan": 138,
+    "du_can_cu": 10
+   },
+   "sau": {
+    "dung": 165,
+    "nguoc": 0,
+    "khong_ket_luan": 131,
+    "du_can_cu": 7
+   },
+   "bay_cau_tang_them": {
+    "nho_doc_lai": 1,
+    "nho_luat_va_than_bai": 6
+   }
+  },
+  "cau_705": {
+   "truoc": {
+    "dung": 224,
+    "sai": 8
+   },
+   "sau": {
+    "dung": 224,
+    "sai": 8
+   },
+   "ghi_chu": "Bước đọc lại được gọi ở 401 lượt, xét 267 đoạn, không đoạn nào đủ điều kiện vì kho báo không lưu tựa thật. Bộ này không kiểm bước đọc lại."
+  },
+  "tin_that_E_42": {
+   "truoc": {
+    "dung": 27,
+    "khong_ket_luan": 14,
+    "nguoc": 1
+   },
+   "sau": {
+    "dung": 28,
+    "khong_ket_luan": 13,
+    "nguoc": 1
+   }
+  },
+  "tin_that_J_34": {
+   "truoc": {
+    "dung": 22,
+    "khong_ket_luan": 12,
+    "nguoc": 0
+   },
+   "sau": {
+    "dung": 22,
+    "khong_ket_luan": 12,
+    "nguoc": 0
+   }
+  },
+  "ghi_chu_E_J": "Chạy lại bằng địa chỉ Tavily đã lưu, trên bản ngay trước năm sửa đổi theo góp ý của Codex."
+ },
+ "thu_phuong_an": {
+  "tap": "296 câu đã xem, chỉ câu chưa kết luận",
+  "doc_lai_khop_0_75": {
+   "them_dung": 5,
+   "them_sai": 0
+  },
+  "doc_lai_khop_0_65": {
+   "them_dung": 9,
+   "them_sai": 2
+  },
+  "ha_nguong_0_8_mot_bao": {
+   "them_dung": 8,
+   "them_sai": 5
+  },
+  "chon": "đọc lại ở mức 0,75",
+  "ha_nguong_0_75_hai_bao": {
+   "them_dung": 3,
+   "them_sai": 0
+  },
+  "ghi_chu": "Thử nhiều phương án trên cùng một bộ đã xem rồi mới chọn, nên số của phương án được chọn có phần lạc quan."
+ },
+ "nghiem_thu_doc_lap": {
+  "nguoi_kiem": "Codex",
+  "khoa_truoc": "sha256 ec8bf0991b0e03c10e4590a2af58bef1a5eabac6b7f2a73d1e0b05b301927a7c",
+  "bo": {
+   "gia_lap": 28,
+   "tin_that": 24
+  },
+  "trang_thai": "FAIL ở f3f7795, CONDITIONAL ở b5dca1a, FAIL ở 12f1c60. Bản 9dacff9 đã sửa các ca đó, chưa kiểm độc lập lại.",
+  "f3f7795": {
+   "gia_lap_28": {
+    "truoc": {
+     "khop": 26,
+     "sai": 1,
+     "bo_ngo": 1
+    },
+    "sau": {
+     "khop": 27,
+     "sai": 1,
+     "bo_ngo": 0
+    }
+   },
+   "tin_that_24": {
+    "truoc": {
+     "dung": 7,
+     "nguoc": 0,
+     "khong_ket_luan": 17
+    },
+    "sau": {
+     "dung": 8,
+     "nguoc": 0,
+     "khong_ket_luan": 16
+    },
+    "ly_do_khong_ket_luan": {
+     "doan_khong_tra_loi": 10,
+     "ai_chua_doc_ra": 6
+    },
+    "so_cau_doc_lai": 0
+   },
+   "loi": [
+    "D03, ca dò thêm: bác bỏ sai có điểm vì so ngày cho việc lặp lại được",
+    "G16: dự thi ủng hộ sai câu nói đăng cai, bản trước cũng sai"
+   ]
+  },
+  "b5dca1a": {
+   "hoi_quy_P0": {
+    "dat": 45,
+    "tong": 45
+   },
+   "gia_lap_28": {
+    "khop_nhan": 28,
+    "khop_moi_truong": 22
+   },
+   "bo_sung_Y": {
+    "dat": 13,
+    "tong": 14
+   },
+   "tin_that_24": {
+    "dung": 8,
+    "nguoc": 0,
+    "khong_ket_luan": 16
+   },
+   "con_loi": "Y05: thông xe trở lại sau sạt lở bị so ngày như việc một lần, mức hạn chế, không có điểm. Đã sửa sau đó."
+  },
+  "12f1c60": {
+   "khoa_truoc": "sha256 vao.json f6b3ab9e341ee7f7",
+   "hoi_quy_P0": {
+    "dat": 45,
+    "tong": 45
+   },
+   "doi_khang_Z": {
+    "khop": 38,
+    "sai": 5,
+    "bo_ngo": 1
+   },
+   "thu_hang_H": {
+    "khop": 7,
+    "sai": 4,
+    "bo_ngo": 3
+   },
+   "tin_that_B_24_khong_tavily": {
+    "dung": 6,
+    "nguoc": 2,
+    "khong_ket_luan": 16
+   },
+   "loi": "Z13 và Z17 bác bỏ sai có điểm vì so nhầm gốc so sánh và nhầm số lũy kế."
+  }
+ },
+ "go_luat_chan_nham": {
+  "ma": "12f1c60",
+  "nguyen_nhan": "24 câu tin thật của Codex chạy lại có Tavily vẫn 8/0/16. Phần lớn câu bỏ ngỏ do luật của hệ thống chặn nhầm.",
+  "cau_moi_24": {
+   "bo": "runtime/nghiem-thu-H37/tu-kiem/bo_cau_n24.json",
+   "khoa_truoc": "sha256 059bc315626f76a9",
+   "nguoi_soan": "Nhóm phát triển, không phải bên độc lập",
+   "ma": "b84cea2",
+   "tavily": 27,
+   "ket_qua": {
+    "dung": 17,
+    "nguoc": 0,
+    "khong_ket_luan": 7
+   }
+  },
+  "cau_da_xem": {
+   "ghi_chu": "Các bộ này đã dùng để tìm luật nên không phải số độc lập. Chấm lại từ trang và điểm mô hình đã lưu.",
+   "T_24_co_tavily": {
+    "truoc": {
+     "dung": 8,
+     "nguoc": 0,
+     "khong_ket_luan": 16
+    },
+    "sau": {
+     "dung": 20,
+     "nguoc": 0,
+     "khong_ket_luan": 4
+    }
+   },
+   "E_J_76": {
+    "truoc": {
+     "dung": 50,
+     "nguoc": 1,
+     "khong_ket_luan": 25
+    },
+    "sau": {
+     "dung": 55,
+     "nguoc": 0,
+     "khong_ket_luan": 21
+    },
+    "ghi_chu": "Trước: 28/1/13 và 22/0/12."
+   },
+   "N_24": {
+    "truoc": {
+     "dung": 17,
+     "nguoc": 0,
+     "khong_ket_luan": 7
+    },
+    "sau": {
+     "dung": 20,
+     "nguoc": 0,
+     "khong_ket_luan": 4
+    }
+   },
+   "cau_296": {
+    "truoc": {
+     "dung": 165,
+     "nguoc": 0,
+     "khong_ket_luan": 131
+    },
+    "sau": {
+     "dung": 166,
+     "nguoc": 0,
+     "khong_ket_luan": 130
+    }
+   },
+   "cau_705": {
+    "truoc": {
+     "dung": 224,
+     "sai": 8
+    },
+    "sau": {
+     "dung": 225,
+     "sai": 8
+    }
+   },
+   "ca_tu_dong": {
+    "dat": 836,
+    "tong": 836
+   }
+  },
+  "loi_tu_gay_va_da_sua": [
+   "Trùng tên hằng RANKED, TERM và hàm other_term làm luật cũ bị đè. Có ca kiểm chặn trùng tên.",
+   "Bản 821c205 thêm một câu sai trên 705 câu vì đoạn không nêu tháng. Đã sửa ở 12f1c60.",
+   "Luật “lần khác” chặn cả “lần đầu”. Đã sửa ở a1e3120."
+  ],
+  "con_lai": [
+   "Tên người hoặc nơi sai mà báo không nhắc tới: Murakami và Nobel 2024, bão Yagi và Đà Nẵng.",
+   "Việc lặp lại được như “hoạt động trở lại” thì khác ngày chưa đủ để bác bỏ."
+  ]
+ },
+ "so_dung_loai_so_lieu": {
+  "ma": "9dacff9",
+  "ca_tu_dong": "Bản 9dacff9 đạt 845/845. Sau khi thư mục V1 mất, 845/846 đạt, một ca trượt vì cần V1.",
+  "bien_the_tu_soan": {
+   "bo": [
+    "runtime/nghiem-thu-H37/tu-kiem/bien_the.json",
+    "runtime/nghiem-thu-H37/tu-kiem/bien_the_2.json"
+   ],
+   "khoa": [
+    "772f8f41e2cf80f3",
+    "c3fbf12639206e90"
+   ],
+   "ban_va_Codex_30": {
+    "khop": 19,
+    "sai": 10,
+    "bo_ngo": 1
+   },
+   "ban_cuoi_50": {
+    "khop": 44,
+    "sai": 1,
+    "bo_ngo": 5
+   },
+   "ghi_chu": "Ca W20 tính là sai theo đáp án khóa trước, nhưng hệ thống bác bỏ bằng số World Bank 7,09%, không dùng đoạn giả lập. Đáp án giữ nguyên."
+  },
+  "ca_Codex_cham_lai": {
+   "Z": {
+    "khop": 44,
+    "tong": 44
+   },
+   "H": {
+    "khop": 14,
+    "tong": 14
+   },
+   "P0": {
+    "khop": 45,
+    "tong": 45
+   },
+   "Y": {
+    "khop": 14,
+    "tong": 14
+   }
+  },
+  "tin_that_B_tavily": {
+   "ma": "9f6078e",
+   "tavily": 26,
+   "so_cau": 23,
+   "ket_qua": {
+    "dung": 13,
+    "nguoc": 0,
+    "khong_ket_luan": 10
+   },
+   "ghi_chu": "Câu B12b không chạy vì chạm mức 943. Bộ này Codex đã chạy không có Tavily trước đó."
+  },
+  "cau_moi_M_24_khong_tavily": {
+   "ma": "07dfee6",
+   "khoa": "sha256 ec210a3cd024d79f",
+   "nguoi_soan": "Nhóm phát triển, không phải bên độc lập",
+   "ket_qua": {
+    "dung": 7,
+    "nguoc": 0,
+    "khong_ket_luan": 17
+   }
+  },
+  "cau_da_xem_cham_lai": {
+   "ma": "9dacff9",
+   "B_23": {
+    "dung": 18,
+    "nguoc": 0,
+    "khong_ket_luan": 5
+   },
+   "M_24": {
+    "dung": 9,
+    "nguoc": 0,
+    "khong_ket_luan": 15
+   },
+   "T_24": {
+    "dung": 20,
+    "nguoc": 0,
+    "khong_ket_luan": 4
+   },
+   "N_24": {
+    "dung": 20,
+    "nguoc": 0,
+    "khong_ket_luan": 4
+   },
+   "E_J_76": {
+    "dung": 55,
+    "nguoc": 0,
+    "khong_ket_luan": 21
+   },
+   "cau_296": {
+    "dung": 167,
+    "nguoc": 0,
+    "khong_ket_luan": 129
+   },
+   "cau_705": {
+    "dung": 225,
+    "sai": 8
+   }
+  }
+ }
+}

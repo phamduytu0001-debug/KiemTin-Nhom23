@@ -1,0 +1,45 @@
+{
+ "analysis": "Năm độ đo, ma trận, khoảng 95% theo nhóm bài và hiệu M09 trừ từng mô hình, 2.000 lần, seed 42",
+ "chosen": "M09",
+ "code_sha256": {
+  "cham_test.py": "83ed4b6bab208815cfda9583c75a3cb83000ad7056a6ded8d03242c9134186db",
+  "phan_tich_h25.py": "2203155103eba343c6462a79637b5f46527617743a4d91beadf2b403c0bb3281",
+  "toan_bo.py": "2b54b20ffe260ff1f8d9977118aa2667c9be9bc922cfd94495a8530fa9a49613"
+ },
+ "decision": "H-28",
+ "packages": {
+  "M01": "c94c8057c50ff5f95919d9e829a7300d070b7c3241891c486d43fa0b851938ca",
+  "M02": "300b58666cdbb17dab0ce1f938bb4219cb6c0c9673288b41f2906b4d34091676",
+  "M03": "db56ca1a8b99771ada5d70edeeffbd204ebc3ea5f7734daad0a5bf9f1d17e911",
+  "M04": "20d6c12e8f4ff23cf1b794d57133b9735f22163669bd37d6e7e2f37c565d8286",
+  "M05": "d5ba185fcea2e727d06c59b88d1bcccb406503b481413c8d07ee6c3046f37962",
+  "M06": "586856aca5e96ffc69e4f781923719521148dac8adc11263b900bacebeb76714",
+  "M07": "212e81883cdf98323400402e382f482f5eef5b600aea3f6b7592741160bcb123",
+  "M08": "8291ad0fdd1a6608a65648c7a333e6a94070008c1eb647968187bb8fc20b3e36",
+  "M09": "c32383ed05be79515a3ca187982a90bbc1c5e2f0dbc039beb829c7bfbe5c0e6f",
+  "M10": "f67443a813d63302e7118cfe1a9fc34c0896a8c154b46258b5e33dad6b5e9921",
+  "M10_H27": "ef6a7d14fcb97e498333f85bae7f21d95cba4a1673db7e0e45aa455b0c05a7c9"
+ },
+ "parent_sha256": "972c28852de3f8be0b58de9daf4e834a26a320566b6e69c862fecd7791c04a6b",
+ "primary": "f1_macro trên các cặp còn lại sau hai bước lọc",
+ "rules": [
+  "Mở một lần. Không học, chỉnh hay chọn lại sau khi thấy điểm",
+  "M09 giữ nguyên dù thứ hạng thay đổi",
+  "M10_H27 là dòng bổ sung",
+  "Giữ và báo mọi kết quả, kể cả thấp hơn dev",
+  "Chỉ đo phân loại cặp có sẵn bằng chứng"
+ ],
+ "screening": [
+  "Loại cặp mà bộ mã hóa M09 hoặc M10 không đọc trọn vẹn, cùng quy tắc H25",
+  "Loại cặp có mệnh đề hoặc bằng chứng gần trùng chữ (cosine 4-gram ký tự từ 0,90) với phần học, hiệu chỉnh hoặc phát triển",
+  "Không xét nhãn hay dự đoán khi loại"
+ ],
+ "secondary": "Cùng độ đo trên mọi cặp mã hóa được, gồm cả cặp gần trùng",
+ "test": {
+  "groups": 209,
+  "labels": "Nhãn ViFactCheck",
+  "rows": 1446,
+  "sha256": "f7da779c601963d25356f6b9507927be38288d718a91c3f60281dec5dbdf76a8"
+ },
+ "version": "H28-TEST-v1"
+}

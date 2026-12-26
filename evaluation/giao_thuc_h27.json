@@ -1,0 +1,43 @@
+{
+ "code_sha256": "33a201305797f00ed5a980e39fdf438e4a6c013c17669c972a7ddf4f036c53e7",
+ "configs": {
+  "A": {
+   "clip": 1.0,
+   "decay": true,
+   "lr": 2e-05,
+   "warmup": 0.1
+  },
+  "B": {
+   "clip": 1.0,
+   "decay": true,
+   "lr": 1e-05,
+   "warmup": 0.1
+  },
+  "GOC": {
+   "clip": null,
+   "decay": false,
+   "lr": 2e-05,
+   "warmup": 0.0
+  }
+ },
+ "dev": "Chấm một lần sau khi học đủ phần học. Giữ kết quả M10 của H25.",
+ "holdout": {
+  "pairs": 467,
+  "source": "Phần học H25, trọn nhóm bài theo thứ tự băm"
+ },
+ "parent": "VF-BAI-BAO-v1",
+ "parent_sha256": "972c28852de3f8be0b58de9daf4e834a26a320566b6e69c862fecd7791c04a6b",
+ "purpose": "Kiểm nguyên nhân M10 sụp ở H25 và có một kết quả XLM-R học được",
+ "rule": "GOC chỉ để kiểm nguyên nhân. Xét A rồi B, lấy cấu hình đầu tiên có f1_macro từ 0.5 sau vòng cuối trên phần tách riêng. Không cấu hình nào đạt thì dừng và báo thất bại.",
+ "selection": "M09 vẫn là mô hình được chọn theo H-25. M10 được thử thêm cấu hình còn M09 thì không, nên kết quả H27 chỉ là bổ sung.",
+ "shared": {
+  "accumulation": 4,
+  "batch": 2,
+  "epochs": 3,
+  "optimizer": "AdamW",
+  "seed": 42,
+  "weight_decay": 0.01
+ },
+ "test": "Không đọc",
+ "version": "H27-XLMR-v1"
+}

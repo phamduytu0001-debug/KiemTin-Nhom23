@@ -1,0 +1,171 @@
+{
+ "ma": "H-31",
+ "giao_thuc": "evaluation/giao_thuc_h31.json",
+ "ban_cu": "98509de",
+ "ban_moi": "d557a28",
+ "ngay": "2026-12-25",
+ "y_nghia": "dung: câu đúng được ủng hộ hoặc câu sai bị bác bỏ. sai_chieu: ngược lại. Câu đúng, sai do nhóm viết hoặc chương trình sửa từ tiêu đề, chưa có người gán nhãn độc lập.",
+ "phep_do": {
+  "tieu_de_doc_moi_bao": {
+   "n": 100,
+   "cu": {
+    "dung": 88,
+    "sai_chieu": 2,
+    "khong_ket_luan": 10,
+    "ung_ho_nham": 2,
+    "bac_bo_nham": 0,
+    "giay_trung_vi": 1.8,
+    "giay_lon_nhat": 6.3
+   },
+   "moi": {
+    "dung": 88,
+    "sai_chieu": 1,
+    "khong_ket_luan": 11,
+    "ung_ho_nham": 1,
+    "bac_bo_nham": 0,
+    "giay_trung_vi": 1.5,
+    "giay_lon_nhat": 8.8
+   }
+  },
+  "tieu_de_cam_bao_goc": {
+   "n": 100,
+   "cu": {
+    "dung": 16,
+    "sai_chieu": 1,
+    "khong_ket_luan": 83,
+    "ung_ho_nham": 0,
+    "bac_bo_nham": 1,
+    "giay_trung_vi": 1.8,
+    "giay_lon_nhat": 6.8
+   },
+   "moi": {
+    "dung": 15,
+    "sai_chieu": 1,
+    "khong_ket_luan": 84,
+    "ung_ho_nham": 1,
+    "bac_bo_nham": 0,
+    "giay_trung_vi": 2.7,
+    "giay_lon_nhat": 21.5
+   }
+  },
+  "tu_viet_don": {
+   "n": 48,
+   "cu": {
+    "dung": 20,
+    "sai_chieu": 7,
+    "khong_ket_luan": 21,
+    "ung_ho_nham": 6,
+    "bac_bo_nham": 1,
+    "giay_trung_vi": 2.9,
+    "giay_lon_nhat": 11.1
+   },
+   "moi": {
+    "dung": 29,
+    "sai_chieu": 2,
+    "khong_ket_luan": 17,
+    "ung_ho_nham": 2,
+    "bac_bo_nham": 0,
+    "giay_trung_vi": 2.9,
+    "giay_lon_nhat": 26.8
+   }
+  },
+  "tu_viet_ghep": {
+   "n": 20,
+   "cu": {
+    "dung": 4,
+    "sai_chieu": 1,
+    "khong_ket_luan": 15,
+    "ung_ho_nham": 1,
+    "bac_bo_nham": 0,
+    "giay_trung_vi": 3.9,
+    "giay_lon_nhat": 6.6
+   },
+   "moi": {
+    "dung": 3,
+    "sai_chieu": 3,
+    "khong_ket_luan": 14,
+    "ung_ho_nham": 1,
+    "bac_bo_nham": 2,
+    "giay_trung_vi": 6.9,
+    "giay_lon_nhat": 15.6
+   }
+  },
+  "phat_trien_705": {
+   "n": 705,
+   "cu": {
+    "dung": 193,
+    "sai": 38,
+    "nguoc_chieu": 27,
+    "ung_ho_dung": 156,
+    "ung_ho": 194,
+    "bac_bo_dung": 37,
+    "bac_bo": 37,
+    "cau_sai_bi_ung_ho": 27,
+    "bang": {
+     "NEI>NEI": 171,
+     "NEI>SUPPORTED": 11,
+     "REFUTED>REFUTED": 37,
+     "SUPPORTED>UNASSESSED": 19,
+     "SUPPORTED>SUPPORTED": 156,
+     "SUPPORTED>NEI": 70,
+     "REFUTED>SUPPORTED": 27,
+     "REFUTED>NEI": 147,
+     "REFUTED>UNASSESSED": 20,
+     "NEI>UNASSESSED": 47
+    }
+   },
+   "moi": {
+    "dung": 227,
+    "sai": 14,
+    "nguoc_chieu": 11,
+    "ung_ho_dung": 144,
+    "ung_ho": 157,
+    "bac_bo_dung": 83,
+    "bac_bo": 84,
+    "cau_sai_bi_ung_ho": 10,
+    "bang": {
+     "NEI>NEI": 179,
+     "REFUTED>REFUTED": 83,
+     "SUPPORTED>UNASSESSED": 19,
+     "SUPPORTED>SUPPORTED": 144,
+     "SUPPORTED>NEI": 81,
+     "REFUTED>SUPPORTED": 10,
+     "REFUTED>NEI": 118,
+     "REFUTED>UNASSESSED": 20,
+     "NEI>UNASSESSED": 47,
+     "NEI>SUPPORTED": 3,
+     "SUPPORTED>REFUTED": 1
+    }
+   }
+  }
+ },
+ "truc_tuyen_cong_don": {
+  "n": 268,
+  "cu": {
+   "dung": 128,
+   "sai_chieu": 11,
+   "khong_ket_luan": 129
+  },
+  "moi": {
+   "dung": 135,
+   "sai_chieu": 7,
+   "khong_ket_luan": 126
+  }
+ },
+ "nhan_ban_moi": {
+  "ket_luan": "Nhận",
+  "ly_do": "Phát triển: sai 38 xuống 14, đúng 193 lên 227. Trực tuyến: sai chiều 11 xuống 7, đúng 128 lên 135.",
+  "kem_di": [
+   "Câu ghép tự viết: đúng 4 xuống 3, sai chiều 1 lên 3. Hai câu đúng bị bác bỏ đều có dạng đội này vô địch, đội kia là á quân.",
+   "Tiêu đề khi cấm báo gốc: đúng 16 xuống 15.",
+   "Tiêu đề khi cấm báo gốc và câu ghép mất thêm thời gian do tìm vòng hai."
+  ]
+ },
+ "chay_lai": "Lượt đầu của bản cũ thiếu mô hình thứ hai vì bản sao mã nằm sau thư mục liên kết. Năm tệp trực tuyến bị loại, lượt 705 câu dừng vì lỗi. Đã sửa kịch bản đo rồi đo lại bản cũ sau bản mới. Bản mới chỉ chạy một lần. Mã sản phẩm không đổi.",
+ "ghi_chu": [
+  "705 câu: bản cũ đo lại được 231 kết luận, 193 đúng, số công bố trước là 232 và 194.",
+  "Bản cũ từng được chọn trên chính 705 câu nên phép so nghiêng về bản cũ.",
+  "Tavily dùng 278 lượt cho mọi lượt chạy, gồm lượt bị loại.",
+  "Không chỉnh luật sau khi đo."
+ ]
+}

@@ -1,0 +1,102 @@
+{
+  "version": "H16-dev-1",
+  "scope": "Câu do nhóm tạo trước khi chạy. Nhận định so với số liệu đã ghim, không phải nhãn người. Không đưa tệp này vào ứng dụng.",
+  "cases": [
+    [
+      "SUPPORTED",
+      "Năm 2024, dân số Việt Nam đạt 100,99 triệu người."
+    ],
+    [
+      "SUPPORTED",
+      "Năm 2022, GDP của Việt Nam tăng 8,54%."
+    ],
+    [
+      "SUPPORTED",
+      "Tỷ lệ lạm phát ở Việt Nam năm 2021 là 1,83%."
+    ],
+    [
+      "SUPPORTED",
+      "Tuổi thọ trung bình của người Việt Nam năm 2023 là 74,59 tuổi."
+    ],
+    [
+      "SUPPORTED",
+      "Năm 2020, GDP danh nghĩa của Việt Nam là 346,6 tỷ USD."
+    ],
+    [
+      "SUPPORTED",
+      "Năm 2019, tỷ lệ dân số thành thị của Việt Nam là 34,62%."
+    ],
+    [
+      "SUPPORTED",
+      "Tốc độ tăng dân số của Việt Nam năm 2024 là 0,63%."
+    ],
+    [
+      "SUPPORTED",
+      "Diện tích đất liền Việt Nam năm 2023 là 313.429 km²."
+    ],
+    [
+      "REFUTED",
+      "Dân số Việt Nam năm 2020 là 102 triệu người."
+    ],
+    [
+      "REFUTED",
+      "Tăng trưởng GDP của Việt Nam năm 2023 đạt 8,1%."
+    ],
+    [
+      "REFUTED",
+      "Lạm phát của Việt Nam năm 2024 là 6,7%."
+    ],
+    [
+      "REFUTED",
+      "Tuổi thọ trung bình tại Việt Nam năm 2020 là 71 tuổi."
+    ],
+    [
+      "REFUTED",
+      "Năm 2024, GDP Việt Nam đạt 580 tỷ USD."
+    ],
+    [
+      "REFUTED",
+      "Tỷ lệ dân số đô thị Việt Nam năm 2022 là 56%."
+    ],
+    [
+      "REFUTED",
+      "Năm 2021, dân số Việt Nam tăng 3,1%."
+    ],
+    [
+      "REFUTED",
+      "Diện tích đất liền của Việt Nam là 400.000 km² vào năm 2022."
+    ],
+    [
+      "UNASSESSED",
+      "Năm 2024, dân số Thái Lan đạt 70 triệu người."
+    ],
+    [
+      "UNASSESSED",
+      "Năm 2024, GDP bình quân đầu người Việt Nam là 4.700 USD."
+    ],
+    [
+      "UNASSESSED",
+      "Tỷ lệ lạm phát của Việt Nam năm 2015 là 0,6%."
+    ],
+    [
+      "UNASSESSED",
+      "Tuổi thọ trung bình của nữ giới ở Việt Nam năm 2021 là 80 tuổi."
+    ],
+    [
+      "UNASSESSED",
+      "Năm 2024, GDP Việt Nam là 476 tỷ đồng."
+    ],
+    [
+      "UNASSESSED",
+      "Tỷ lệ dân số thành thị của Hà Nội năm 2023 là 50%."
+    ],
+    [
+      "UNASSESSED",
+      "Năm 2024, dân số Việt Nam không tăng 0,63%."
+    ],
+    [
+      "UNASSESSED",
+      "Diện tích đất nông nghiệp Việt Nam năm 2023 là 120.000 km²."
+    ]
+  ]
+}

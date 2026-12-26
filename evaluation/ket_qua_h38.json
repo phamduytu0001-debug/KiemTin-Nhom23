@@ -1,0 +1,176 @@
+{
+ "ma": "H-38",
+ "ngay": "2026-12-27",
+ "y_nghia": "Thêm trang chính thức vào chỉ mục, xét loại A theo thẩm quyền công bố, nhận hai bài viết riêng, so thẳng số thống kê. Không huấn luyện lại, không đổi ngưỡng.",
+ "ban_kiem": {
+  "truoc": "9dacff9",
+  "lan_dau_W": "d1242e1",
+  "hien_tai": "3711b88"
+ },
+ "chi_muc": {
+  "truoc": {
+   "dia_chi": 1784474,
+   "trang": 8
+  },
+  "sau": {
+   "dia_chi": 2750452,
+   "trang": 20
+  }
+ },
+ "hoi_quy_tren_cau_da_xem": {
+  "ghi_chu": "Các bộ này đã dùng để tìm luật nên không phải số độc lập.",
+  "ca_tu_dong": {
+   "dat": 953,
+   "tong": 954,
+   "khong_chay_duoc": "tests/test_cham_test_h28.py::test_opening_needs_the_locked_protocol_and_happens_once, cần thư mục V1"
+  },
+  "T24": {
+   "dung": 20,
+   "nguoc": 0,
+   "khong_ket_luan": 4
+  },
+  "N24": {
+   "dung": 20,
+   "nguoc": 0,
+   "khong_ket_luan": 4
+  },
+  "EJ76": {
+   "dung": 56,
+   "nguoc": 0,
+   "khong_ket_luan": 20
+  },
+  "cau_296": {
+   "dung": 167,
+   "nguoc": 0,
+   "khong_ket_luan": 129
+  },
+  "du_can_cu_tren_ket_luan_dung": {
+   "bo": "T24, N24, EJ76, 296 câu",
+   "truoc": "14/262",
+   "sau": "120/263"
+  },
+  "cau_705": "NOT_RUN, phép đo cần thư mục V1",
+  "ban": "3711b88"
+ },
+ "cau_moi_khoa_truoc": {
+  "dieu_kien": "Nhóm tự soạn, khóa đáp án trước, Tavily tắt. Câu W lấy sự kiện từ bài có trong chỉ mục nên thuận lợi hơn thực tế.",
+  "V24": {
+   "tep": "runtime/nghiem-thu-H38/bo_cau_v24.json",
+   "sha256": "aa84cd4ca8a13af9",
+   "ban": "bản đang làm, trước d1242e1",
+   "dung": 10,
+   "nguoc": 0,
+   "khong_ket_luan": 14,
+   "du_can_cu": 2
+  },
+  "W24": {
+   "tep": "runtime/nghiem-thu-H38/bo_cau_w24.json",
+   "sha256": "17ee9d0654731cd5",
+   "ban": "d1242e1",
+   "dung": 10,
+   "nguoc": 0,
+   "khong_ket_luan": 14,
+   "du_can_cu": 5,
+   "loai_A": 4
+  }
+ },
+ "chay_lai_sau_sua_18ae282": {
+  "ghi_chu": "Đã xem kết quả, chỉ là hồi quy.",
+  "V24": {
+   "dung": 14,
+   "nguoc": 0,
+   "khong_ket_luan": 10,
+   "du_can_cu": 9,
+   "loai_A": 6
+  },
+  "W24": {
+   "dung": 14,
+   "nguoc": 0,
+   "khong_ket_luan": 10,
+   "du_can_cu": 8,
+   "loai_A": 6
+  }
+ },
+ "cung_luat_voi_tam_bao_cu": {
+  "ghi_chu": "Chỉ mục và cách xét nguồn trước H-38, các luật khác như bản 18ae282.",
+  "V24": {
+   "dung": 12,
+   "nguoc": 0,
+   "khong_ket_luan": 12,
+   "du_can_cu": 0
+  },
+  "W24": {
+   "dung": 9,
+   "nguoc": 0,
+   "khong_ket_luan": 15,
+   "du_can_cu": 0
+  }
+ },
+ "kiem_doc_lap": {
+  "ghi_chu": "Agent kiểm thử soạn câu và khóa đáp án trước, Tavily tắt, hồ sơ ở runtime/nghiem-thu-H38/doc-lap/. Hai lượt đầu đề xuất FAIL, lượt ba PASS trong phạm vi bộ câu.",
+  "lan_1": {
+   "ban": "18ae282",
+   "sha256": "fea978cffe328a53",
+   "cau": 28,
+   "dung": 17,
+   "nguoc": 1,
+   "khong_ket_luan": 10,
+   "du_can_cu": 10,
+   "cau_khong_the_kiem_de_ngo_dung": 2
+  },
+  "lan_2": {
+   "ban": "d2d1b63",
+   "sha256": "55337d2e5598fc1d",
+   "menh_de": 22,
+   "dung": 14,
+   "nguoc": 2,
+   "khong_ket_luan": 6,
+   "du_can_cu": 11
+  },
+  "lan_3": {
+   "ban": "3711b88",
+   "sha256": "db750e6b05e1c00c",
+   "menh_de": 30,
+   "dung": 16,
+   "nguoc": 0,
+   "khong_ket_luan": 14,
+   "du_can_cu": 3,
+   "menh_de_khong_the_kiem_de_ngo_dung": 2,
+   "can_tren_95_ty_le_nguoc_trong_ket_luan": 0.171
+  }
+ },
+ "chay_lai_ban_cuoi_3711b88": {
+  "ghi_chu": "Câu đã xem, chỉ là hồi quy. Lượt đo lần_1 và lần_2 chạy trước khi thêm phần thử lại khi rớt mạng, luật không đổi.",
+  "lan_1": {
+   "dung": 18,
+   "nguoc": 0,
+   "khong_ket_luan": 10
+  },
+  "lan_2": {
+   "dung": 16,
+   "nguoc": 0,
+   "khong_ket_luan": 6,
+   "du_can_cu": 12
+  },
+  "V24": {
+   "dung": 14,
+   "nguoc": 0,
+   "khong_ket_luan": 10,
+   "du_can_cu": 9
+  },
+  "W24": {
+   "dung": 14,
+   "nguoc": 0,
+   "khong_ket_luan": 10,
+   "du_can_cu": 8
+  },
+  "trang_gia_lap": {
+   "doc_lap_1": "22/22",
+   "doc_lap_2": "12/12"
+  },
+  "ca_ham": {
+   "doc_lap_1": "56/59",
+   "doc_lap_2": "38/41"
+  }
+ }
+}

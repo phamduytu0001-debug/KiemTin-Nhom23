@@ -1,0 +1,9 @@
+{
+ "name": "mDeBERTa học đoạn tự tìm",
+ "base": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+ "sha256": "77e8a4bdac7ce95069699d77ff856a82625d7364f755af6bd1e1c92540b18d92",
+ "temperature": 1.55,
+ "temperature_m09": 1.9,
+ "calibration": "360 câu hiệu chỉnh H25, 705 cặp gồm bằng chứng gốc và đoạn tự tìm",
+ "decision": "H-31"
+}

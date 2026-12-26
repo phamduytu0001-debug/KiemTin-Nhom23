@@ -1,0 +1,93 @@
+{
+ "ma": "H-30",
+ "khoa": "2026-12-25, trước khi chấm.",
+ "thay_doi": [
+  "Tách câu ghép có chủ thể riêng thành tối đa 3 ý, tìm và kết luận từng ý",
+  "Đọc tối đa 12 bài mỗi câu, thêm 4 bài cho mỗi ý",
+  "Tavily Basic trong danh sách báo và cổng thông tin nhà nước, tối đa 900 lượt mỗi tháng",
+  "Không đủ liên quan thì hiện bài gần nhất, không gán nhãn"
+ ],
+ "luat_ket_luan": "Giữ nguyên H-29. Cả câu được ủng hộ khi mọi ý được ủng hộ, bị bác bỏ khi có ý bị bác bỏ, trái nhau thì không kết luận.",
+ "bo": {
+  "cau_tu_viet": "cau_tu_viet_h30.json, 20 câu đơn và 20 câu ghép",
+  "tieu_de": {
+   "ngay_dang": "2026-03-01 đến 2026-05-31",
+   "hat_giong": 404,
+   "cach_tao": "như H-29",
+   "tinh_huong": [
+    "đọc mọi báo",
+    "cấm báo đã đăng tiêu đề"
+   ]
+  }
+ },
+ "cham": "Chạy trọn đường sản phẩm bằng kiem_tin.check, mỗi câu một lượt. Lần một không có Tavily. Lần hai có Tavily khi máy đã có khóa. Không chỉnh giữa hai lần.",
+ "so_sanh": "Bản H-29 tại e3fa35f trên cùng bộ câu tự viết.",
+ "dau_ma": {
+  "tach_y.py": "cf8f1c76998a551c1f1abf3017ce49373e5104c97e16a660da87617771f8e233",
+  "bao_truc_tuyen.py": "f72247a78745298ddb5c1e1272ef3c09014c6e1a0affe8f7531353a528252b3e",
+  "tim_tavily.py": "bcbaf873c6b07e679acf7399572d8653c1b7c7dd1e5e485e66afc98f2d18316c",
+  "ket_luan_tin.py": "32b2b9bf156cf0c5a346bce2f135806f9481331fde0839db435316bda57c6299",
+  "khop_tin.py": "5cd809d8db1957de3eb276cf15843964dcf4883743219dc015e8411061f70944",
+  "kiem_tin.py": "46200fc8e138b3cb6ccdb9311669ec2894cbb3314a95e555951dc6f9e948edb9",
+  "kho_bao.py": "5d1b19480c93d676ae2b3529700adfa4704216106822010f95b79222c37fdc18",
+  "chi_muc_bao.py": "80e1ef446534ba40b308a40005fac3e3b86228b1c07df52fe8b7b29f6edec0c4"
+ },
+ "bo_sung": {
+  "ly_do": "Sau lần chấm đã khóa, bộ câu ghép lộ hai lỗi logic của bước tách. Ý có từ này, đó mất từ được nhắc tới. Cả câu bị bác bỏ dù không ý nào bị bác bỏ. Đã sửa cả hai.",
+  "cach_bao_cao": "Số chính là lần chấm đã khóa trước khi sửa. Bộ ghep chạy lại sau sửa không còn độc lập. Bộ ghep_bo_sung gồm 16 câu viết và khóa trước khi chạy, chấm một lần.",
+  "dau_ma": {
+   "tach_y.py": "138b5a9f045d8ac6a859702aa506c0407fba526db792c656c0592f19583c0dad",
+   "bao_truc_tuyen.py": "f72247a78745298ddb5c1e1272ef3c09014c6e1a0affe8f7531353a528252b3e",
+   "tim_tavily.py": "bcbaf873c6b07e679acf7399572d8653c1b7c7dd1e5e485e66afc98f2d18316c",
+   "ket_luan_tin.py": "32b2b9bf156cf0c5a346bce2f135806f9481331fde0839db435316bda57c6299",
+   "khop_tin.py": "5cd809d8db1957de3eb276cf15843964dcf4883743219dc015e8411061f70944",
+   "kiem_tin.py": "09ead126a61b975fd0508cea2aef897a1b5788dab43bd827e92276ff1ca83a01",
+   "kho_bao.py": "5d1b19480c93d676ae2b3529700adfa4704216106822010f95b79222c37fdc18",
+   "chi_muc_bao.py": "80e1ef446534ba40b308a40005fac3e3b86228b1c07df52fe8b7b29f6edec0c4"
+  }
+ },
+ "bo_sung_2": {
+  "ly_do": "Bộ ghep_bo_sung lộ thêm lỗi vế sau mất tên giải khi tách. Từ đây chỉ tách khi mọi ý đều có hoặc đều không có mốc năm, và không bác bỏ cả câu khi không ý nào bị bác bỏ. Dừng chỉnh tại đây.",
+  "cach_bao_cao": "Mọi bộ câu ghép chạy lại sau lần sửa này là kiểm hồi quy, không phải đo độc lập.",
+  "dau_ma": {
+   "tach_y.py": "139fc046744cfa4dd2bc2c0274c7f9b08473648062dd5b9c9f1d56a6b2b36a50",
+   "bao_truc_tuyen.py": "f72247a78745298ddb5c1e1272ef3c09014c6e1a0affe8f7531353a528252b3e",
+   "tim_tavily.py": "bcbaf873c6b07e679acf7399572d8653c1b7c7dd1e5e485e66afc98f2d18316c",
+   "ket_luan_tin.py": "32b2b9bf156cf0c5a346bce2f135806f9481331fde0839db435316bda57c6299",
+   "khop_tin.py": "5cd809d8db1957de3eb276cf15843964dcf4883743219dc015e8411061f70944",
+   "kiem_tin.py": "f6085b160d36993f80e3655209021bbd2c5facf9a5f429bb0d2904a99ebfe95b",
+   "kho_bao.py": "5d1b19480c93d676ae2b3529700adfa4704216106822010f95b79222c37fdc18",
+   "chi_muc_bao.py": "80e1ef446534ba40b308a40005fac3e3b86228b1c07df52fe8b7b29f6edec0c4"
+  }
+ },
+ "bo_sung_3": {
+  "ly_do": "Câu trong kịch bản trình diễn Việt Nam vô địch AFF Cup 2024 chuyển sang các báo trái nhau, vì đọc nhiều bài hơn thì gặp bài chỉ nói về mục tiêu của đội. Thêm phép chặn aim, chỉ có thể đổi kết luận thành chưa đủ.",
+  "dau_ma": {
+   "tach_y.py": "139fc046744cfa4dd2bc2c0274c7f9b08473648062dd5b9c9f1d56a6b2b36a50",
+   "bao_truc_tuyen.py": "f72247a78745298ddb5c1e1272ef3c09014c6e1a0affe8f7531353a528252b3e",
+   "tim_tavily.py": "bcbaf873c6b07e679acf7399572d8653c1b7c7dd1e5e485e66afc98f2d18316c",
+   "ket_luan_tin.py": "40c698e5f7a5d26f2b1b73cdde1f1298fba51d6422fb4f0d6e02d241b3bca10b",
+   "khop_tin.py": "48d981859873e3e90e6af51f89c9cb83946d9432a01bdc136b5c6d065fc44a38",
+   "kiem_tin.py": "f6085b160d36993f80e3655209021bbd2c5facf9a5f429bb0d2904a99ebfe95b",
+   "kho_bao.py": "5d1b19480c93d676ae2b3529700adfa4704216106822010f95b79222c37fdc18",
+   "chi_muc_bao.py": "80e1ef446534ba40b308a40005fac3e3b86228b1c07df52fe8b7b29f6edec0c4"
+  }
+ },
+ "lan_hai": {
+  "khoa": "2026-12-25, trước khi chấm, sau khi quản lý nhập khóa và ba lượt thử nối.",
+  "cach_do": "Cùng một mã, chạy hai chế độ có và không có Tavily trên 90 câu từ tiêu đề ở hai tình huống, 20 câu đơn, 20 câu ghép và 16 câu ghép bổ sung. Mỗi câu một lượt, không chạy lại để chọn kết quả, không chỉnh mã sau khi thấy điểm.",
+  "cam_bao_goc": "Khi chỉ đọc báo khác, báo đã đăng tiêu đề bị loại khỏi cả chỉ mục và kết quả Tavily.",
+  "pham_vi": "Các bộ câu đã được xem ở lần một, nên so sánh hai chế độ là hợp lệ còn mức điểm không phải kết quả độc lập.",
+  "du_kien_luot": "Khoảng 250 lượt Tavily Basic miễn phí.",
+  "dau_ma": {
+   "tach_y.py": "139fc046744cfa4dd2bc2c0274c7f9b08473648062dd5b9c9f1d56a6b2b36a50",
+   "bao_truc_tuyen.py": "f72247a78745298ddb5c1e1272ef3c09014c6e1a0affe8f7531353a528252b3e",
+   "tim_tavily.py": "03d2c6987054521ccba24e67929345a6bbadb7b440ddccfc8a4d7b3f80314fd7",
+   "ket_luan_tin.py": "40c698e5f7a5d26f2b1b73cdde1f1298fba51d6422fb4f0d6e02d241b3bca10b",
+   "khop_tin.py": "48d981859873e3e90e6af51f89c9cb83946d9432a01bdc136b5c6d065fc44a38",
+   "kiem_tin.py": "f6085b160d36993f80e3655209021bbd2c5facf9a5f429bb0d2904a99ebfe95b",
+   "kho_bao.py": "5d1b19480c93d676ae2b3529700adfa4704216106822010f95b79222c37fdc18",
+   "chi_muc_bao.py": "80e1ef446534ba40b308a40005fac3e3b86228b1c07df52fe8b7b29f6edec0c4"
+  }
+ }
+}

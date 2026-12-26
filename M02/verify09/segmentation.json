@@ -1,0 +1,8 @@
+{
+  "harness": "55554582a3c611d4414b8b532a977eb758b7f76d11abf711e0520316fefaae70",
+  "java": "openjdk version \"25.0.1\" 2025-10-21 LTS",
+  "n": 6847,
+  "output": "35802bdf773522251139c6491983c37d3825b4cae3f73a24af9d1c6491cb4f87",
+  "source": "1276f7dba11307c2e21037319ee2cb37f1cb2c0badaa96d7204388082a0382d9",
+  "version": "62bbc58fe5d113c898eae112656be97dcf50b3a0"
+}

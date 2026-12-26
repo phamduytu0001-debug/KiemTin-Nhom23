@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Kiểm Tin · Đối chiếu tin tức tiếng Việt</title>
+<style>
+:root {
+  color-scheme:light;
+  --ink:#142f3b; --teal:#006e61; --sea:#dcf2e9; --rust:#ad4327; --sand:#fce9dc;
+  --muted:#51646a; --line:#d3d9d3; --page:#f8f6ef; --paper:#fffefa;
+  --serif:Georgia,Cambria,"Times New Roman",serif;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.55 "Segoe UI",Arial,sans-serif}
+button,textarea,input{font:inherit;color:inherit}
+button,a,input[type=checkbox]{cursor:pointer}
+button{border:none;padding:0;background:none}
+a{color:var(--teal);text-underline-offset:4px}
+a:hover{text-decoration-thickness:2px}
+button:disabled{cursor:not-allowed;opacity:.58}
+:focus-visible{outline:3px solid #dc7936;outline-offset:4px}
+h1,h2,h3,h4,p,blockquote{margin:0}
+h1,h2,h3{font-family:var(--serif);line-height:1.12}
+svg{display:block;flex-shrink:0}
+.icon{width:20px;height:20px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.wrap{width:min(1140px,90%);margin:0 auto}
+.row{display:flex;align-items:center;gap:10px}
+.between{justify-content:space-between}
+header{border-bottom:1px solid var(--line)}
+.mast{min-height:85px}
+.brand{font:700 33px/1 var(--serif);letter-spacing:-1.6px;color:var(--ink);text-decoration:none}
+.brand svg{color:var(--teal)}
+.team{font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--muted);border-left:1px solid #bdc8c4;padding-left:18px;margin-left:9px}
+nav{font-size:14px;gap:28px!important}
+nav a{color:var(--ink);font-weight:600;text-decoration:none}
+nav a:hover,.text-button:hover,.sample:hover:not(:disabled){color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+nav .icon{width:17px}
+.source-count{border:1px solid #c3d8cf;border-radius:25px;background:#edf5ef;padding:7px 14px;color:#1f5c54;font-weight:600;gap:8px}
+.source-count .icon{width:17px;height:17px}
+.hero{display:grid;grid-template-columns: .82fr 1.18fr;gap:clamp(36px,5.5vw,92px);padding:clamp(42px,5vw,72px) 0 48px}
+.intro{align-self:start;padding:5px 0 0}
+.kicker{display:flex;align-items:center;gap:10px;color:var(--rust);text-transform:uppercase;font-size:12px;letter-spacing:.13em;font-weight:700}
+.kicker:before{content:"";display:inline-block;width:27px;height:2px;background:currentColor}
+h1{font-size:clamp(57px,6.1vw,83px);font-weight:700;line-height:1.01;letter-spacing:-.05em;margin:20px 0 21px}
+h1 em{color:var(--teal)}
+.lede{max-width:400px;color:var(--muted);font-size:18px;line-height:1.6}
+.art{width:min(390px,100%);height:auto;margin:22px auto 0 0}
+.workspace,.intro{min-width:0}
+.editor{padding:0 26px 22px;border:1px solid #cdd6cf;border-radius:19px;background:var(--paper);box-shadow:0 8px 0 -4px #e6e8df,0 14px 32px -20px #1d463541}
+.modes{border-bottom:1px solid var(--line);height:64px;gap:24px}
+.mode{height:100%;font-size:16px;font-weight:600;color:var(--muted);position:relative;gap:8px}
+.mode[aria-pressed=true],.mode:hover{color:var(--teal)}
+.mode[aria-pressed=true]:after{position:absolute;content:"";bottom:-1px;left:0;right:0;height:3px;border-radius:4px;background:var(--teal)}
+.text-button{color:var(--muted);font-size:14px;gap:6px}
+#clear{margin-left:auto}
+.text-button .icon{width:16px;height:16px}
+textarea,#url{width:100%;padding:0;border:0;background:transparent;display:block;line-height:1.65;font-size:18px}
+textarea{min-height:147px;resize:vertical;max-height:55vh}
+#url{height:54px}
+::placeholder{color:#718085;opacity:1}
+.entry{padding:18px 0 14px}
+.entry:focus-within{box-shadow:inset 0 -2px var(--teal)}
+textarea:focus,#url:focus{outline:none}
+.hint,.meta,.count{font-size:14px;color:var(--muted)}
+.count{text-align:right;font-variant-numeric:tabular-nums;padding-top:3px}
+.url-note{margin:6px 0}
+.controls{border-top:1px solid var(--line);padding-top:18px;gap:16px}
+.controls .icon{width:18px}
+input[type=checkbox]{width:18px;height:18px;margin:0;accent-color:var(--teal);flex-shrink:0}
+label{cursor:pointer}
+#live-option{font-size:15px;font-weight:600}
+.cta{font-weight:650;color:white;background:var(--teal);border-radius:10px;padding:13px 23px;justify-content:center;min-height:52px;font-size:17px;white-space:nowrap}
+.cta:hover:not(:disabled){background:#005b50}
+.cta .icon{height:22px;width:22px}
+#online-note,#consent{margin:0 0 15px;padding:12px;border-radius:9px;background:var(--sand);font-size:14px;color:#7c351d}
+#consent{background:#ecf2f0;color:var(--ink);align-items:flex-start}
+#consent input{margin-top:2px}
+#preview{margin:0 0 14px;overflow-wrap:anywhere;font-size:14px}
+#excerpt{white-space:pre-wrap;max-height:17rem;overflow:auto;padding:14px;background:#f4f7f5;border:1px solid #c4d6cf;border-radius:9px;font:inherit;line-height:1.65}
+.alert{color:#913b22;margin-top:14px;overflow-wrap:anywhere;font-size:15px}
+.alert button{font-weight:700;text-decoration:underline;margin-left:10px}
+#busy{margin-top:12px}
+#busy:not([hidden]){display:flex;align-items:center;gap:8px}
+#busy:before{content:"";display:inline-block;width:15px;height:15px;border:2px solid #d2e1da;border-top-color:var(--teal);border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.samples{margin:31px 4px 0}
+.samples-title{font-weight:650;font-size:15px;gap:8px}
+.samples-title .icon{color:var(--rust);width:18px}
+#samples{margin-top:9px}
+.sample{display:flex;width:100%;align-items:center;text-align:left;gap:16px;padding:11px 0;border-bottom:1px solid var(--line);line-height:1.38;overflow-wrap:anywhere}
+.index{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--rust);font-variant-numeric:tabular-nums}
+.sample .icon{margin-left:auto;color:var(--teal);width:18px}
+.guide{padding:30px 0 32px;border-top:2px solid var(--ink)}
+h2{font-size:clamp(28px,3vw,37px);letter-spacing:-.035em;font-weight:600}
+.guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin:25px 0 15px}
+.guide-grid>div{border-left:1px solid var(--line);padding-left:30px}
+.guide-grid>div:first-child{border-left:none;padding-left:0}
+.guide-grid p{font-size:15px;margin-top:8px;color:var(--muted)}
+.badge{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:650;padding:5px 12px;border-radius:8px;line-height:1.45}
+.badge .icon{width:17px;height:17px;stroke-width:2}
+.SUPPORTED{color:#005f51;background:var(--sea)}
+.REFUTED{color:#993f22;background:var(--sand)}
+.NEI{color:#324e64;background:#e1ebf1}
+.UNASSESSED{color:#515452;background:#ebede9}
+footer{border-top:1px solid var(--line);padding:20px 0 32px;color:var(--muted);font-size:13px;flex-wrap:wrap}
+#result{scroll-margin-top:18px;margin:8px auto 48px;overflow-wrap:anywhere}
+#result:focus{outline:none}
+#result h2{margin:11px 0 8px}
+.scope{margin:20px 0;padding:16px 20px;background:#e5efeb;border-left:4px solid var(--teal);color:#214d49}
+.scope p+p{margin-top:5px}
+.warnings{background:var(--sand);color:#81331d;padding:14px 20px;border-radius:8px;margin:14px 0;list-style-position:inside}
+.claims{display:grid;gap:19px;margin-top:19px}
+.claim{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:clamp(19px,3vw,31px)}
+.claim .row{flex-wrap:wrap}
+.claim h3{margin:15px 0 12px;font-size:clamp(22px,2.2vw,30px);line-height:1.28;letter-spacing:-.015em}
+.claim p{line-height:1.65}
+.claim-number{font-size:13px;text-transform:uppercase;letter-spacing:.09em;font-weight:700;color:var(--muted)}
+.source{border-top:1px solid var(--line);margin-top:22px;padding-top:18px}
+.source h4{margin:6px 0 10px;font-size:18px}
+.source a{display:inline;overflow-wrap:anywhere}
+.source a svg{display:inline-block;vertical-align:middle;margin-left:7px;width:17px;height:17px}
+blockquote{border-left:3px solid #cbd9cf;padding:5px 0 5px 17px;white-space:pre-wrap;font:18px/1.6 var(--serif)}
+details{margin-top:16px;color:var(--muted)}
+summary{font-weight:600;cursor:pointer;color:var(--teal);padding:4px 0}
+details p{margin:10px 0;white-space:pre-wrap}
+.ai{font-size:15px;background:#f5f5ef;border-radius:10px;padding:10px 17px}
+.ai summary{color:var(--ink)}
+.ai meter{accent-color:var(--teal);width:100%;height:18px}
+.ai .distribution{display:grid;gap:6px 12px;grid-template-columns:minmax(145px,auto) 1fr 64px;align-items:center;margin:12px 0}
+.ai .distribution span:nth-child(3n){text-align:right;font-variant-numeric:tabular-nums}
+.back{display:inline-flex;font-weight:650;margin-top:24px}
+@media(max-width:940px){
+ .wrap{width:92%}.hero{gap:30px;grid-template-columns:.76fr 1.24fr}
+ h1{font-size:clamp(45px,6.2vw,61px)}.lede{font-size:17px}.kicker{font-size:11px;letter-spacing:.08em}
+ .editor{padding:0 19px 18px}.mode{font-size:15px}.modes{gap:20px}
+ .controls .cta{padding:12px 16px;font-size:16px}.guide-grid{gap:20px}.guide-grid>div{padding-left:20px}
+}
+@media(max-width:760px){
+ .wrap{width:min(91%,610px)}.mast{min-height:67px}.brand{font-size:27px}.brand svg{width:32px}
+ .team{display:none}nav a{display:none!important}.source-count{font-size:12px;padding:5px 10px}
+ .hero{display:block;padding-top:30px;padding-bottom:32px}.intro{position:relative;padding:0}
+ .art{position:absolute;right:0;top:6px;width:35%;margin:0}
+ h1{font-size:clamp(43px,9.5vw,58px);margin:14px 0;letter-spacing:-.04em}
+ .lede{font-size:16px;max-width:none}.workspace{margin-top:23px}
+ .samples{margin-top:25px}.guide-grid{grid-template-columns:1fr;gap:18px}
+ .guide-grid>div{border-left:0;padding-left:0}.guide-grid p{margin-top:5px}
+ .modes{height:55px}.mode{gap:6px}.mode .icon{width:17px}.entry{padding:15px 0 12px}
+ textarea{min-height:105px;font-size:17px}.controls{padding-top:15px}
+ .guide{padding-top:24px}.claim .row{gap:7px}.claim .badge{font-size:13px}
+}
+@media(max-width:510px){
+ .art{top:35px;width:38%}.editor{padding-inline:16px}.modes{gap:15px}.mode{font-size:14px}.text-button{font-size:13px}
+ #live-option,.controls .meta{font-size:14px}.controls{flex-direction:column;align-items:flex-start;gap:13px}
+ .controls .cta{width:100%}.sample{font-size:15px;gap:10px}
+ #result>.row{align-items:flex-start;flex-wrap:wrap}.ai .distribution{grid-template-columns:1fr auto}
+ .distribution meter{grid-column:1/-1;grid-row:auto;display:none}
+ .kicker{font-size:10px}.brand{font-size:25px}.brand svg{width:29px}.brand{gap:7px}
+}
+@media(max-width:365px){.art{display:none}.mode .icon{display:none}.source-count .icon{display:none}}
+@media(prefers-reduced-motion:reduce){#busy:before{animation:none}}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+ <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2.5 5v14Q7 17 12 20q5-3 9.5-1V5Q17 3 12 6v14"/></symbol>
+ <symbol id="i-type" viewBox="0 0 24 24"><path d="M3 5h18M3 10h12M3 15h18M3 20h9"/></symbol>
+ <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13.5 14 10M8.5 9 6 11.5a5 5 0 0 0 7 7l2.5-2.5M15.5 15l2.5-2.5a5 5 0 0 0-7-7L8.5 8"/></symbol>
+ <symbol id="i-clear" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+ <symbol id="i-go" viewBox="0 0 24 24"><path d="M19 5 5 19M6 5h13v13"/></symbol>
+ <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4 2.8c-1 .4-1 1-1 1.8M12 17h.01"/></symbol>
+ <symbol id="i-up" viewBox="0 0 24 24"><path d="M5 12l7-7 7 7M12 5v15"/></symbol>
+ <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m7.5 12.5 3 3L17 9"/></symbol>
+ <symbol id="i-cross" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6m0-6-6 6"/></symbol>
+ <symbol id="i-wait" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/></symbol>
+ <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 17c0-4-4-4-4-9a7 7 0 1 1 14 0c0 5-4 5-4 9H9Zm1 4h4M12 16v-5m-2-2 2 2 2-2"/></symbol>
+</svg>
+<header>
+ <div class="wrap mast row between">
+  <div class="row">
+   <a class="brand row" href="#top" aria-label="Kiểm Tin, về đầu trang">
+    <svg width="39" height="39" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+     <path d="M4 4h33v27L21 37 4 31Z" fill="currentColor"/>
+     <path d="m11 19 6 6 13-14" stroke="#fffefa" stroke-width="4.2" stroke-linecap="square"/>
+     <path d="M27 31h13v3H27Z" fill="#cf5936"/>
+    </svg>Kiểm Tin
+   </a>
+   <span class="team">Nhóm 23</span>
+  </div>
+  <nav class="row" aria-label="Hướng dẫn và nguồn">
+   <a href="#guide" class="row"><svg class="icon" aria-hidden="true"><use href="#i-help"/></svg>Cách đọc kết quả</a>
+   <span class="source-count row"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg><span id="count">Kho nguồn</span></span>
+  </nav>
+ </div>
+</header>
+<main class="wrap">
+ <section class="hero" aria-labelledby="headline">
+  <div class="intro">
+   <div class="kicker">Kiểm chứng tin tức tiếng Việt</div>
+   <h1 id="headline">Tin này có<br><em>căn cứ gì?</em></h1>
+   <p class="lede">Đối chiếu số liệu Việt Nam giai đoạn 2019–2024 với World Bank. Nhập một câu có năm, con số và đơn vị.</p>
+   <svg class="art" aria-hidden="true" viewBox="0 0 400 202" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+     <pattern id="dots" patternUnits="userSpaceOnUse" width="6" height="6"><circle cx="2" cy="2" r="1.2" fill="#3d877a"/></pattern>
+     <pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(40)"><path d="M0 0V5" stroke="#78aea3" stroke-width="2"/></pattern>
+    </defs>
+    <ellipse cx="182" cy="155" rx="173" ry="33" fill="url(#dots)" opacity=".6"/>
+    <circle cx="306" cy="79" r="62" fill="#d6eade"/>
+    <path d="M23 122C-4 78 100 31 217 27s191 25 161 68" stroke="#b85a3d" stroke-width="1.7" stroke-dasharray="4 6"/>
+    <g transform="rotate(-9 158 104)" stroke="#142f3b" stroke-linejoin="round">
+     <path d="M57 50h186l20 111L71 170Z" fill="#006e61" stroke-width="3"/>
+     <path d="M65 40h191l6 126H75Q59 166 59 152V84h17" fill="#fffdf5" stroke-width="3.5"/>
+     <path d="M65 40v106q0 10 8 12" stroke-width="3"/>
+     <path d="M83 55h157M83 72h157" stroke-width="2.5"/>
+     <path d="M84 63h84" stroke-width="8"/>
+     <path d="M192 63h47" stroke="#bd512f" stroke-width="5"/>
+     <path d="M83 82h51v42H83Z" fill="#d6eade" stroke-width="2.5"/>
+     <path d="m84 118 13-15 10 9 15-18 11 12v17H84Z" fill="#006e61" stroke="none"/>
+     <circle cx="96" cy="93" r="5.5" fill="#d55a32" stroke="none"/>
+     <path d="M145 85h92M145 96h77M145 107h95M145 118h51M84 136h156M84 147h103" stroke-width="3.5"/>
+    </g>
+    <g transform="rotate(-7 248 85)">
+     <path d="m282 119 62 68" stroke="#142f3b" stroke-width="24" stroke-linecap="round"/>
+     <path d="m287 124 56 62" stroke="#006e61" stroke-width="15" stroke-linecap="round"/>
+     <path d="m287 132 11-10" stroke="#fffef7" stroke-width="4"/>
+     <circle cx="243" cy="78" r="61" fill="#142f3b"/>
+     <circle cx="243" cy="78" r="55" fill="#fffef7" stroke="#75b5a4" stroke-width="4"/>
+     <circle cx="243" cy="78" r="48" fill="#d8efe5" stroke="#142f3b" stroke-width="2.5"/>
+     <path d="M201 90q9 34 46 34 30-3 40-34Z" fill="url(#hatch)"/>
+     <path d="M207 66q7-20 31-26" stroke="white" stroke-width="6" stroke-linecap="round"/>
+     <path d="m220 79 17 16 33-34" stroke="#006e61" stroke-linecap="round" stroke-linejoin="round" stroke-width="11"/>
+    </g>
+    <path d="M336 13v36m-18-18h36m-31-13 26 26m0-26-26 26" stroke="#ca4f29" stroke-width="4.5"/>
+    <path d="M27 42v23M15 54h24M372 116v18m-9-9h18" stroke="#142f3b" stroke-width="3"/>
+   </svg>
+  </div>
+  <div class="workspace">
+   <form class="editor" id="editor" novalidate>
+    <div class="row modes" role="group" aria-label="Loại đầu vào">
+     <button class="mode row" id="by-text" type="button" aria-pressed="true" aria-controls="text-block">
+      <svg class="icon" aria-hidden="true"><use href="#i-type"/></svg>Văn bản
+     </button>
+     <button class="mode row" id="by-url" type="button" aria-pressed="false" aria-controls="url-block">
+      <svg class="icon" aria-hidden="true"><use href="#i-link"/></svg>Đường dẫn
+     </button>
+     <button id="clear" type="button" class="text-button row" hidden><svg class="icon" aria-hidden="true"><use href="#i-clear"/></svg>Xóa</button>
+    </div>
+    <div id="text-block" class="entry">
+     <textarea id="text" rows="4" aria-label="Văn bản cần kiểm chứng" aria-describedby="chars" placeholder="Dán đoạn tin ngắn hoặc nhập một nhận định tại đây…" spellcheck="false"></textarea>
+     <p class="count" id="chars">0 ký tự</p>
+    </div>
+    <div id="url-block" class="entry" hidden>
+     <input id="url" type="url" inputmode="url" autocomplete="off" aria-label="Đường dẫn bài báo" aria-describedby="url-note" placeholder="https://…">
+     <p class="hint url-note" id="url-note"></p>
+    </div>
+    <p id="online-note" hidden>Chỉ dùng tin công khai. Hệ thống đọc URL đã nhập và tra mã chỉ tiêu trên World Bank. Không gửi đoạn văn cho nhà cung cấp.</p>
+    <div id="preview" hidden>
+     <strong>Phần trích chờ xác nhận</strong>
+     <p class="hint" id="excerpt-url"></p>
+     <pre id="excerpt" tabindex="0" aria-label="Nội dung trích được"></pre>
+     <p class="hint">Bạn có 5 phút để xác nhận. Nếu đoạn này thiếu ngữ cảnh, hãy chuyển sang nhập văn bản.</p>
+    </div>
+    <label class="row" id="consent" hidden><input type="checkbox" id="accept" disabled>Tôi đã đọc và đồng ý chỉ kiểm phần trích trên, tối đa 5 mệnh đề.</label>
+    <div class="controls row between">
+     <label class="row" id="live-option" hidden><input id="online" type="checkbox">Tra cứu trực tuyến</label>
+     <span class="meta row" id="local"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Tra trong kho cục bộ</span>
+     <button class="cta row" id="submit" type="submit" disabled><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span>Kiểm chứng</span></button>
+    </div>
+    <p id="busy" class="hint" role="status">Đang mở kho nguồn…</p>
+    <div id="error" class="alert" role="alert" hidden><span id="error-text"></span><button id="retry" type="button" hidden>Thử lại</button></div>
+    <noscript>Hãy bật JavaScript để chạy bản thử nghiệm.</noscript>
+   </form>
+   <section class="samples" id="example-area" aria-labelledby="try" hidden>
+    <div class="samples-title row" id="try"><svg class="icon" aria-hidden="true"><use href="#i-bulb"/></svg>Thử một ví dụ minh họa</div>
+    <div id="samples"></div>
+   </section>
+  </div>
+ </section>
+ <section id="result" tabindex="-1" aria-labelledby="result-title" hidden></section>
+ <section class="guide" id="guide" aria-labelledby="guide-title">
+  <h2 id="guide-title">Cách đọc kết quả</h2>
+  <div class="guide-grid">
+   <div><span class="badge SUPPORTED"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Ủng hộ</span><p>Đoạn bằng chứng củng cố nội dung mệnh đề đang xét.</p></div>
+   <div><span class="badge REFUTED"><svg class="icon" aria-hidden="true"><use href="#i-cross"/></svg>Bác bỏ</span><p>Đoạn bằng chứng đưa ra thông tin trái với mệnh đề.</p></div>
+   <div><span class="badge NEI"><svg class="icon" aria-hidden="true"><use href="#i-help"/></svg>Chưa đủ bằng chứng</span><p>Đoạn đã đọc chưa đủ để xác định mệnh đề đúng hay sai.</p></div>
+  </div>
+  <p class="hint">“Chưa kiểm chứng” nghĩa là hệ thống chưa thể đối chiếu. Hãy đọc nguồn gốc trước khi chia sẻ tin.</p>
+ </section>
+ <footer class="row between">
+  <span>Kiểm Tin · Nhóm 23 · Bản thử nghiệm</span>
+  <span id="model"></span>
+ </footer>
+</main>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const labels = new Map([
+  ["SUPPORTED", ["Ủng hộ", "check"]],
+  ["REFUTED", ["Bác bỏ", "cross"]],
+  ["NEI", ["Chưa đủ bằng chứng", "help"]],
+  ["UNASSESSED", ["Chưa kiểm chứng", "wait"]]
+]);
+const modelLabels = ["SUPPORTED", "REFUTED", "NEI"];
+const modes = new Map([["OFFLINE","Kho cục bộ"], ["ONLINE","Trực tuyến"], ["MIXED","Kho cục bộ và trực tuyến"]]);
+const number = new Intl.NumberFormat("vi-VN");
+const percent = new Intl.NumberFormat("vi-VN", {style:"percent", maximumFractionDigits:1});
+const isProbability = n => Number.isFinite(n) && n>=0 && n<=1;
+let info = null, urlMode = false, sending = false;
+let previewToken = null, expiry;
+function forgetPreview() {
+  clearTimeout(expiry);
+  previewToken = null;
+  $("excerpt").textContent = $("excerpt-url").textContent = "";
+  $("preview").hidden = $("consent").hidden = true;
+  $("accept").checked = false;
+}
+const entry = () => $(urlMode ? "url" : "text");
+const online = () => info?.live === true && $("online").checked;
+
+function element(tag, value, cls) {
+  const el = document.createElement(tag);
+  if (value != null) el.textContent = String(value);
+  if (cls) el.className = cls;
+  return el;
+}
+function icon(id) {
+  const ns = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(ns,"svg");
+  svg.setAttribute("class","icon");
+  svg.setAttribute("aria-hidden","true");
+  const use = document.createElementNS(ns,"use");
+  use.setAttribute("href","#i-"+id);
+  svg.append(use);
+  return svg;
+}
+function safeUrl(raw) {
+  if (typeof raw !== "string" || !/^https?:\/\//i.test(raw) || /[\s\\\u0000-\u001f]/.test(raw)) return null;
+  try {
+    const parsed = new URL(raw);
+    return parsed.username || parsed.password ? null : parsed;
+  } catch { return null; }
+}
+function showError(message, retry=false) {
+  $("error-text").textContent = message;
+  $("error").hidden = !message;
+  $("retry").hidden = !retry;
+}
+function clearReport() {
+  $("result").replaceChildren();
+  $("result").hidden = true;
+  if (info) showError("");
+}
+function refresh() {
+  $("chars").textContent = number.format(Array.from($("text").value).length)+" ký tự";
+  $("clear").hidden = !entry().value;
+  $("online-note").hidden = !online();
+  $("consent").hidden = !previewToken;
+  $("accept").disabled = sending || !previewToken;
+  if (!sending) $("submit").querySelector("span").textContent = urlMode
+    ? (previewToken ? "Xác nhận và kiểm chứng" : "Đọc phần trích") : "Kiểm chứng";
+  $("url-note").textContent = !info?.live
+    ? "Chế độ trực tuyến chưa khả dụng. Chuyển sang Văn bản và dán đoạn tin bạn được phép sử dụng."
+    : "Bật tra cứu trực tuyến để đọc bài HTTPS công khai trên baochinhphu.vn (.htm) hoặc www.nso.gov.vn (đường dẫn có năm và tháng). Bỏ tham số sau dấu hỏi.";
+  $("submit").disabled = !info || sending || (urlMode && !info.live);
+}
+function switchInput(toUrl) {
+  if (sending) return;
+  urlMode = toUrl;
+  forgetPreview();
+  $("by-url").setAttribute("aria-pressed",String(toUrl));
+  $("by-text").setAttribute("aria-pressed",String(!toUrl));
+  $("text-block").hidden = toUrl;
+  $("url-block").hidden = !toUrl;
+  $("accept").checked = false;
+  $("online").checked = false;
+  clearReport();
+  refresh();
+  entry().focus();
+}
+function busy(active) {
+  sending = active;
+  $("editor").setAttribute("aria-busy", String(active));
+  document.querySelectorAll("#editor input,#editor textarea,#editor button,.sample").forEach(x => x.disabled = active);
+  $("busy").hidden = !active;
+  $("busy").textContent = active ? "Đang đối chiếu dữ liệu. Lần đầu nạp mô hình có thể mất khoảng một phút…" : "";
+  $("submit").querySelector("span").textContent = active ? "Đang kiểm tra" : "Kiểm chứng";
+  refresh();
+}
+async function request(path, payload) {
+  const init = {cache:"no-store",redirect:"error"};
+  if (payload) {
+    init.method = "POST";
+    init.headers = {"Content-Type":"application/json"};
+    init.body = JSON.stringify(payload);
+  }
+  let response, data;
+  try {
+    response = await fetch(path,init);
+    data = await response.json();
+  } catch {
+    throw new Error("Không nhận được phản hồi. Hãy kiểm tra máy chủ cục bộ và thử lại.");
+  }
+  if (!response.ok) throw new Error(typeof data?.detail === "string" ? data.detail : "Máy chủ chưa xử lý được yêu cầu này.");
+  return data;
+}
+function addExamples(examples) {
+  $("samples").replaceChildren();
+  for (const item of examples.slice(0,3)) {
+    if (!item?.text || typeof item.text !== "string") continue;
+    const button = element("button", null, "sample");
+    button.type = "button";
+    button.title = item.text;
+    button.append(element("span",String($("samples").childElementCount+1).padStart(2,"0"),"index"),
+      element("span",item.title || item.text),icon("go"));
+    button.addEventListener("click", () => {
+      $("text").value = item.text;
+      switchInput(false);
+      $("text").scrollIntoView({block:"nearest"});
+    });
+    $("samples").append(button);
+  }
+  $("example-area").hidden = !$("samples").childElementCount;
+}
+function modelString(model) {
+  return [model?.name,model?.device].filter(Boolean).join(" · ");
+}
+async function init() {
+  showError("");
+  $("busy").textContent = "Đang mở kho nguồn…";
+  $("busy").hidden = false;
+  try {
+    const data = await request("/demo/info");
+    if (!data?.model || !Array.isArray(data.examples)) throw new Error("Chưa đọc được thông tin hệ thống.");
+    info = data;
+    $("model").textContent = [modelString(info.model),info.model.loaded ? "Đã nạp mô hình" : "Nạp mô hình khi cần"].filter(Boolean).join(" · ");
+    if (Number.isInteger(info.sources)) $("count").textContent = number.format(info.sources)+" số liệu · World Bank";
+    $("live-option").hidden = !info.live;
+    $("local").hidden = !!info.live;
+    addExamples(info.examples);
+  } catch (error) {
+    info = null;
+    showError(error.message,true);
+  } finally {
+    $("busy").hidden = true;
+    refresh();
+  }
+}
+function prediction(claim, model) {
+  const values = claim.probabilities;
+  const technical = element("details",null,"ai");
+  const title = ["Dự đoán của mô hình", labels.get(claim.model_label)[0]];
+  if (isProbability(claim.confidence)) title.push(percent.format(claim.confidence));
+  technical.append(element("summary",title.join(" · ")));
+  if (modelString(model)) technical.append(element("p",modelString(model),"meta"));
+  if (claim.model_label !== claim.label) {
+    technical.open = true;
+    technical.append(element("p","Dự đoán của mô hình khác nhận định đối chiếu bên trên. Hãy xem lý do và kiểm tra số liệu trong đoạn nguồn."));
+  }
+  if (Array.isArray(values) && values.length===3 && values.every(isProbability) &&
+      Math.abs(values.reduce((a,b) => a+b, 0)-1)<0.001) {
+    const grid = element("div",null,"distribution");
+    values.forEach((value,i) => {
+      const label = labels.get(modelLabels[i])[0];
+      const bar = element("meter");
+      bar.setAttribute("aria-label",label);
+      bar.value = value;
+      grid.append(element("span",label),bar,element("span",percent.format(value)));
+    });
+    technical.append(grid);
+  }
+  technical.append(element("p","Độ tin cậy chỉ mô tả dự đoán cho mệnh đề và đoạn bằng chứng này. Con số đó không cho biết xác suất tin đúng ngoài đời.","hint"));
+  return technical;
+}
+function sourceBlock(item) {
+  const block = element("section", null, "source");
+  const url = safeUrl(item.url);
+  const origin = new Map([["OFFLINE","Kho cục bộ"],["LOCAL","Kho cục bộ"],["ONLINE","Trực tuyến"],["WEB","Trực tuyến"]]);
+  const meta = ["Bằng chứng",origin.get(item.origin) || item.origin,item.date,item.license].filter(Boolean);
+  block.append(element("div",meta.join(" · "),"meta"));
+  const heading = element("h4");
+  if (url) {
+    const link = element("a",item.title || url.hostname);
+    link.href = url.href;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.append(icon("go"));
+    heading.append(link);
+  } else heading.textContent = item.title || "Nguồn chưa có liên kết hợp lệ";
+  block.append(heading);
+  if (item.passage) block.append(element("blockquote",item.passage));
+  return block;
+}
+function claimCard(claim,index,model) {
+  const article = element("article", null, "claim");
+  const top = element("div", null, "row between");
+  const code = labels.has(claim.label) ? claim.label : "UNASSESSED";
+  const [label,mark] = labels.get(code);
+  const badge = element("span",label,"badge "+code);
+  badge.prepend(icon(mark));
+  top.append(element("span","Mệnh đề "+(index+1),"claim-number"),badge);
+  article.append(top,element("h3",claim.text),element("p",claim.reason || "Chưa có diễn giải từ hệ thống."));
+  const evidence = Array.isArray(claim.evidence) ? claim.evidence : [];
+  for (const item of evidence) article.append(sourceBlock(item));
+  if (evidence.length===1 && evidence[0].passage && modelLabels.includes(claim.model_label)) {
+    article.append(prediction(claim,model));
+  } else if (!evidence.length) article.append(element("p","Chưa có đoạn bằng chứng để hiển thị.","hint"));
+  return article;
+}
+function render(data) {
+  if (!Array.isArray(data?.claims) || !modes.has(data.mode)) throw new Error("Kết quả trả về chưa đầy đủ.");
+  const section = $("result");
+  const title = element("h2","Kết quả đối chiếu");
+  title.id = "result-title";
+  const mode = element("div", modes.get(data.mode),"kicker");
+  const details = [number.format(data.claims.length)+" mệnh đề",modelString(data.model)];
+  if (Number.isFinite(data.elapsed_ms)) details.push(number.format(data.elapsed_ms)+" ms");
+  section.replaceChildren(mode,title,element("div",details.filter(Boolean).join(" · "),"meta"));
+  const scope = element("div",null,"scope");
+  scope.append(element("p",data.scope || (data.input_type==="url" ? "Chỉ xét phần đã trích từ đường dẫn." : "Chỉ xét văn bản bạn đã gửi.")));
+  scope.append(element("p","Nhận định áp dụng cho từng mệnh đề. Hệ thống không chấm điểm toàn bài."));
+  section.append(scope);
+  if (Array.isArray(data.warnings) && data.warnings.length) {
+    const list = element("ul",null,"warnings");
+    for (const note of data.warnings) list.append(element("li",note));
+    section.append(list);
+  }
+  if (data.text) {
+    const original = element("details");
+    original.append(element("summary",data.input_type==="url" ? "Xem phần đã trích từ bài báo" : "Xem văn bản đã gửi"),element("p",data.text));
+    section.append(original);
+  }
+  const claims = element("div", null, "claims");
+  data.claims.forEach((claim,i) => claims.append(claimCard(claim,i,data.model)));
+  if (!data.claims.length) claims.append(element("p","Chưa tìm thấy mệnh đề có thể kiểm chứng. Thử một câu nêu rõ đối tượng, thời gian và dữ kiện."));
+  const back = element("button","Kiểm chứng tin khác","back row");
+  back.prepend(icon("up"));
+  back.type = "button";
+  back.addEventListener("click", () => { entry().focus(); entry().select(); });
+  section.append(claims,back);
+  section.hidden = false;
+  section.focus({preventScroll:true});
+  section.scrollIntoView({block:"start"});
+}
+function invalid(message, target) {
+  showError(message);
+  target.focus();
+}
+$("editor").addEventListener("submit", async event => {
+  event.preventDefault();
+  if (!info || sending) return;
+  const content = entry().value.trim();
+  clearReport();
+  if (!content) return invalid(urlMode ? "Hãy dán một đường dẫn bài báo." : "Hãy nhập văn bản hoặc chọn một ví dụ.", entry());
+  if (urlMode && safeUrl(content)?.protocol !== "https:") return invalid("Hãy nhập đường dẫn HTTPS của bài báo.", $("url"));
+  if (!urlMode && /^https?:\/\/\S+$/i.test(content)) return invalid("Hãy chọn Đường dẫn để kiểm tra bài báo từ URL.", $("by-url"));
+  if (urlMode && !online()) return invalid("Hãy chọn tìm trên mạng để đọc đường dẫn này.", $("online"));
+  if (previewToken && !$("accept").checked) return invalid("Hãy xác nhận phạm vi phần trích trước khi tiếp tục.", $("accept"));
+  const body = {content, online:online()};
+  if (urlMode && previewToken) body.accept_excerpt = previewToken;
+  forgetPreview();
+  busy(true);
+  if (urlMode && !body.accept_excerpt) $("busy").textContent = "Đang đọc bài để bạn xem và xác nhận phần trích…";
+  try {
+    const data = await request("/demo/check",body);
+    if (urlMode && data.status === "NEED_USER_ACTION") {
+      if (!data.text || !/^[a-f0-9]{64}$/.test(data.excerpt_token)) throw new Error("Chưa nhận được phần trích hợp lệ.");
+      previewToken = data.excerpt_token;
+      $("excerpt-url").textContent = data.url;
+      $("excerpt").textContent = data.text;
+      $("preview").hidden = false;
+      $("excerpt").scrollTop = 0;
+      $("excerpt").focus();
+      expiry = setTimeout(() => {
+        forgetPreview(); refresh(); showError("Phần trích đã hết hạn. Hãy đọc lại để tiếp tục.");
+      }, 300000);
+      return;
+    }
+    render(data);
+  } catch (error) {
+    showError(error.message);
+  } finally {
+    busy(false);
+    $("accept").checked = false;
+  }
+});
+$("by-text").onclick = () => switchInput(false);
+$("by-url").onclick = () => switchInput(true);
+$("retry").onclick = init;
+$("clear").onclick = () => {
+  forgetPreview();
+  entry().value = "";
+  $("online").checked = $("accept").checked = false;
+  clearReport(); refresh(); entry().focus();
+};
+for (const input of [$("text"),$("url"),$("online")]) {
+  input.addEventListener("input", () => {
+    forgetPreview();
+    clearReport(); refresh();
+  });
+}
+$("accept").addEventListener("change", () => showError(""));
+$("text").addEventListener("keydown", e => {
+  if (e.key==="Enter" && (e.ctrlKey || e.metaKey)) {
+    e.preventDefault();
+    $("editor").requestSubmit();
+  }
+});
+$("online").checked = $("accept").checked = false;
+init();
+</script>
+</body>
+</html>

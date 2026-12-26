@@ -1,0 +1,359 @@
+{
+ "ma": "H-30",
+ "ngay": "2026-12-25",
+ "giao_thuc": "giao_thuc_h30.json",
+ "tavily": "Lần một không dùng Tavily. Lần hai ở mục lan_hai.",
+ "lan_khoa": {
+  "phien_ban": "a423acc",
+  "ghi_chu": "Số chính. Luật khóa trước khi chấm.",
+  "tieu_de_moi_bao": {
+   "dung": {
+    "n": 32,
+    "SUPPORTED": 30,
+    "REFUTED": 0,
+    "KHONG_KET_LUAN": 2
+   },
+   "sai": {
+    "n": 58,
+    "SUPPORTED": 0,
+    "REFUTED": 45,
+    "KHONG_KET_LUAN": 13
+   }
+  },
+  "tieu_de_chi_bao_khac": {
+   "dung": {
+    "n": 32,
+    "SUPPORTED": 9,
+    "REFUTED": 1,
+    "KHONG_KET_LUAN": 22
+   },
+   "sai": {
+    "n": 58,
+    "SUPPORTED": 3,
+    "REFUTED": 7,
+    "KHONG_KET_LUAN": 48
+   }
+  },
+  "cau_don": {
+   "dung": {
+    "n": 10,
+    "SUPPORTED": 6,
+    "REFUTED": 0,
+    "KHONG_KET_LUAN": 4
+   },
+   "sai": {
+    "n": 10,
+    "SUPPORTED": 0,
+    "REFUTED": 3,
+    "KHONG_KET_LUAN": 7
+   }
+  },
+  "cau_ghep": {
+   "dung": {
+    "n": 10,
+    "SUPPORTED": 3,
+    "REFUTED": 1,
+    "KHONG_KET_LUAN": 6
+   },
+   "sai": {
+    "n": 10,
+    "SUPPORTED": 0,
+    "REFUTED": 2,
+    "KHONG_KET_LUAN": 8
+   }
+  }
+ },
+ "h29_cung_bo": {
+  "phien_ban": "e3fa35f",
+  "cau_don": {
+   "dung": {
+    "n": 10,
+    "SUPPORTED": 7,
+    "REFUTED": 0,
+    "KHONG_KET_LUAN": 3
+   },
+   "sai": {
+    "n": 10,
+    "SUPPORTED": 0,
+    "REFUTED": 2,
+    "KHONG_KET_LUAN": 8
+   }
+  },
+  "cau_ghep": {
+   "dung": {
+    "n": 10,
+    "SUPPORTED": 1,
+    "REFUTED": 0,
+    "KHONG_KET_LUAN": 9
+   },
+   "sai": {
+    "n": 10,
+    "SUPPORTED": 0,
+    "REFUTED": 0,
+    "KHONG_KET_LUAN": 10
+   }
+  },
+  "cau_ghep_bo_sung": {
+   "dung": {
+    "n": 8,
+    "SUPPORTED": 1,
+    "REFUTED": 1,
+    "KHONG_KET_LUAN": 6
+   },
+   "sai": {
+    "n": 8,
+    "SUPPORTED": 0,
+    "REFUTED": 1,
+    "KHONG_KET_LUAN": 7
+   }
+  }
+ },
+ "bo_sung_khoa": {
+  "phien_ban": "9979a2e",
+  "ghi_chu": "Sau khi sửa hai lỗi logic. 16 câu viết và khóa trước khi chạy.",
+  "cau_ghep_bo_sung": {
+   "dung": {
+    "n": 8,
+    "SUPPORTED": 2,
+    "REFUTED": 2,
+    "KHONG_KET_LUAN": 4
+   },
+   "sai": {
+    "n": 8,
+    "SUPPORTED": 0,
+    "REFUTED": 3,
+    "KHONG_KET_LUAN": 5
+   }
+  }
+ },
+ "ban_cuoi": {
+  "ghi_chu": "Sau mọi lần sửa. Kiểm hồi quy trên câu đã xem, không phải đo độc lập.",
+  "cau_ghep": {
+   "dung": {
+    "n": 10,
+    "SUPPORTED": 2,
+    "REFUTED": 0,
+    "KHONG_KET_LUAN": 8
+   },
+   "sai": {
+    "n": 10,
+    "SUPPORTED": 0,
+    "REFUTED": 2,
+    "KHONG_KET_LUAN": 8
+   }
+  },
+  "cau_ghep_bo_sung": {
+   "dung": {
+    "n": 8,
+    "SUPPORTED": 3,
+    "REFUTED": 2,
+    "KHONG_KET_LUAN": 3
+   },
+   "sai": {
+    "n": 8,
+    "SUPPORTED": 0,
+    "REFUTED": 2,
+    "KHONG_KET_LUAN": 6
+   }
+  }
+ },
+ "dau_ma_cuoi": {
+  "tach_y.py": "139fc046744cfa4dd2bc2c0274c7f9b08473648062dd5b9c9f1d56a6b2b36a50",
+  "bao_truc_tuyen.py": "f72247a78745298ddb5c1e1272ef3c09014c6e1a0affe8f7531353a528252b3e",
+  "tim_tavily.py": "84d65d8c5e01fc8eadd3dafcea06e351ec5dacf8bbce10189dedc9631266b429",
+  "ket_luan_tin.py": "40c698e5f7a5d26f2b1b73cdde1f1298fba51d6422fb4f0d6e02d241b3bca10b",
+  "khop_tin.py": "48d981859873e3e90e6af51f89c9cb83946d9432a01bdc136b5c6d065fc44a38",
+  "kiem_tin.py": "f6085b160d36993f80e3655209021bbd2c5facf9a5f429bb0d2904a99ebfe95b",
+  "kho_bao.py": "5d1b19480c93d676ae2b3529700adfa4704216106822010f95b79222c37fdc18",
+  "chi_muc_bao.py": "80e1ef446534ba40b308a40005fac3e3b86228b1c07df52fe8b7b29f6edec0c4"
+ },
+ "lan_hai": {
+  "phien_ban": "140a6a2",
+  "ghi_chu": "Cùng một mã, có và không có Tavily. Không chỉnh mã sau khi thấy điểm. So sánh hai chế độ hợp lệ, mức điểm không phải kết quả độc lập vì câu đã xem ở lần một.",
+  "luot_tavily": 252,
+  "co_tavily": {
+   "tieu_de_moi_bao": {
+    "dung": {
+     "n": 32,
+     "SUPPORTED": 31,
+     "REFUTED": 0,
+     "KHONG_KET_LUAN": 1
+    },
+    "sai": {
+     "n": 58,
+     "SUPPORTED": 0,
+     "REFUTED": 45,
+     "KHONG_KET_LUAN": 13
+    },
+    "ket_luan_dung": 76,
+    "sai_chieu": 0,
+    "khong_ket_luan": 14
+   },
+   "giay_trung_vi": {
+    "moi": 2.6,
+    "khac": 2.6,
+    "tuviet_het": 3.7
+   },
+   "tieu_de_chi_bao_khac": {
+    "dung": {
+     "n": 32,
+     "SUPPORTED": 10,
+     "REFUTED": 0,
+     "KHONG_KET_LUAN": 22
+    },
+    "sai": {
+     "n": 58,
+     "SUPPORTED": 2,
+     "REFUTED": 9,
+     "KHONG_KET_LUAN": 47
+    },
+    "ket_luan_dung": 19,
+    "sai_chieu": 2,
+    "khong_ket_luan": 69
+   },
+   "cau_don": {
+    "dung": {
+     "n": 10,
+     "SUPPORTED": 8,
+     "REFUTED": 0,
+     "KHONG_KET_LUAN": 2
+    },
+    "sai": {
+     "n": 10,
+     "SUPPORTED": 4,
+     "REFUTED": 2,
+     "KHONG_KET_LUAN": 4
+    },
+    "ket_luan_dung": 10,
+    "sai_chieu": 4,
+    "khong_ket_luan": 6
+   },
+   "cau_ghep": {
+    "dung": {
+     "n": 10,
+     "SUPPORTED": 3,
+     "REFUTED": 0,
+     "KHONG_KET_LUAN": 7
+    },
+    "sai": {
+     "n": 10,
+     "SUPPORTED": 0,
+     "REFUTED": 2,
+     "KHONG_KET_LUAN": 8
+    },
+    "ket_luan_dung": 5,
+    "sai_chieu": 0,
+    "khong_ket_luan": 15
+   },
+   "cau_ghep_bo_sung": {
+    "dung": {
+     "n": 8,
+     "SUPPORTED": 4,
+     "REFUTED": 3,
+     "KHONG_KET_LUAN": 1
+    },
+    "sai": {
+     "n": 8,
+     "SUPPORTED": 0,
+     "REFUTED": 5,
+     "KHONG_KET_LUAN": 3
+    },
+    "ket_luan_dung": 9,
+    "sai_chieu": 3,
+    "khong_ket_luan": 4
+   }
+  },
+  "khong_tavily": {
+   "tieu_de_moi_bao": {
+    "dung": {
+     "n": 32,
+     "SUPPORTED": 30,
+     "REFUTED": 0,
+     "KHONG_KET_LUAN": 2
+    },
+    "sai": {
+     "n": 58,
+     "SUPPORTED": 0,
+     "REFUTED": 45,
+     "KHONG_KET_LUAN": 13
+    },
+    "ket_luan_dung": 75,
+    "sai_chieu": 0,
+    "khong_ket_luan": 15
+   },
+   "giay_trung_vi": {
+    "moi": 1.8,
+    "khac": 1.8,
+    "tuviet_het": 2.2
+   },
+   "tieu_de_chi_bao_khac": {
+    "dung": {
+     "n": 32,
+     "SUPPORTED": 9,
+     "REFUTED": 1,
+     "KHONG_KET_LUAN": 22
+    },
+    "sai": {
+     "n": 58,
+     "SUPPORTED": 3,
+     "REFUTED": 7,
+     "KHONG_KET_LUAN": 48
+    },
+    "ket_luan_dung": 16,
+    "sai_chieu": 4,
+    "khong_ket_luan": 70
+   },
+   "cau_don": {
+    "dung": {
+     "n": 10,
+     "SUPPORTED": 6,
+     "REFUTED": 0,
+     "KHONG_KET_LUAN": 4
+    },
+    "sai": {
+     "n": 10,
+     "SUPPORTED": 0,
+     "REFUTED": 3,
+     "KHONG_KET_LUAN": 7
+    },
+    "ket_luan_dung": 9,
+    "sai_chieu": 0,
+    "khong_ket_luan": 11
+   },
+   "cau_ghep": {
+    "dung": {
+     "n": 10,
+     "SUPPORTED": 2,
+     "REFUTED": 0,
+     "KHONG_KET_LUAN": 8
+    },
+    "sai": {
+     "n": 10,
+     "SUPPORTED": 0,
+     "REFUTED": 2,
+     "KHONG_KET_LUAN": 8
+    },
+    "ket_luan_dung": 4,
+    "sai_chieu": 0,
+    "khong_ket_luan": 16
+   },
+   "cau_ghep_bo_sung": {
+    "dung": {
+     "n": 8,
+     "SUPPORTED": 3,
+     "REFUTED": 2,
+     "KHONG_KET_LUAN": 3
+    },
+    "sai": {
+     "n": 8,
+     "SUPPORTED": 0,
+     "REFUTED": 2,
+     "KHONG_KET_LUAN": 6
+    },
+    "ket_luan_dung": 5,
+    "sai_chieu": 2,
+    "khong_ket_luan": 9
+   }
+  }
+ }
+}

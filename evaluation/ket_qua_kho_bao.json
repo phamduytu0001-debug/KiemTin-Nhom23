@@ -1,0 +1,106 @@
+{
+ "given": {
+  "accuracy_all": 0.8099290780141843,
+  "confusion_on_valid": [
+   [
+    201,
+    35,
+    9
+   ],
+   [
+    40,
+    173,
+    18
+   ],
+   [
+    4,
+    28,
+    197
+   ]
+  ],
+  "correct": 571,
+  "f1_macro_on_valid": 0.810354898419985,
+  "failures": {},
+  "n": 705,
+  "predicted": 705
+ },
+ "labels": "Theo nhãn ViFactCheck",
+ "model": "PhoBERT-base (M09)",
+ "product": {
+  "answered": 620,
+  "rejected_without_source": 625,
+  "right_article": 607,
+  "threshold": 0.55,
+  "total": 705,
+  "verdict": {
+   "accuracy_all": 0.7080645161290322,
+   "confusion_on_valid": [
+    [
+     179,
+     20,
+     27
+    ],
+    [
+     45,
+     153,
+     13
+    ],
+    [
+     24,
+     51,
+     107
+    ]
+   ],
+   "correct": 439,
+   "f1_macro_on_valid": 0.7030594881723721,
+   "failures": {
+    "NLI_OVERFLOW": 1
+   },
+   "n": 620,
+   "predicted": 619
+  }
+ },
+ "retrieval": {
+  "article_hit_1": 0.9645390070921985,
+  "article_hit_3": 0.9843971631205674,
+  "article_hit_5": 0.9872340425531915,
+  "mrr_5": 0.9739243498817967,
+  "n": 705
+ },
+ "retrieved": {
+  "0": {
+   "accuracy_all": 0.6921985815602837,
+   "confusion_on_valid": [
+    [
+     186,
+     28,
+     31
+    ],
+    [
+     47,
+     166,
+     18
+    ],
+    [
+     26,
+     66,
+     136
+    ]
+   ],
+   "correct": 488,
+   "evidence_overlap": 0.8909644345809408,
+   "f1_macro_on_valid": 0.6909539863904874,
+   "failures": {
+    "NLI_OVERFLOW": 1
+   },
+   "n": 705,
+   "predicted": 704
+  }
+ },
+ "scope": "DEV_ONLY",
+ "store": {
+  "articles": 832,
+  "passages": 15667,
+  "ready": true
+ }
+}

@@ -1,0 +1,358 @@
+{
+  "experiment": "CONTROLLED_DEV_ONLY-20261225T032634620110Z",
+  "scope": "CONTROLLED_DEV_ONLY",
+  "test_opened": false,
+  "deployment": false,
+  "dataset": "C2-H20-v1",
+  "plan_sha256": "1d37814ca23feda9eed33c89d6929c369f72edd24334ebd6442dd1e80226f9c3",
+  "report_sha256": "6952c959e797a13472900e8257b64da966082f1322aeaa3513037f46c30a2d17",
+  "table_sha256": "dd8e48e0657d3951ff1285f8c3a3b22ac32627ff130b7caaea470ebf72b9ef89",
+  "counts": {
+    "train": {
+      "NEI": 6,
+      "REFUTED": 2,
+      "SUPPORTED": 1
+    },
+    "calibration": {
+      "SUPPORTED": 3,
+      "NEI": 6,
+      "REFUTED": 3
+    },
+    "dev": {
+      "REFUTED": 3,
+      "NEI": 3,
+      "SUPPORTED": 3
+    }
+  },
+  "labels": [
+    "SUPPORTED",
+    "REFUTED",
+    "NEI"
+  ],
+  "seed": 42,
+  "comparison": "9 dev pairs. Rows = reference, columns = prediction. Internal development only.",
+  "models": [
+    {
+      "model_id": "M01",
+      "name": "Logistic Regression",
+      "metrics": {
+        "accuracy": 0.3333333333333333,
+        "precision_macro": 0.1111111111111111,
+        "recall_macro": 0.3333333333333333,
+        "f1_macro": 0.16666666666666666,
+        "log_loss": 1.394782879080128
+      },
+      "confusion": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "run_sha256": "e567d057c59a2760ab484112a7d84bf731a2c2db421e090c20eac0dba145979f",
+      "checkpoint_sha256": "4908c61b8bad1ed0018db5faf9232e658e720c22075b0495e7baedf9dc4df6ab",
+      "device": "cpu",
+      "warnings": []
+    },
+    {
+      "model_id": "M02",
+      "name": "Multinomial Naive Bayes",
+      "metrics": {
+        "accuracy": 0.3333333333333333,
+        "precision_macro": 0.1111111111111111,
+        "recall_macro": 0.3333333333333333,
+        "f1_macro": 0.16666666666666666,
+        "log_loss": 1.4408637599528609
+      },
+      "confusion": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "run_sha256": "5a1bcbcc5da85fe805f270a9646e381c07374daf484f846edcc18a210eb8da3d",
+      "checkpoint_sha256": "3ef05fd7053cfec18e66a894fcf1f824c1268f084d1b59296de5caf5cceecaac",
+      "device": "cpu",
+      "warnings": []
+    },
+    {
+      "model_id": "M03",
+      "name": "Linear SVM",
+      "metrics": {
+        "accuracy": 0.4444444444444444,
+        "precision_macro": 0.30952380952380953,
+        "recall_macro": 0.4444444444444444,
+        "f1_macro": 0.3333333333333333,
+        "log_loss": 1.067380839103905
+      },
+      "confusion": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "run_sha256": "b5975712105bde08fa032688e5c4c92a1ffd35f4786708c982fa7985d3b5ab55",
+      "checkpoint_sha256": "2a44a36ac0104fefa1bfe5048ac7bc7dfa007d8aab176a2fbc621e97661c68a2",
+      "device": "cpu",
+      "warnings": []
+    },
+    {
+      "model_id": "M04",
+      "name": "Decision Tree",
+      "metrics": {
+        "accuracy": 0.3333333333333333,
+        "precision_macro": 0.2222222222222222,
+        "recall_macro": 0.3333333333333333,
+        "f1_macro": 0.25925925925925924,
+        "log_loss": 24.029102259411435
+      },
+      "confusion": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "run_sha256": "7e97f279ba6b5114ed22f0ed2747a77c0bccf5464f551c55bf919d8309d0df14",
+      "checkpoint_sha256": "8d0d11bb2b7a6db92af872c86fd8cb1a31e25c47d88bf8ccfd9672c047dceb71",
+      "device": "cpu",
+      "warnings": []
+    },
+    {
+      "model_id": "M05",
+      "name": "Random Forest",
+      "metrics": {
+        "accuracy": 0.3333333333333333,
+        "precision_macro": 0.1111111111111111,
+        "recall_macro": 0.3333333333333333,
+        "f1_macro": 0.16666666666666666,
+        "log_loss": 1.9181465513647038
+      },
+      "confusion": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "run_sha256": "cb959f368d201894f3d692930d01946e3a3654c71cff0d568816eb4ff844cbb7",
+      "checkpoint_sha256": "273879ff4c78862b8584ff8b0bf8bfead11b364346ab14f8512b8d6069fb6f94",
+      "device": "cpu",
+      "warnings": []
+    },
+    {
+      "model_id": "M06",
+      "name": "K-Nearest Neighbors",
+      "metrics": {
+        "accuracy": 0.3333333333333333,
+        "precision_macro": 0.21666666666666667,
+        "recall_macro": 0.3333333333333333,
+        "f1_macro": 0.2619047619047619,
+        "log_loss": 1.179304466777668
+      },
+      "confusion": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "run_sha256": "0c4a67fc7c43ade4c60c3b1129db56c1088bef63239522791caeb3ae6adb6537",
+      "checkpoint_sha256": "04275e235fc93f7a69ac3fd681d4f427137bf73788049f780e447af5a42ff57c",
+      "device": "cpu",
+      "warnings": []
+    },
+    {
+      "model_id": "M07",
+      "name": "Multi-Layer Perceptron",
+      "metrics": {
+        "accuracy": 0.2222222222222222,
+        "precision_macro": 0.08333333333333333,
+        "recall_macro": 0.2222222222222222,
+        "f1_macro": 0.12121212121212122,
+        "log_loss": 1.6794310495363698
+      },
+      "confusion": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "run_sha256": "4c267559b994e581e90885138079f6542c2760028fc4bfa5e270e94be6f6c2b2",
+      "checkpoint_sha256": "b0daa5f60e00f55e09e27079bbd162bd97fc14b031103ec56358714b082cfb3b",
+      "device": "cpu",
+      "warnings": [
+        "Stochastic Optimizer: Maximum iterations (50) reached and the optimization hasn't converged yet."
+      ]
+    },
+    {
+      "model_id": "M08",
+      "name": "BiLSTM",
+      "metrics": {
+        "accuracy": 0.3333333333333333,
+        "precision_macro": 0.1111111111111111,
+        "recall_macro": 0.3333333333333333,
+        "f1_macro": 0.16666666666666666,
+        "log_loss": 1.252346433420504
+      },
+      "confusion": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "run_sha256": "ab82fb9a009d1995487a4f1a19575328c7b2bd7e742c869b64cebe2f33f63e44",
+      "checkpoint_sha256": "6e469578208d84bccd315ef0f5dea59b638ea213a0942164da4c52ed573be899",
+      "device": "cuda:0",
+      "warnings": []
+    },
+    {
+      "model_id": "M09",
+      "name": "PhoBERT-base",
+      "metrics": {
+        "accuracy": 0.3333333333333333,
+        "precision_macro": 0.1111111111111111,
+        "recall_macro": 0.3333333333333333,
+        "f1_macro": 0.16666666666666666,
+        "log_loss": 1.1674784502485178
+      },
+      "confusion": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "run_sha256": "10c63ae34a140e8b189a88ffb10340416e49aed97f818e7c142888c1777eb384",
+      "checkpoint_sha256": "8f3019d11a3f29eb5962fc41d8cb8a150192746653ce9f1c9cad5433a1dda768",
+      "device": "cuda:0",
+      "warnings": []
+    },
+    {
+      "model_id": "M10",
+      "name": "XLM-RoBERTa-base",
+      "metrics": {
+        "accuracy": 0.3333333333333333,
+        "precision_macro": 0.1111111111111111,
+        "recall_macro": 0.3333333333333333,
+        "f1_macro": 0.16666666666666666,
+        "log_loss": 1.1293165771369145
+      },
+      "confusion": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "run_sha256": "35245a32b72c06f6f2bf1b171f642fcd2d13372b506eedb45dd8c5b41f49d2bc",
+      "checkpoint_sha256": "5a9c5185b578bd319949098ef89cd2d7aec1fe145ae37cb93000988c9f98a048",
+      "device": "cuda:0",
+      "warnings": []
+    }
+  ]
+}

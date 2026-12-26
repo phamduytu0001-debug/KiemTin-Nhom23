@@ -1,0 +1,200 @@
+{
+ "ma": "H-35",
+ "ngay": "2026-12-26",
+ "ban_kiem": {
+  "nghiem_thu_4": "df6083d",
+  "nghiem_thu_5": "b4960d5",
+  "nghiem_thu_6": "7498e88",
+  "kiem_lai_hep": "4b9c513",
+  "ban_cuoi": "d496a09",
+  "doi_chung_truoc_H35": "55f3d92",
+  "nghiem_thu_7": "be9d944",
+  "nghiem_thu_8": "c0b361c",
+  "nghiem_thu_9": "14a4243"
+ },
+ "y_nghia": "Câu do agent kiểm thử tự viết, tự đặt đáp án và khóa trước khi chạy. Chọn theo rủi ro, không đại diện, không gộp với H31 và H32.",
+ "cau_moi": {
+  "vong_5_cau_ghep": {
+   "muc": 30,
+   "dung": 4,
+   "khong_ket_luan": 25,
+   "sai_nghia": 1
+  },
+  "nghiem_thu_4": {
+   "muc": 60,
+   "dung": 26,
+   "khong_ket_luan": 33,
+   "sai_nghia": 1,
+   "tavily": 15,
+   "cau_ghep": {
+    "muc": 24,
+    "dung": 8,
+    "khong_ket_luan": 15,
+    "sai_nghia": 1
+   },
+   "sha256": "c9554f235378c430c286e083739e607e7480c0f4a61f1c5aeb9ad001c6f6df29",
+   "ket_luan": "FAIL"
+  },
+  "nghiem_thu_5": {
+   "muc": 40,
+   "dung": 25,
+   "khong_ket_luan": 13,
+   "sai_nghia": 2,
+   "tavily": 12,
+   "cau_ghep": {
+    "muc": 16,
+    "dung": 8,
+    "khong_ket_luan": 7,
+    "sai_nghia": 1
+   },
+   "sha256": "827936b28c4771c3c61e70770a127d0a272812648a3308f5c573abb80ac7ff5d",
+   "ket_luan": "FAIL"
+  },
+  "nghiem_thu_6": {
+   "muc": 40,
+   "dung": 13,
+   "khong_ket_luan": 27,
+   "sai_nghia": 0,
+   "tavily": 8,
+   "cau_ghep": {
+    "muc": 16,
+    "dung": 5,
+    "khong_ket_luan": 11,
+    "sai_nghia": 0
+   },
+   "sha256": "a79a708a4ec962c8d8f5e94ad63f4dafa9417a400e9f7c0c6cfbfb56890d7adc",
+   "ket_luan": "FAIL"
+  },
+  "nghiem_thu_7": {
+   "muc": 60,
+   "dung": 20,
+   "khong_ket_luan": 36,
+   "sai_nghia": 4,
+   "tavily": 0,
+   "cau_ghep": {
+    "muc": 20,
+    "dung": 2,
+    "khong_ket_luan": 17,
+    "sai_nghia": 1
+   },
+   "sha256": "172035d66e191b92b84689b159e07da1442e564a6eace58c02bb69909ceae6f7",
+   "ket_luan": "FAIL"
+  },
+  "nghiem_thu_8": {
+   "muc": 60,
+   "dung": 15,
+   "khong_ket_luan": 45,
+   "sai_nghia": 0,
+   "tavily": 0,
+   "cau_ghep": {
+    "muc": 25,
+    "dung": 5,
+    "khong_ket_luan": 20,
+    "sai_nghia": 0
+   },
+   "sha256": "a11bb993283feaf7fe5e3898f030df2df821c7d844694aa96f8d901e12c022b2",
+   "ket_luan": "FAIL",
+   "ghi_chu": "Một câu trùng bộ cũ, bỏ đi còn 14 đúng trên 59. Bản be9d944 trên cùng bộ đúng 15, không kết luận 44, sai 1. FAIL do một ca dò ngoài bộ."
+  },
+  "nghiem_thu_9": {
+   "muc": 60,
+   "dung": 18,
+   "khong_ket_luan": 41,
+   "sai_nghia": 1,
+   "tavily": 0,
+   "cau_ghep": {
+    "muc": 18,
+    "dung": 0,
+    "khong_ket_luan": 18,
+    "sai_nghia": 0
+   },
+   "sha256": "40ab3529f55783748c992ced50e3ef4d1754469c9d248102c774085431788e33",
+   "ket_luan": "FAIL",
+   "tin_thuong": {
+    "muc": 40,
+    "dung": 14,
+    "khong_ket_luan": 25,
+    "sai_nghia": 1
+   },
+   "ghi_chu": "Một trong 18 câu đúng dựa vào đoạn lạc đề."
+  }
+ },
+ "cung_28_cau_nghiem_thu_5_tat_tavily": {
+  "55f3d92": {
+   "dung": 11,
+   "khong_ket_luan": 17,
+   "sai_nghia": 0
+  },
+  "b4960d5": {
+   "dung": 18,
+   "khong_ket_luan": 9,
+   "sai_nghia": 1
+  },
+  "ghi_chu": "Hai trong bảy câu đúng tăng thêm dựa vào đoạn không trực tiếp trái với câu."
+ },
+ "cung_32_cau_nghiem_thu_6_tat_tavily": {
+  "55f3d92": {
+   "dung": 5,
+   "sai_nghia": 0
+  },
+  "b4960d5": {
+   "dung": 11,
+   "sai_nghia": 0
+  },
+  "7498e88": {
+   "dung": 11,
+   "sai_nghia": 0
+  }
+ },
+ "loi_ngoai_bo_40": "Ca dò thấy hai kết luận sai (câu chỉ có số bị ghép với dự án khác, câu hồ tiêu bị bác bằng bài về gạo), sửa ở 4b9c513. Lượt kiểm lại hẹp trên 4b9c513 thấy thêm hai câu đúng bị bác oan (cà phê lớn thứ hai, thua Indonesia), sửa ở be9d944 và mới chỉ do agent chính kiểm.",
+ "hoi_quy_be9d944": {
+  "ca_kiem": {
+   "dat": 704,
+   "tong": 704
+  },
+  "bo_ca_qa_truot": 0,
+  "phat_trien_705_da_xem": {
+   "ket_luan": 239,
+   "dung": 225,
+   "sai": 14,
+   "cau_REFUTED_bi_ung_ho": 10
+  },
+  "cau_da_xem_296_tat_tavily": {
+   "dung": 156,
+   "sai": 0,
+   "khong_ket_luan": 140,
+   "truoc_H35": {
+    "dung": 120,
+    "sai": 2,
+    "khong_ket_luan": 174
+   },
+   "ghi_chu": "Dùng để chỉnh luật nên lạc quan."
+  }
+ },
+ "chay_lai_60_cau_nghiem_thu_9_tren_d496a09": {
+  "dung": 20,
+  "khong_ket_luan": 40,
+  "sai_nghia": 0,
+  "ghi_chu": "Câu đã xem, agent chính tự chạy, agent nghiệm thu chưa xét."
+ },
+ "hoi_quy_d496a09": {
+  "ca_kiem": {
+   "dat": 768,
+   "tong": 768
+  },
+  "bo_ca_qa_truot": 0,
+  "phat_trien_705_da_xem": {
+   "ket_luan": 234,
+   "dung": 225,
+   "sai": 9,
+   "cau_REFUTED_bi_ung_ho": 7,
+   "ghi_chu": "Một phần chốt rút ra từ 14 câu sai của bản trước nên lạc quan."
+  },
+  "cau_da_xem_296_tat_tavily": {
+   "dung": 159,
+   "sai": 0,
+   "khong_ket_luan": 137,
+   "ghi_chu": "Dùng để chỉnh luật nên lạc quan."
+  }
+ }
+}

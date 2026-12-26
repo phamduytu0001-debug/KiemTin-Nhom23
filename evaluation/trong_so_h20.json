@@ -1,0 +1,34 @@
+{
+  "M09": {
+    "file": "pytorch_model.bin",
+    "finite": true,
+    "model": "M09",
+    "repo": "vinai/phobert-base",
+    "revision": "ce23bbd954438fd5299906435183a8f9c93d009a",
+    "sha256": "a0b0f0912c710147fbaac015b0a4011216a0061a56c03b840b639e40d3bb49cc",
+    "shape": [
+      1,
+      17,
+      768
+    ],
+    "size": 542923308,
+    "tensors": 197,
+    "training": false
+  },
+  "M10": {
+    "file": "model.safetensors",
+    "finite": true,
+    "model": "M10",
+    "repo": "FacebookAI/xlm-roberta-base",
+    "revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+    "sha256": "6fd4797bc397c3b8b55d6bb5740366b57e6a3ce91c04c77f22aafc0c128e6feb",
+    "shape": [
+      1,
+      19,
+      768
+    ],
+    "size": 1115567652,
+    "tensors": 197,
+    "training": false
+  }
+}

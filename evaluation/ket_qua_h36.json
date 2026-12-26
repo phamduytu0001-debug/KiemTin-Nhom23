@@ -1,0 +1,306 @@
+{
+ "ma": "H-36",
+ "ngay": "2026-12-26",
+ "y_nghia": "Nối thẩm định bằng chứng S04 và mức đủ S06 vào trang Kiểm Tin. Không huấn luyện lại, không đổi ngưỡng mô hình.",
+ "ban_kiem": {
+  "truoc": "d496a09",
+  "eval02": "e2e6485",
+  "hien_tai": "029a744"
+ },
+ "eval02": {
+  "nguoi_kiem": "Codex, công cụ AI độc lập với phần viết mã",
+  "khoa_truoc": "lock.json sha256 73705a69aab84aed43e576280c14ecb34d3200206a92dc74dd1a2f5fda7cc167",
+  "trang_gia_lap": {
+   "ca": 70,
+   "khop_moi_tieu_chi": 65,
+   "trai_chieu_doi_so_ban_sao": {
+    "ca": 15,
+    "truoc_giu_mau_thuan": 6,
+    "sau_giu_mau_thuan": 15
+   },
+   "mot_nguon_hoac_ban_sao": {
+    "ca": 6,
+    "truoc_co_diem": 6,
+    "sau_co_diem": 0
+   },
+   "ngay_truoc_su_viec": {
+    "ca": 10,
+    "truoc_ung_ho": 10,
+    "sau_ung_ho": 0
+   },
+   "doi_chung_ngay_hop_le": {
+    "ca": 5,
+    "sau_du_can_cu": 4,
+    "sau_han_che": 1
+   }
+  },
+  "cau_that_cho_san_bai": {
+   "cau": 30,
+   "bai": 15,
+   "dung_chieu": 14,
+   "nguoc_chieu": 1,
+   "khong_ket_luan": 15,
+   "co_diem_truoc": 15,
+   "co_diem_sau": 0
+  },
+  "ket_luan": "Hai lỗi P0 của review01 đạt. Chưa nghiệm thu toàn luồng tại e2e6485."
+ },
+ "bo_ca_qa_ngoai_tuyen_8d2cfe9": {
+  "truot": 0
+ },
+ "tai_kiem_1918982": {
+  "nguoi_kiem": "Codex, dùng lại bộ eval02 đã xem",
+  "trang_gia_lap": {
+   "ca": 70,
+   "khop": 70
+  },
+  "ca_bien": {
+   "ca": 16,
+   "khop": 16
+  },
+  "bien_the_moi": {
+   "ca": 12,
+   "khop": 12
+  },
+  "cau_that_cho_san_bai": {
+   "cau": 30,
+   "dung_chieu": 13,
+   "nguoc_chieu": 1,
+   "khong_ket_luan": 16,
+   "co_diem": 0
+  },
+  "ghi_chu": "Câu ngược chiều vẫn là câu ở eval02. Một câu bác bỏ đúng bị mất do chốt mới. Cả hai sửa ở 855bf11, Codex chưa kiểm lại.",
+  "loi_ca_moi": "F09: tin về sinh viên bác bỏ câu về học sinh, ghi đủ căn cứ. Sửa ở e80f7c5."
+ },
+ "eval03_1918982": {
+  "nguoi_kiem": "Codex",
+  "khoa_truoc": "lock.json sha256 f24c4bb7dd2c26e069d96be446f1ce5539ad8be0727f4968855eaaae6c76fee3",
+  "trang_gia_lap": {
+   "ca": 30,
+   "khop": 26,
+   "khong_ket_luan_du_co_can_cu": 3,
+   "bac_bo_sai_muc_du": 1
+  },
+  "tin_that_tu_tim": {
+   "cau": 40,
+   "cap": 20,
+   "cau_ghep": 16,
+   "dung_chieu": 14,
+   "nguoc_chieu": 1,
+   "khong_ket_luan": 25,
+   "du_can_cu": 2,
+   "du_can_cu_dung": 2
+  },
+  "ket_luan": "Chưa đạt nghiệm thu S03–S06 trên 1918982."
+ },
+ "chay_lai_eval03_sau_sua": {
+  "nguoi_chay": "Claude, bên sửa mã, trên câu đã xem",
+  "trang_gia_lap": {
+   "ca": 30,
+   "khop": 27,
+   "nguoc_chieu": 0
+  },
+  "doi_chung_bo_sung": {
+   "ca": 8,
+   "khop": 7,
+   "nguoc_chieu": 0
+  },
+  "tin_that_tu_tim": {
+   "cau": 40,
+   "dung_chieu": 14,
+   "nguoc_chieu": 0,
+   "khong_ket_luan": 26
+  },
+  "ghi_chu": "Đo trước khi sửa T20a. T20a chạy lại riêng cho ủng hộ, mức hạn chế."
+ },
+ "nghiem_thu_doc_lap": {
+  "ho_so": "runtime/nghiem-thu-H36/",
+  "ghi_chu": "Agent AI khác soạn và khóa đáp án trước khi chạy. Mỗi lượt đo một bản mã, không cộng gộp.",
+  "luot_muoi": {
+   "ma": "3e489fc",
+   "tin_that": {
+    "cau": 40,
+    "dung": 18,
+    "khong_ket_luan": 22,
+    "nguoc_chieu": 0,
+    "du_can_cu": 0,
+    "cau_ghep": 14,
+    "cau_ghep_dung": 4
+   },
+   "gia_lap": {
+    "ca": 24,
+    "dat": 23,
+    "cap_chi_doi_nguon": 17,
+    "cap_doi_ket_qua": 16
+   },
+   "de_xuat": "PASS"
+  },
+  "kiem_lai_1": {
+   "ma": "3d2f78e",
+   "cu": {
+    "cau": 64,
+    "xau_di": 0
+   },
+   "gia_lap_moi": {
+    "ca": 16,
+    "dat": 13,
+    "nguoc_chieu": 0
+   },
+   "de_xuat": "CONDITIONAL",
+   "ghi_chu": "Hai bản sửa làm mất hai kết luận đúng. Phát hiện 3e489fc cho điểm lời “dường như”."
+  },
+  "kiem_lai_2": {
+   "ma": "c868ac6",
+   "cu": {
+    "cau": 64,
+    "xau_di": 0
+   },
+   "ca_16": {
+    "ca": 16,
+    "dat": 15
+   },
+   "gia_lap_moi": {
+    "ca": 10,
+    "dat": 8,
+    "nguoc_chieu": 0
+   },
+   "de_xuat": "CONDITIONAL",
+   "ghi_chu": "NT13-01, NT13-02 sửa ở f696129."
+  },
+  "truc_tuyen_tavily": {
+   "ma": "f696129",
+   "luot_tavily": 49,
+   "tin_that": {
+    "cau": 42,
+    "dung": 22,
+    "khong_ket_luan": 17,
+    "nguoc_chieu": 3
+   },
+   "tat_tavily": {
+    "dung": 15,
+    "khong_ket_luan": 25,
+    "nguoc_chieu": 2
+   },
+   "gia_lap_moi": {
+    "ca": 6,
+    "dat": 4
+   },
+   "de_xuat": "FAIL",
+   "ghi_chu": "Một trong ba câu ngược (E23) có đáp án người chấm nghi ghi sai. Lỗi sửa ở 0413845."
+  },
+  "truc_tuyen_tavily_lan_hai": {
+   "ma": "0413845",
+   "luot_tavily": 41,
+   "tin_that": {
+    "cau": 34,
+    "dung": 22,
+    "khong_ket_luan": 12,
+    "nguoc_chieu": 0,
+    "du_can_cu": 3
+   },
+   "tat_tavily": {
+    "dung": 18,
+    "khong_ket_luan": 16,
+    "nguoc_chieu": 0
+   },
+   "gia_lap_moi": {
+    "ca": 12,
+    "dat": 9,
+    "ket_luan_thieu_can_cu": 1
+   },
+   "de_xuat": "FAIL",
+   "ghi_chu": "Phần tin thật PASS, phần giả lập FAIL. Lỗi sửa ở 3991f65."
+  },
+  "kiem_lai_3": {
+   "ma": "3991f65",
+   "luot_tavily": 0,
+   "tin_that_da_xem_tat_tavily": {
+    "cau_42": {
+     "dung": 19,
+     "khong_ket_luan": 23,
+     "nguoc_chieu": 0
+    },
+    "cau_34": {
+     "dung": 17,
+     "khong_ket_luan": 17,
+     "nguoc_chieu": 0
+    }
+   },
+   "gia_lap_moi": {
+    "ca": 18,
+    "dat": 14,
+    "nguoc_chieu": 2
+   },
+   "de_xuat": "FAIL",
+   "ghi_chu": "Hai ca ngược ở mức hạn chế. Lỗi NT16-01, NT16-02 sửa ở 3925816."
+  },
+  "luot_chot": {
+   "ma": "3925816",
+   "luot_tavily": 0,
+   "tin_that_da_xem_tat_tavily": {
+    "cau_42": {
+     "dung": 19,
+     "khong_ket_luan": 23,
+     "nguoc_chieu": 0
+    },
+    "cau_34": {
+     "dung": 17,
+     "khong_ket_luan": 17,
+     "nguoc_chieu": 0
+    }
+   },
+   "gia_lap_moi": {
+    "ca": 8,
+    "dat": 3,
+    "khong_ket_luan": 5,
+    "nguoc_chieu": 0
+   },
+   "de_xuat": "FAIL",
+   "de_xuat_ca_moc": "CONDITIONAL",
+   "ghi_chu": "Điều kiện NT17-01 sửa ở 029a744, bên sửa mã tự chạy lại, chưa có lượt độc lập trên bản này."
+  }
+ },
+ "phat_lai_42_cau_da_xem": {
+  "ma": "0413845",
+  "dung": 27,
+  "khong_ket_luan": 14,
+  "lech": 1,
+  "ghi_chu": "Dùng danh sách bài Tavily đã lưu, không gọi thêm. Câu đã xem nên chỉ là hồi quy."
+ },
+ "hoi_quy_029a744": {
+  "ca_kiem": {
+   "dat": 800,
+   "tong": 800
+  },
+  "phat_trien_705_da_xem": {
+   "ket_luan": 232,
+   "dung": 224,
+   "sai": 8,
+   "du_can_cu": 0,
+   "han_che": 232,
+   "cau_REFUTED_bi_ung_ho": 6
+  },
+  "cau_da_xem_296_tat_tavily": {
+   "dung": 158,
+   "sai": 0,
+   "khong_ket_luan": 138,
+   "du_can_cu": 10,
+   "han_che": 148,
+   "trai_chieu": 1
+  },
+  "ghi_chu": "Câu đã xem, dùng để chỉnh luật nên lạc quan."
+ },
+ "phat_lai_cau_da_xem_029a744": {
+  "cau_42": {
+   "dung": 27,
+   "khong_ket_luan": 14,
+   "lech": 1
+  },
+  "cau_34": {
+   "dung": 22,
+   "khong_ket_luan": 12,
+   "lech": 0
+  },
+  "ghi_chu": "Bên sửa mã tự chạy, dùng danh sách bài Tavily đã lưu, không gọi thêm. Câu đã xem nên chỉ là hồi quy."
+ }
+}

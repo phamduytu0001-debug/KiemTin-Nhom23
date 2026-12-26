@@ -1,0 +1,16 @@
+/runtime/
+/data/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+*.dpapi
+*.key
+*.pem
+*.bin
+*.pt
+*.safetensors
+*.parquet
+*.sqlite*
+*.zip

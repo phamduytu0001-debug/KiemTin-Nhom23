@@ -1,0 +1,1920 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Kiểm Tin · Đối chiếu tin tức tiếng Việt</title>
+<style>
+:root{
+  color-scheme:light;
+  --ink:#122d28; --teal:#006448; --sea:#dff4e9; --rust:#b02433; --sand:#ffe7dc;
+  --muted:#51665f; --line:#d5dfdb; --page:#f3f6f3; --paper:#fff; --gold:#ffd469;
+  --serif:Cambria,"Times New Roman",serif;
+  --display:"Segoe UI Black","Arial Black","Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.55 "Segoe UI",Arial,sans-serif}
+button,textarea,input{font:inherit;color:inherit}
+button,a,input[type=checkbox],label,summary{cursor:pointer}
+button{border:none;padding:0;background:none}
+a{color:var(--teal);text-underline-offset:4px}
+a:hover{text-decoration-thickness:2px}
+button:disabled{cursor:not-allowed;opacity:.6}
+:focus-visible{outline:3px solid #af5116;outline-offset:4px}
+h1,h2,h3,h4,p,blockquote{margin:0}
+h1,h2,h3{line-height:1.18}
+svg{display:block;flex-shrink:0}
+.icon{width:20px;height:20px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.wrap{width:min(1160px,90%);margin:0 auto}
+.row{display:flex;align-items:center;gap:10px}
+.between{justify-content:space-between}
+header{background:#062d26;color:white;border-bottom:1px solid #ffffff26;position:relative;z-index:2}
+header :focus-visible{outline-color:var(--gold)}
+.mast{min-height:76px;gap:36px}
+.brand{font:900 26px/1 var(--display);letter-spacing:-1.1px;color:white;text-decoration:none;gap:9px;white-space:nowrap;transform:skew(-7deg)}
+nav{align-self:stretch;gap:30px!important;font-size:15px}
+nav a{display:flex;align-items:center;position:relative;color:#dbeae5;font-weight:600;text-decoration:none}
+nav a:hover,nav a:focus-visible{color:var(--gold)}
+body:not(:has(.learn:target)) nav a:first-child,
+body:has(#guide:target) nav a[href="#guide"],
+body:has(#method:target) nav a[href="#method"],
+body:has(#experiment:target) nav a[href="#experiment"]{color:var(--gold);box-shadow:inset 0 -3px var(--gold)}
+.source-count{margin-left:auto;color:#dbeae5;font-size:14px;font-weight:600;gap:9px}
+.source-count .icon{width:18px;height:18px;color:#86d9b1}
+.hero{background:radial-gradient(ellipse at 73% 38%,#09634c,transparent 55%),linear-gradient(115deg,#082f29,#034836 75%,#074330);position:relative;overflow:hidden;color:white}
+.intro{position:relative;isolation:isolate;padding:clamp(32px,3.1vw,45px) 0 clamp(88px,7.4vw,104px)}
+.kicker{display:flex;align-items:center;gap:10px;color:var(--teal);text-transform:uppercase;font-size:12px;letter-spacing:.14em;font-weight:700;line-height:1.5}
+.kicker:before{content:"";display:inline-block;width:29px;height:12px;transform:skew(-25deg);background:linear-gradient(90deg,currentColor 0 47%,transparent 47% 56%,currentColor 56% 77%,transparent 77% 86%,currentColor 86%)}
+.intro .kicker{color:var(--gold);margin-left:3px}
+.intro .kicker:before{background:linear-gradient(90deg,#ed3945 0 47%,transparent 47% 56%,#ed3945 56% 77%,transparent 77% 86%,currentColor 86%)}
+h1{font:900 clamp(46px,5.1vw,72px)/1.07 var(--display);letter-spacing:-.043em;margin:12px 0 18px;transform:skew(-6deg);width:fit-content}
+h1 em{color:var(--gold);font-style:normal}
+.lede{max-width:min(49%,490px);color:#e2efeb;font-size:18px;line-height:1.55}
+.art{position:absolute;z-index:-1;width:auto;height:100%;top:0;right:-8%;mask-image:linear-gradient(to left,transparent,#000 14%)}
+.workspace{position:relative;margin-top:-56px;display:grid;grid-template-columns:minmax(0,2.05fr) minmax(0,1fr);background:white;border:1px solid #d5dfdb;border-radius:18px;box-shadow:0 9px 28px -12px #13393135}
+.editor{padding:0 30px 24px;min-width:0}
+.modes{border-bottom:1px solid var(--line);height:64px;gap:28px}
+.mode{height:100%;font-size:16px;font-weight:650;color:var(--muted);position:relative;gap:8px}
+.mode[aria-pressed=true],.mode:hover{color:var(--teal)}
+.mode[aria-pressed=true]:after{position:absolute;content:"";bottom:-1px;left:0;right:0;height:3px;border-radius:4px;background:var(--teal)}
+.text-button{color:var(--muted);font-size:14px;gap:6px}
+.text-button:hover{color:var(--rust)}
+#clear{margin-left:auto;min-height:40px}
+.text-button .icon{width:16px;height:16px}
+textarea,#url{width:100%;padding:0;border:0;background:transparent;display:block;line-height:1.55;font-size:18px}
+textarea{min-height:118px;resize:vertical;max-height:55vh}
+#url{height:45px}
+::placeholder{color:#62746e;opacity:1}
+.entry{padding:17px 0 12px}
+.entry:focus-within{box-shadow:inset 0 -2px var(--teal)}
+textarea:focus,#url:focus{outline:none}
+.hint,.meta,.count{font-size:14px;color:var(--muted)}
+.count{text-align:right;font-variant-numeric:tabular-nums;padding-top:4px}
+.input-foot{flex-wrap:wrap;gap:4px}
+.input-foot .count{margin-left:auto}
+.shortcut{font-size:13px;color:var(--muted);padding-top:4px}
+kbd{font:600 12px/1.4 "Segoe UI",Arial,sans-serif;background:var(--page);border:1px solid var(--line);border-radius:4px;padding:2px 5px}
+@media(max-width:510px),(pointer:coarse){.shortcut{display:none}}
+.url-note{margin:6px 0}
+.controls{border-top:1px solid var(--line);padding-top:18px;gap:14px;flex-wrap:wrap}
+.controls .icon{width:18px}
+input[type=checkbox]{width:18px;height:18px;margin:0;accent-color:var(--teal);flex-shrink:0}
+#live-option{font-size:15px;font-weight:600;min-height:40px}
+.cta{font-weight:700;color:white;background:#bb2131;border-radius:10px;padding:13px 27px;justify-content:center;min-height:52px;font-size:17px}
+.cta:hover:not(:disabled){background:#9f1123}
+.cta .icon{height:22px;width:22px;stroke-width:2.2}
+#online-note,#consent{margin:0 0 15px;padding:12px;border-radius:9px;background:var(--sand);font-size:14px;color:#7c351d}
+#consent{background:#ecf2f0;color:var(--ink);align-items:flex-start}
+#consent input{margin-top:2px}
+#preview{margin:0 0 14px;overflow-wrap:anywhere;font-size:14px}
+#excerpt{white-space:pre-wrap;max-height:17rem;overflow:auto;padding:14px;background:#f4f7f5;border:1px solid #c4d6cf;border-radius:9px;font:inherit;line-height:1.65}
+.alert{color:#913b22;margin-top:14px;overflow-wrap:anywhere;font-size:15px}
+.alert button{font-weight:700;text-decoration:underline;margin-left:10px}
+#tracking{margin-top:16px;gap:12px;flex-wrap:wrap;scroll-margin:16px}
+#tracking>div{flex:1 1 230px;min-width:0}
+#busy{color:var(--teal);font-size:15px;font-weight:650}
+#progress-counts:not(:empty){margin-top:4px}
+#cancel,.download{min-height:44px;padding:9px 15px;border-radius:9px;font-weight:650;font-size:15px}
+#cancel{border:1px solid #ba4651;color:var(--rust)}
+#cancel:hover:not(:disabled){background:#ffefef}
+.download{background:var(--teal);color:white;justify-content:center}
+.download:hover{background:#014c39}
+#busy:not([hidden]){display:flex;align-items:center;gap:8px}
+#busy:before{content:"";display:inline-block;width:15px;height:15px;border:2px solid #d2e1da;border-top-color:var(--teal);border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.samples{margin:24px 0;border-left:1px solid var(--line);padding:4px 30px;min-width:0}
+.samples-title{font-weight:700;font-size:18px;gap:9px;letter-spacing:-.02em}
+.samples-title .icon{color:var(--teal);width:22px;height:22px}
+.samples .hint{margin-top:6px}
+#samples{margin-top:5px}
+#opposite-pair{margin-top:12px;background:var(--sea);color:#054739;border:0;border-left:4px solid var(--teal);border-radius:0 9px 9px 0;padding:10px 13px;gap:9px}
+#opposite-pair:hover:not(:disabled){background:#ceefde}
+#opposite-pair strong{display:block;font-size:16px}
+#opposite-pair small{display:block;font-size:14px;font-weight:500;margin-top:2px}
+#opposite-pair .icon{color:inherit;flex:none}
+#samples .sample{padding:11px 0;min-height:44px}
+#samples .sample:first-child{border-top:0}
+.sample{display:flex;width:100%;align-items:center;text-align:left;gap:15px;padding:15px 0;border-top:1px solid var(--line);font-weight:600;line-height:1.4;overflow-wrap:anywhere}
+.index{font:italic 700 16px/1.5 "Bahnschrift","Segoe UI",sans-serif;color:var(--teal);font-variant-numeric:tabular-nums}
+.sample .icon{margin-left:auto;color:var(--muted);width:18px}
+.sample:hover:not(:disabled),.sample:hover .icon,.sample:hover .index{color:#b02433}
+.sample:hover span:nth-child(2){text-decoration:underline;text-underline-offset:4px}
+.learn{padding:29px 0 32px;scroll-margin-top:18px}
+#model-list{border-top:1px solid var(--line);margin:0;padding:16px 0 20px}
+#model-list summary{font-weight:700;min-height:42px;padding:8px 0}
+#model-list td{font-variant-numeric:tabular-nums}
+#model-list .switch{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 12px}
+#model-list .switch button{border:1px solid var(--line);font-size:15px;font-weight:650;border-radius:8px;padding:9px 15px;background:var(--paper)}
+#model-list .switch button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:white}
+#study-note{margin:10px 0 18px;max-width:95ch}
+#study-note strong{color:var(--teal)}
+#by-class{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,410px),1fr));gap:clamp(16px,3vw,38px);margin:20px 0}
+#by-class section{min-width:0}
+#by-class select{font:inherit;font-weight:600;padding:8px;color:var(--ink);width:100%;border:1px solid var(--line);border-radius:7px;background:white}
+#by-class label{display:block;color:var(--ink);font-weight:700;font-size:18px;margin-bottom:7px}
+#by-class p,#correct-counts{font-size:14px;white-space:normal}
+#correct-counts{display:block;font-weight:600;color:var(--teal);margin-top:10px}
+#bars button{display:grid;align-items:center;grid-template-columns:45px 1fr 69px;text-align:right;font-size:14px;font-variant-numeric:tabular-nums;min-height:38px;width:100%;border-radius:4px;padding:0 7px}
+#bars button b{text-align:left}
+#bars button:hover{background:var(--sea)}
+#bars button[aria-pressed=true]{color:white;background:var(--teal);font-weight:700}
+#bars span{height:11px;background:#dfe9e4;border-radius:2px}
+#bars i{display:block;height:100%;background:var(--teal);border-radius:2px}
+#bars [aria-pressed=true] i{background:var(--gold)}
+#by-class table{table-layout:fixed;border:1px solid var(--line);background:white}
+#by-class :is(th,td){min-width:0;padding:7px 2px;text-align:center;font-size:clamp(12px,1.1vw,14px);line-height:1.3;overflow-wrap:anywhere}
+#by-class th:first-child{width:28%;position:static}
+#matrix td{font-weight:700;font-size:18px;color:var(--ink)}
+#matrix td.correct{background:var(--sea);color:var(--teal)}
+#matrix td.risk{background:var(--sand);color:var(--rust)}
+#risk-note{border-left:3px solid var(--rust);padding-left:10px;color:var(--ink)}
+#model-list tr.selected>*{background:var(--sea)}
+.scroll-hint{display:none}
+.table-wrap{max-width:100%;overflow:auto;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:15px}
+thead{background:#e5efeb;color:var(--ink)}
+th,td{padding:12px 16px;text-align:center;min-width:105px}
+tbody tr:not(:first-child)>*{border-top:1px solid var(--line)}
+th:first-child{text-align:left;position:sticky;left:0;background:inherit;box-shadow:1px 0 var(--line);min-width:155px}
+thead tr{background:#e5efeb}
+tbody tr{background:white}
+tbody tr:hover{background:#f4faf7}
+tbody th{font-weight:600;color:var(--ink)}
+tbody th span{font-weight:700;color:var(--teal);padding-right:12px}
+.guide{padding-top:40px}
+.guide>p{color:var(--muted);margin:12px 0;max-width:80ch}
+.guide details{max-width:83ch}
+.guide summary{padding:10px 0}
+.guide details p{margin:6px 0}
+#see-models{font-weight:650;display:inline-block;padding:12px 0}
+h2{font-size:clamp(26px,2.3vw,32px);letter-spacing:-.035em;font-weight:750}
+.guide-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin:23px 0 0}
+.guide-grid>div{border-left:1px solid var(--line);padding-left:22px}
+.guide-grid>div:first-child{border-left:none;padding-left:0}
+.guide-grid p{font-size:15px;margin-top:8px;color:var(--muted)}
+.explain{display:grid;grid-template-columns:1fr 1fr;gap:56px;border-top:1px solid var(--line)}
+.explain h2{font-size:23px;margin-bottom:14px}
+.explain p,.explain li{color:var(--muted);font-size:15px;overflow-wrap:anywhere}
+.explain p+p{margin-top:9px}
+.explain ol{margin:0;padding-left:20px}
+.explain li+li{margin-top:5px}
+.learn:target h2{color:var(--teal);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.badge{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:650;padding:5px 12px;border-radius:8px;line-height:1.45}
+.badge .icon{width:17px;height:17px;stroke-width:2}
+.SUPPORTED{color:#005f51;background:var(--sea)}
+.REFUTED{color:#993f22;background:var(--sand)}
+.LEAN_SUPPORTED{color:#005f51;background:var(--paper);box-shadow:inset 0 0 0 1.5px #5aa58c}
+.LEAN_REFUTED{color:#993f22;background:var(--paper);box-shadow:inset 0 0 0 1.5px #d08a6c}
+.NEI{color:#324e64;background:#e1ebf1}
+.UNASSESSED{color:#515452;background:#ebede9}
+footer{border-top:1px solid var(--line);padding:20px 0 32px;color:var(--muted);font-size:13px;flex-wrap:wrap}
+#result{scroll-margin-top:18px;margin:44px auto 2px;max-width:930px;overflow-wrap:anywhere}
+#result:focus{outline:none}
+#result h2{margin:11px 0 8px}
+.report-head{flex-wrap:wrap;gap:12px;margin-bottom:16px}
+.report-head>div{flex:1 1 420px;min-width:0}
+.coverage{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:14px;background:white;margin:16px 0}
+.coverage div{padding:10px 19px}
+.coverage div+div{border-left:1px solid var(--line)}
+.coverage dt{color:var(--muted);font-size:15px;font-weight:600}
+.coverage dd{margin:4px 0 0;font:750 22px/1.25 var(--display);color:var(--teal);font-variant-numeric:tabular-nums}
+.coverage small{font-size:16px;color:var(--muted);font-weight:500}
+.comparison{margin:20px 0 12px;border-radius:12px;border:1px solid var(--line);padding:15px clamp(10px,2vw,20px);background:white}
+.comparison h3{font-size:19px;padding-bottom:10px}
+.comparison dl{display:grid;grid-template-columns:minmax(0,1fr) repeat(2,minmax(138px,auto));gap:8px 16px;align-items:center;margin:0;padding:9px 0;border-top:1px solid var(--line);font-size:15px}
+.comparison dd{margin:0;min-width:0}
+.comparison dd span{display:block;font-size:13px;color:var(--muted)}
+.comparison dd strong{display:block;color:var(--ink)}
+.comparison .different strong{color:var(--rust)}
+.comparison dt{grid-row:span 2;align-self:center}
+.comparison .hint{border-top:1px solid var(--line);padding-top:10px}
+@media(max-width:720px){
+ .comparison dl{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ .comparison dt{grid-column:1/-1;grid-row:auto}
+ .comparison dd strong{font-size:14px}
+}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.filters button{font-weight:600;font-size:14px;padding:10px 13px;border-radius:8px;border:1px solid #bdcec6;min-height:44px}
+.filters button[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+.filters button:hover:not(:disabled){border-color:var(--teal)}
+.scope strong{display:block;margin-bottom:5px}
+.scope.partial{color:var(--ink);background:white;border-color:#8a5a00}
+.claim .critical{color:var(--rust)}
+.claim details:not(.ai){font-size:15px}
+.scope{margin:20px 0;padding:16px 20px;background:#e5efeb;border-left:4px solid var(--teal);color:#214d49}
+.scope p+p{margin-top:5px}
+.warnings{background:white;border:1px solid #c3b48c;padding:12px 20px;border-radius:10px;margin:14px 0;list-style-position:inside;font-size:15px}
+.claims{display:grid;gap:19px;margin-top:19px}
+.claim{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:clamp(19px,3vw,31px)}
+.claim .row{flex-wrap:wrap}
+.claim h3{margin:13px 0 10px;font-size:clamp(20px,1.9vw,25px);line-height:1.28;letter-spacing:-.015em}
+.claim p{line-height:1.65}
+.claim-number{font-size:13px;text-transform:uppercase;letter-spacing:.09em;font-weight:700;color:var(--muted)}
+.ideas{list-style:none;padding:0;margin:18px 0 0}.ideas>li{border-top:1px solid var(--line);padding:14px 0 6px}.ideas .row{align-items:flex-start;gap:12px}.ideas .badge{flex:none}
+.source{border-top:1px solid var(--line);margin-top:22px;padding-top:18px}
+.source h4{margin:6px 0 10px;font-size:18px}
+.source a{display:inline;overflow-wrap:anywhere}
+.source a svg{display:inline-block;vertical-align:middle;margin-left:7px;width:17px;height:17px}
+blockquote{border-left:3px solid #cbd9cf;padding:5px 0 5px 17px;white-space:pre-wrap;font:18px/1.6 var(--serif)}
+details{margin-top:16px;color:var(--muted)}
+summary{font-weight:600;cursor:pointer;color:var(--teal);padding:4px 0}
+details p{margin:10px 0;white-space:pre-wrap}
+.claim blockquote{color:var(--ink)}
+.ai{font-size:15px;background:#f3f6f4;border-radius:10px;padding:10px 17px}
+.ai summary{color:var(--ink)}
+.ai meter{accent-color:var(--teal);width:100%;height:18px}
+.ai .distribution{display:grid;gap:6px 12px;grid-template-columns:minmax(145px,auto) 1fr 64px;align-items:center;margin:12px 0}
+.ai .distribution span:nth-child(3n){text-align:right;font-variant-numeric:tabular-nums}
+.skip{position:absolute;left:16px;top:-80px;z-index:9;background:white;color:var(--teal);font-weight:700;padding:11px 18px;border-radius:0 0 9px 9px}
+.skip:focus{top:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.CONFLICT{color:#694200;background:#fdecc0}
+.FAILED{color:#404341;background:#fff;outline:1px dashed #7b807d;outline-offset:-1px}
+.SKIPPED{color:#515452;background:#ebede9}
+.alert.calm{color:#214d49}
+#chars.over{color:var(--rust);font-weight:700}
+#steps{list-style:none;display:flex;flex-wrap:wrap;gap:6px 16px;margin:12px 0 4px;padding:0;font-size:14px;color:var(--muted)}
+#steps li{display:flex;align-items:center;gap:6px}
+#steps li:before{content:"";width:11px;height:11px;border-radius:50%;border:2px solid #8ba19a;flex:none}
+#steps .done{color:var(--teal)}
+#steps .done:before{background:var(--teal);border-color:var(--teal)}
+#steps [aria-current]{color:var(--ink);font-weight:700}
+#steps [aria-current]:before{border-color:var(--teal);box-shadow:0 0 0 3px var(--sea)}
+.verdict{border-radius:12px;border-left:6px solid;padding:15px 20px;margin:16px 0}
+.PARTIAL{color:#214d49;background:#e5efeb}
+.verdict h3{font-size:clamp(20px,1.9vw,24px);display:flex;gap:10px}
+.verdict h3 .icon{width:27px;height:27px;stroke-width:2;margin-top:1px}
+.verdict p{color:var(--ink);margin-top:6px}
+.jump{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;min-height:36px;margin-right:18px}
+.score{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:14px;background:white;margin:16px 0}
+.score>div{padding:13px 19px}
+.score>div+div{border-left:1px solid var(--line)}
+.score dt{font-weight:600;font-size:15px;color:var(--muted)}
+.score dl{margin:0}
+.score dd{margin:0;font-size:14px;color:var(--muted)}
+.score dd:nth-of-type(1){font:750 34px/1.25 var(--display);color:var(--ink);font-variant-numeric:tabular-nums}
+.score dd small{font-size:17px;color:var(--muted)}
+.score .none{font-size:23px!important;line-height:1.85!important}
+.score details{grid-column:1/-1;margin:0;border-top:1px solid var(--line);padding:9px 19px;font-size:15px}
+.overview{list-style:none;margin:14px 0 0;padding:0;border:1px solid var(--line);border-radius:14px;background:white;overflow:hidden}
+.overview li+li{border-top:1px solid var(--line)}
+.overview button{display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;text-align:left;padding:11px 18px;min-height:48px}
+.overview button:hover{background:#f4faf7}
+.overview button:focus-visible{outline-offset:-3px}
+.overview button>span:nth-child(2){display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.overview em{font-style:normal;font-weight:700;color:var(--rust)}
+.section-title{font-size:21px;margin-top:28px}
+.claim{scroll-margin-top:14px;border-left:6px solid #a7afab}
+.claim:focus{outline:3px solid #af5116;outline-offset:3px}
+.claim[data-status=SUPPORTED]{border-left-color:#00805f}
+.claim[data-status=REFUTED]{border-left-color:#b8431c}
+.claim[data-status=LEAN_SUPPORTED]{border-left:6px double #00805f}
+.claim[data-status=LEAN_REFUTED]{border-left:6px double #b8431c}
+.verdict.LEAN_SUPPORTED,.verdict.LEAN_REFUTED{box-shadow:inset 0 0 0 1px currentColor}
+.ground{background:#f1f6f4;border-radius:10px;padding:13px 16px;margin-top:16px}
+.ground strong{display:block;margin-bottom:3px}.ground p{margin:0}
+.ground .meta{margin-top:6px}.ground details{margin-top:8px}
+.tier{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:7px;border:2px solid var(--ink);font-weight:800;font-size:15px;line-height:1;vertical-align:middle;position:relative;top:-1px;margin-right:8px;background:var(--paper);color:var(--ink)}
+.tier.A{background:var(--ink);color:#fff}.tier.C{border-style:dashed;border-color:var(--muted);color:var(--muted)}.tier.D{border-color:#dfe5e3;background:#dfe5e3;color:#46564f}
+.tiers{scroll-margin-top:18px;margin-top:30px}.tiers h3{font-size:21px}.tiers>p{color:var(--muted);margin:10px 0;max-width:80ch}.tiers .guide-grid strong{font-size:16px}
+.tiers ol{margin:10px 0 0;padding-left:22px;max-width:80ch}.tiers li{margin:6px 0}.tiers:target h3{color:var(--teal);text-decoration:underline;text-underline-offset:6px}
+.rating{font-size:15px;margin-top:12px}.rating summary{font-weight:650}
+.rating ul{margin:8px 0 0;padding-left:20px}.rating li{margin:4px 0;line-height:1.5}
+.rating h5{margin:12px 0 0;font-size:14px}
+.facts{display:grid;grid-template-columns:minmax(130px,max-content) 1fr;gap:7px 16px;margin:12px 0 0}.facts dt{font-weight:650;color:var(--muted)}.facts dd{margin:0;line-height:1.5}
+.suggest{margin-top:14px;padding:12px 16px;border:1px solid var(--line);border-radius:10px}.suggest p{margin:0 0 9px}.suggest button{border:2px solid var(--teal);border-radius:9px;padding:8px 14px;background:var(--paper);color:var(--teal);font-weight:650}.suggest button:hover{background:var(--sea)}
+@media(max-width:560px){.facts{grid-template-columns:1fr;gap:2px}.facts dd{margin-bottom:9px}}
+.claim[data-status=NEI]{border-left-color:#5b7c94}
+.claim[data-status=CONFLICT]{border-left-color:#c98a00}
+.tally{font-size:14px;font-weight:600;color:var(--muted);margin-top:8px!important}
+.sides{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.sides>div{min-width:0;margin-top:20px}
+.sides .source{margin-top:12px;padding-top:12px}
+.skipped{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:12px 20px;margin-top:19px}
+.skipped ol{padding-left:0;list-style:none;margin:6px 0}
+.skipped li{padding:9px 0;border-top:1px solid var(--line);color:var(--ink);font-size:15px}
+.skipped small{display:block;font-size:14px;color:var(--muted)}
+.clamp{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden;padding-bottom:0}
+.more{color:var(--teal);font-weight:650;font-size:15px;min-height:36px;padding:6px 0;text-decoration:underline;text-underline-offset:4px}
+@media(min-width:1800px){body{zoom:1.2}}
+@media(max-width:720px){
+ .sides{display:block}
+ .score>div{padding:12px 14px}
+ .overview button{grid-template-columns:20px minmax(0,1fr);padding:11px 14px;gap:4px 10px}
+ .overview .badge{grid-column:2;justify-self:start}
+}
+@media(max-width:510px){.score{display:block}.score>div+div{border-left:0;border-top:1px solid var(--line)}.verdict{padding:13px 15px}}
+.back{display:inline-flex;font-weight:650;margin-top:24px}
+.back{color:var(--teal);padding:10px 0}
+.back:hover,summary:hover{text-decoration:underline;text-underline-offset:4px}
+#busy:before{flex-shrink:0}
+@media(max-width:1100px){
+ .wrap{width:92%}.mast{gap:26px}nav{gap:22px!important;font-size:14px}
+ .art{right:21%;transform:translateX(45.6%);mask-image:linear-gradient(to right,transparent calc(54% - 31vw),#000 calc(54% - 14vw))}.lede{font-size:16px;max-width:47%}
+ .editor{padding:0 24px 20px}.samples{padding:4px 22px}
+ .guide-grid{grid-template-columns:repeat(2,1fr);gap:20px}
+ .guide-grid>div:nth-child(3){border-left:none;padding-left:0}
+ .explain{gap:32px}
+}
+@media(max-width:900px){
+ .art{right:19%}
+ .source-count{display:none}.mast{justify-content:space-between;min-height:68px}
+ .workspace{display:block;margin-top:-46px}
+ .samples{margin:0 24px;padding:19px 0 21px;border:0;border-top:1px solid var(--line)}
+ #samples{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+ .sample{gap:8px;font-size:15px;padding:10px 0}
+ .sample .icon{width:16px}
+ .lede{max-width:49%}
+}
+@media(max-width:720px){
+ .scroll-hint{display:block}
+ .coverage{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .coverage div:nth-child(3){border-left:none}
+ .coverage div:nth-child(n+3){border-top:1px solid var(--line)}
+ .coverage div{padding:12px 14px}.coverage dt{font-size:14px}.coverage dd{font-size:21px}
+ th,td{font-size:14px;padding:9px 10px;min-width:92px}
+ th:first-child{min-width:130px;max-width:135px;overflow-wrap:anywhere}
+ tbody th span{display:block;font-size:12px}
+ .filters button{font-size:13px;padding:8px 10px}
+ .mast{flex-wrap:wrap;gap:0;padding-top:14px}.brand{font-size:21px}.brand svg{width:31px;height:32px}
+ .source-count{display:flex;font-size:12px;gap:6px}
+ nav{order:1;width:100%;height:50px;justify-content:space-between;gap:6px!important;font-size:13px}
+ .intro{padding:28px 0 68px}
+ .intro .kicker{font-size:10px;letter-spacing:.1em}
+ h1{font-size:clamp(31px,6.1vw,43px);margin:12px 0 10px}
+ .art{right:16%;mask-image:linear-gradient(to right,transparent calc(54% - 27vw),#000 calc(54% - 10vw))}
+ .lede{font-size:15px;max-width:55%}
+ .workspace{margin-top:-36px;border-radius:14px}
+ #samples{display:block}.sample{gap:12px;padding:12px 0}
+ .samples{margin:0 18px;padding:16px 0 10px}.samples-title{font-size:17px}
+ .editor{padding:0 18px 18px}.modes{height:55px;gap:18px}
+ .mode{gap:6px;font-size:15px}.mode .icon{width:17px}
+ .entry{padding:14px 0 10px}textarea{min-height:94px;font-size:16px}
+ .controls{padding-top:14px}.controls .cta{padding:11px 16px;font-size:16px}
+ .guide-grid,.explain{display:block}.guide-grid>div{border:0;padding:0 0 16px}
+ .guide-grid p{margin-top:5px}.learn{padding:25px 0}.guide{padding-bottom:10px}
+ .learn+.learn{border-top:1px solid var(--line)}
+ .claim .row{gap:7px}.claim .badge{font-size:13px}
+}
+@media(max-width:510px){
+ #cancel,.download{width:100%}
+ nav{font-size:12px}
+ .intro{padding:22px 0 55px}
+ .intro .kicker{font-size:10px}
+ .kicker:before{width:20px;height:9px}
+ h1{font-size:clamp(26px,6.85vw,35px);letter-spacing:-.045em}
+ .lede{max-width:61%;font-size:14px;line-height:1.45}
+ .art{right:14%;mask-image:linear-gradient(to right,transparent calc(54% - 21vw),#000 calc(54% - 10vw))}
+ .mode{font-size:14px}.text-button{font-size:13px}.modes{gap:14px}
+ #live-option,.controls .meta{font-size:14px;min-height:32px}
+ .controls{flex-direction:column;align-items:flex-start;gap:9px;padding-top:8px}
+ .controls .cta{width:100%;min-height:48px}
+ .ai .distribution{grid-template-columns:1fr auto}
+ .distribution meter{display:none}
+ .kicker{font-size:10px}.brand{gap:6px}
+ .source-count .icon{display:none}
+}
+@media(max-width:365px){
+ .mode .icon,#clear .icon{display:none}
+ .mast nav{font-size:11px}
+ .art{right:13%}
+ .intro .kicker{font-size:9px}
+ .lede{font-size:13px}
+}
+@media(max-width:315px){
+ .mast nav{display:grid;grid-template-columns:1fr 1fr;height:auto}
+ nav a{min-height:36px}.source-count{display:none}
+ .modes{flex-wrap:wrap;height:auto}.mode{height:44px}
+ .art{display:none}.lede{max-width:100%}
+}
+@media(prefers-reduced-motion:reduce){#busy:before{animation:none}}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+ <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2.5 5v14Q7 17 12 20q5-3 9.5-1V5Q17 3 12 6v14"/></symbol>
+ <symbol id="i-type" viewBox="0 0 24 24"><path d="M3 5h18M3 10h12M3 15h18M3 20h9"/></symbol>
+ <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13.5 14 10M8.5 9 6 11.5a5 5 0 0 0 7 7l2.5-2.5M15.5 15l2.5-2.5a5 5 0 0 0-7-7L8.5 8"/></symbol>
+ <symbol id="i-clear" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+ <symbol id="i-go" viewBox="0 0 24 24"><path d="M19 5 5 19M6 5h13v13"/></symbol>
+ <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4 2.8c-1 .4-1 1-1 1.8M12 17h.01"/></symbol>
+ <symbol id="i-up" viewBox="0 0 24 24"><path d="M5 12l7-7 7 7M12 5v15"/></symbol>
+ <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+ <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m7.5 12.5 3 3L17 9"/></symbol>
+ <symbol id="i-cross" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6m0-6-6 6"/></symbol>
+ <symbol id="i-wait" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/></symbol>
+ <symbol id="i-split" viewBox="0 0 24 24"><path d="M3 8h17m-4-4 4 4-4 4M21 16H4m4-4-4 4 4 4"/></symbol>
+ <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2 20.5h20ZM12 10v5m0 2.5h.01"/></symbol>
+ <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 17c0-4-4-4-4-9a7 7 0 1 1 14 0c0 5-4 5-4 9H9Zm1 4h4M12 16v-5m-2-2 2 2 2-2"/></symbol>
+</svg>
+<a class="skip" href="#editor">Đến phần nhập tin</a>
+<header id="top">
+ <div class="wrap mast row">
+  <a class="brand row" href="#top" aria-label="Kiểm Tin, về đầu trang">
+   <svg width="38" height="40" viewBox="0 0 40 42" fill="none" aria-hidden="true">
+    <path fill="#ef3346" d="M1 3 20 0l19 3v17Q39 32 20 42 1 32 1 20Z"/>
+    <path fill="#ae1029" d="M20 0l19 3v17Q39 32 20 42Z"/>
+    <path d="m9 19 8 8L32 11" stroke="white" stroke-width="5"/>
+    <path d="m7 3 13-2 13 2" stroke="#ffdc77" stroke-width="2"/>
+   </svg>KIỂM TIN
+  </a>
+  <nav class="row" aria-label="Điều hướng chính">
+   <a href="#editor">Kiểm chứng</a>
+   <a href="#guide">Hướng dẫn</a>
+   <a href="#method">Phương pháp</a>
+   <a href="#experiment">Mô hình</a>
+  </nav>
+  <span class="source-count row">
+   <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8.6" ry="3.2"/><path d="M3.4 5v14a8.6 3.2 0 0 0 17.2 0V5m-17.2 7a8.6 3.2 0 0 0 17.2 0"/></svg>
+   <span id="count">Kho nguồn</span>
+  </span>
+ </div>
+</header>
+<main>
+ <section class="hero" aria-labelledby="headline">
+  <div class="intro wrap">
+   <div class="kicker">Bản thử nghiệm</div>
+   <h1 id="headline">Kiểm chứng<br><em>tin tức tiếng Việt</em></h1>
+   <p class="lede" id="lede">Nhập tin cần kiểm. Hệ thống tách từng mệnh đề, tìm bằng chứng trong kho báo và số liệu World Bank, Cục Thống kê lưu trên máy, rồi cho biết bằng chứng ủng hộ hay bác bỏ.</p>
+   <svg class="art" viewBox="0 0 750 400" role="img" aria-label="Minh họa Ronaldo mặc áo số 7 màu đỏ của Bồ Đào Nha trên sân bóng" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+     <linearGradient id="stripe" x2="1" y2="1">
+      <stop stop-color="#fd4853"/><stop offset=".52" stop-color="#df1e32"/><stop offset="1" stop-color="#87122c"/>
+     </linearGradient>
+     <linearGradient id="kit" x1="0" y1=".35" x2="1" y2=".65">
+      <stop stop-color="#af112c"/><stop offset=".23" stop-color="#f6313f"/><stop offset=".51" stop-color="#d81a31"/><stop offset=".85" stop-color="#9c0b26"/><stop offset="1" stop-color="#500e21"/>
+     </linearGradient>
+     <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#ffeaac"/><stop offset=".56" stop-color="#ff684f"/><stop offset="1" stop-color="#bc1c32"/>
+     </linearGradient>
+     <linearGradient id="skin">
+      <stop stop-color="#77402d"/><stop offset=".45" stop-color="#b35b36"/><stop offset=".78" stop-color="#ea9561"/><stop offset="1" stop-color="#ffcb8d"/>
+     </linearGradient>
+     <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/><stop offset=".32" stop-color="white"/>
+     </linearGradient>
+     <mask id="edge"><path fill="url(#fade)" d="M0 0h750v400H0z"/></mask>
+     <radialGradient id="flame">
+      <stop stop-color="#fff8cb"/><stop offset=".13" stop-color="#ffdd79" stop-opacity=".53"/><stop offset="1" stop-color="#ffe684" stop-opacity="0"/>
+     </radialGradient>
+     <pattern id="mesh" width="5" height="5" patternUnits="userSpaceOnUse"><circle r=".95" cx="2.5" cy="2.5" fill="#490616"/></pattern>
+     <pattern id="seats" width="10" height="8" patternUnits="userSpaceOnUse" patternTransform="skewX(-21)"><path d="M0 0h6v4H0Z" fill="#b7dbbd"/></pattern>
+     <g id="lights" fill="#fff4bc">
+      <path d="M0 1h110v10H0Z" stroke="#f3cb62" fill="#dddca1" fill-opacity=".22"/>
+      <path d="M4 6h104" stroke="#fffad3" stroke-width="6" stroke-dasharray="5 4"/>
+      <ellipse cx="54" cy="6" rx="108" ry="39" fill="url(#flame)" opacity=".55"/>
+      <path d="M0 14h110m-105 4h96" stroke="#f5cb69" opacity=".65"/>
+     </g>
+    </defs>
+    <!-- Đường sân, khán đài và ba dải màu của Bồ Đào Nha. -->
+    <g mask="url(#edge)">
+     <g stroke="#96d4ab" stroke-width="1.6" fill="none" opacity=".26" transform="rotate(-26 390 200)">
+      <circle r="197" cx="403" cy="177"/><circle r="202" cx="403" cy="177"/>
+      <path d="M0 177h770M60 60h88v234H60m600-234h80v234h-80Z"/>
+      <circle cx="404" cy="177" r="316" stroke-dasharray="1 7"/>
+     </g>
+     <path d="M18 400 340 0h39L77 400Zm100 0L410 0h215L321 400Z" fill="#59bb8a" opacity=".11"/>
+     <path d="M30 397 355 0h65L95 400z" fill="url(#seats)" opacity=".2"/>
+     <path d="M296 403 604 -2h137L433 403Z" fill="url(#stripe)"/>
+     <path d="M450 403 758 -2h17L467 403Z" fill="#ffd369"/>
+     <path d="M486 400 782 11h66L550 400z" fill="url(#seats)" opacity=".28"/>
+     <path d="M360 0 50 400m157 0L517 0" stroke="#d6f7c4" opacity=".34"/>
+     <path d="M0 181Q350 326 752 143V420H0Z" fill="#062e2a" opacity=".82"/>
+     <path d="M0 196Q350 341 752 158M0 242Q350 387 752 204M0 286Q350 431 752 248" stroke="#a5d7ad" opacity=".48" fill="none"/>
+     <path d="M0 204Q350 349 752 166V197Q350 380 0 234Z" fill="url(#seats)" opacity=".31"/>
+     <path d="M0 260Q350 405 752 222V270Q350 453 0 308Z" fill="url(#seats)" opacity=".14"/>
+     <use href="#lights" transform="translate(98 197) rotate(10)"/>
+     <use href="#lights" transform="translate(225 218) rotate(5) scale(.72)"/>
+     <use href="#lights" transform="translate(602 182) rotate(-17)"/>
+     <circle cx="427" cy="136" r="200" fill="url(#flame)" opacity=".6"/>
+     <g fill="#ffda75">
+      <path d="m209 108 6-8 9 17-5 3zm368-48 22-7-6 7-14 5zM171 299l18-7-8 9-15 3zm106-124 7-11 6 1-6 9zM638 243l7-7 9 1-8 7z"/>
+      <path d="m261 80 4-3 4 4-5 2zm357 25 3-4 3 5-4 2zm-76-79 5-2-1 6-4 1zM163 173l4-5 3 2-4 6z"/>
+     </g>
+     <path fill="#fc4149" d="m253 132 7-9 18-5-5 7zm70-88 6-9 7 2-8 11zm240 74 19-9-3 7-13 9zM232 283l8-3 7 4-13 3z"/>
+    </g>
+    <!-- Chân dung nhìn từ lưng áo, tự vẽ bằng các mảng màu. -->
+    <g stroke-linejoin="round">
+     <path fill="url(#skin)" stroke="#ffd28c" stroke-width="2" d="M384 100q3 29-16 50l78 27 17-18-8-25 18 2q8-1 8-11l5-5-3-5 5-3-2-7 9-4q3-2-3-9l-10-14 2-8-7-22-43-12-51 34Z"/>
+     <path fill="#853623" d="M381 103q10 16-12 47l77 17 15-11-14-23 20 3-23-18-16-33Z"/>
+     <path fill="#4b241f" d="m385 116 22 13 28-22 24 26 13 3-25-2 10 21-19-7-7-23-2 20-28-9z"/>
+     <path fill="#ffa466" d="m390 135 35 13-11-14 18-13-8 15 13 13-51-8z"/>
+     <path fill="#bc5a39" d="m448 85 16 1 14-4 8 15-7 8-16 1-9 9-8-4 14-12z"/>
+     <path fill="#402420" d="m459 77 18-5 5 5-11 3zm9 6 13-4-4 6zM483 99l8 2-8 2zm-7 14 10-2-3 5z"/>
+     <path fill="#ffd498" d="m455 96 20-6 6 6-12 4zm18 25 6-2-2 5zm4-54 2 5-14-2z"/>
+     <path fill="#161c1c" stroke="#f9bc75" stroke-width="2.4" d="M385 118q-10-14-13-34l-4-10 3 1-4-15 4 3-1-13 5-8 4-12 6 2 6-7 10-1 4-5 7 3 8-5 4 3 8-5 6 4 10-3 6 4 13 1 5 5 10 3-1 5 6 6-2 7-6 3-21-1 1 14-5 9-1 16-6-1-9-8-7 17-6 15-13 6-12-1z"/>
+     <path fill="#303536" d="M375 72q24 12 58-4l17-11-3 18-18 16-10 15-10 6-12-4-12 3-8-16z"/>
+     <path fill="#605045" d="M379 86q24 10 57-8l-7 10-17 13-17 4-11-6z"/>
+     <path fill="#151a1a" d="m380 52 16 7 42-8-17 17-30 2-9-5 2 6z"/>
+     <path d="M375 52q10-21 30-20m-17 16q9-18 33-21m-15 21q12-18 39-23m-21 20q21-18 38-16m-22 15q22-11 36-7M381 62q10 5 19 4" fill="none" stroke="#5c5543" stroke-width="3"/>
+     <path d="M386 73q28 0 54-15" fill="none" stroke="#e8a068" stroke-width="2"/>
+     <path fill="#d97c50" stroke="#f8aa68" stroke-width="2" d="M449 93q-5-21-15-14-6 5 3 22 7 10 12-1Z"/>
+     <path fill="#863623" d="M443 88q-3-10-7-3l4 12 3-5 4 5z"/>
+     <path fill="url(#kit)" stroke="url(#rim)" stroke-width="3" d="M375 131q32-4 84 13l19 17 48 19q18 10 21 28l39 96-55 28-31-59 1 43-7 21 7 63H285l25-94-4-44-32 50-68-38 53-95q9-19 44-23l49-13Z"/>
+     <path fill="#94122a" d="M306 263q26-31-10-82l36 35 31-22-24 28 29-13-44 35 11 103-35 8 10-46zM477 188l24 14-13 37 20-27-8 61 30 63-42-25-12-69-16-9 21-22z"/>
+     <path fill="#620f23" d="M274 310l30-102-1 31 12-14-4 34zm225-40 20-56 14 50-10-20-1 20 29 51-20 13zm-190 36 19-27-6 25 12 23z"/>
+     <path fill="#ff4c46" d="M242 213l22-36 23-12 68-17 42 8-57 9 24 4-46 11 22 33-57-39-20 40 14-33zm214-62 61 30 15 16-52-18 7-8z"/>
+     <path fill="#ff8a5e" d="M269 175l29-16 50-12-33 14-27 6 22 1zm218-8 37 14 12 15-16-12z"/>
+     <path fill="#093d30" stroke="#e4ac58" stroke-width="2" d="m346 144 22-13q53 8 90 21l18 10-8 3q-61-19-122-21z"/>
+     <path fill="#f5ca6f" d="m394 149 18 3-1 5-18-3z"/>
+     <path fill="url(#mesh)" opacity=".58" d="m259 181 22-6 27 35-34 99-67-36zm242 19 25-15 19 25 40 92-54 27-29-64zm-187 59 187 32-2 84H300z"/>
+     <path fill="#004a39" stroke="#e7c164" stroke-width="2" d="m206 273 7-13 68 38-7 14zm322 43 54-25 5 14-56 26z"/>
+     <path fill="#f3bc54" d="m220 247 17-30 60 36-11 32z"/>
+     <path fill="#172e26" d="m259 243-8-4-8 15 8 5 2-4 4 2-3 7-17-9 12-22 16 10-4 7-4-2z"/>
+     <path fill="url(#skin)" d="m209 277 60 34-29 61-73-6 33-67zm327 55 47-23 27 61-60 7z"/>
+     <path fill="#773125" d="m257 305 13 7-30 54-45-2 29-19zm284 27 17-11 27 45h-29Z"/>
+     <g transform="translate(408 191) rotate(5)" fill="#fff1c3">
+      <text text-anchor="middle" font-family="Impact,Arial Black,sans-serif" font-size="35" letter-spacing="3" textLength="173" lengthAdjust="spacingAndGlyphs">RONALDO</text>
+      <path d="M-42 15H42V36L3 155H-29L11 41H-19V55H-42Z"/>
+      <path d="M-36 48V21H36V34L-1 150" stroke="#ddbd78" stroke-width="1.6" fill="none"/>
+      <path fill="#c68654" d="m4 83 12 1-3 10-6 4-5-8Z"/>
+      <path d="m9 85 0 9m-4-6 8 1" stroke="#fff1c3" stroke-width="1.5"/>
+     </g>
+    </g>
+   </svg>
+  </div>
+ </section>
+ <div class="wrap">
+  <div class="workspace">
+   <form class="editor" id="editor" novalidate>
+    <div class="row modes" role="group" aria-label="Loại đầu vào">
+     <button class="mode row" id="by-text" type="button" aria-pressed="true" aria-controls="text-block">
+      <svg class="icon" aria-hidden="true"><use href="#i-type"/></svg>Văn bản
+     </button>
+     <button class="mode row" id="by-url" type="button" aria-pressed="false" aria-controls="url-block">
+      <svg class="icon" aria-hidden="true"><use href="#i-link"/></svg>Đường dẫn
+     </button>
+     <button id="clear" type="button" class="text-button row" hidden><svg class="icon" aria-hidden="true"><use href="#i-clear"/></svg>Xóa</button>
+    </div>
+    <div id="text-block" class="entry">
+     <textarea id="text" rows="4" aria-label="Văn bản cần kiểm chứng" aria-describedby="chars error-text" aria-keyshortcuts="Control+Enter Meta+Enter" placeholder="Nhập hoặc dán đoạn tin cần kiểm chứng…" spellcheck="false"></textarea>
+     <div class="row between input-foot">
+      <span class="shortcut"><kbd>Ctrl</kbd> + <kbd>Enter</kbd> để kiểm chứng</span>
+      <p class="count" id="chars">0 ký tự</p>
+     </div>
+    </div>
+    <div id="url-block" class="entry" hidden>
+     <input id="url" type="url" inputmode="url" autocomplete="off" aria-label="Đường dẫn bài báo" aria-describedby="url-note error-text" placeholder="https://…">
+     <p class="hint url-note" id="url-note"></p>
+    </div>
+    <p id="online-note" hidden><span id="online-note-tavily" hidden>Câu bạn nhập được gửi tới dịch vụ tìm kiếm Tavily để tìm bài. </span>Chỉ dùng tin công khai. Hệ thống tìm bài liên quan trên các báo, đọc World Bank<span data-stock> và kho báo trên máy</span>. Trang báo không nhận câu bạn nhập. Khi không báo nào có bài phù hợp, từ khóa của câu được gửi tới Wikipedia. Phần trích từ đường dẫn chỉ dùng một lần.</p>
+    <div id="preview" hidden>
+     <strong>Phần trích chờ xác nhận</strong>
+     <p class="hint" id="excerpt-url"></p>
+     <pre id="excerpt" tabindex="0" aria-label="Nội dung trích được"></pre>
+     <p class="hint">Bạn có 5 phút để xác nhận. Nếu đoạn này thiếu ngữ cảnh, hãy chuyển sang nhập văn bản.</p>
+    </div>
+    <label class="row" id="consent" hidden><input type="checkbox" id="accept" disabled>Tôi đã đọc và đồng ý chỉ kiểm phần trích trên, tối đa 8 mệnh đề. Câu có chỉ tiêu, năm và con số được tra thêm trong bảng số liệu, không tính vào giới hạn này.</label>
+    <div class="controls row between">
+     <label class="row" id="live-option" hidden><input id="online" type="checkbox">Tra cứu trực tuyến</label>
+     <span class="meta row" id="local"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Tra trong kho cục bộ</span>
+     <button class="cta row" id="submit" type="submit" disabled><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span>Kiểm chứng</span></button>
+    </div>
+    <div class="row between" id="tracking">
+     <div>
+      <p class="hint" id="busy" role="status">Đang mở kho nguồn…</p>
+      <p class="hint" id="progress-counts" aria-live="polite"></p>
+      <ol id="steps" aria-label="Các bước xử lý" hidden></ol>
+      <p class="hint" id="elapsed"></p>
+     </div>
+     <button type="button" id="cancel" hidden>Hủy phân tích</button>
+    </div>
+    <div id="error" class="alert" role="alert" hidden><span id="error-text"></span><button id="retry" type="button" hidden>Thử lại</button></div>
+    <noscript>Hãy bật JavaScript để chạy bản thử nghiệm.</noscript>
+   </form>
+   <section class="samples" id="example-area" aria-labelledby="try" hidden>
+    <div class="samples-title row" id="try"><svg class="icon" aria-hidden="true"><use href="#i-bulb"/></svg>Ví dụ minh họa</div>
+    <p class="hint">Chọn để điền, sau đó bấm Kiểm chứng.</p>
+    <button type="button" class="sample" id="opposite-pair" aria-controls="text" disabled>
+     <span><strong>Thử cặp câu trên / dưới</strong><small>Dân số Việt Nam · 2019 · 97,5 triệu</small></span>
+     <svg class="icon" aria-hidden="true"><use href="#i-go"/></svg>
+    </button>
+    <div id="samples"></div>
+   </section>
+  </div>
+
+ <section id="result" tabindex="-1" aria-labelledby="result-title" hidden></section>
+ <section class="guide learn" id="guide" aria-labelledby="guide-title">
+  <h2 id="guide-title">Cách đọc kết quả</h2>
+  <p>Chọn <a href="#opposite-pair">Thử cặp câu trên / dưới</a> rồi bấm <strong>Kiểm chứng</strong>. Hai câu chỉ khác một từ. Đọc số liệu trong đoạn nguồn rồi xem từ nào khiến kết luận thay đổi.</p>
+  <div class="guide-grid">
+   <div><span class="badge SUPPORTED"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Ủng hộ</span><p>Đoạn bằng chứng củng cố nội dung mệnh đề đang xét.</p></div>
+   <div><span class="badge REFUTED"><svg class="icon" aria-hidden="true"><use href="#i-cross"/></svg>Bác bỏ</span><p>Đoạn bằng chứng đưa ra thông tin trái với mệnh đề.</p></div>
+   <div><span class="badge NEI"><svg class="icon" aria-hidden="true"><use href="#i-help"/></svg>Chưa đủ bằng chứng</span><p>Đoạn đã đọc chưa đủ để xác định mệnh đề đúng hay sai. Đây không phải kết luận tin sai.</p></div>
+   <div><span class="badge UNASSESSED"><svg class="icon" aria-hidden="true"><use href="#i-wait"/></svg>Chưa kiểm chứng</span><p>Hệ thống chưa thể đối chiếu. Hãy xem lý do ở từng câu.</p></div>
+  </div>
+  <p><strong>Có dấu hiệu ủng hộ</strong> và <strong>Có dấu hiệu bác bỏ</strong> dùng khi đoạn báo nói rõ một chiều nhưng căn cứ còn hạn chế, thường là chỉ có báo chí đưa lại mà chưa thấy tài liệu gốc hoặc một bài thứ hai do tòa soạn khác chủ quản viết riêng. Trường hợp này không có điểm.</p>
+  <p>Ba nhãn khác có thể xuất hiện. <strong>Nguồn trái chiều</strong> là khi có báo ủng hộ và có báo bác bỏ, hệ thống không chọn bên nào. <strong>Chưa chọn kiểm</strong> là câu nằm ngoài lượt này. <strong>AI chưa đọc được</strong> là lỗi xử lý, không phải kết luận về tin.</p>
+  <section class="tiers" id="evidence-classes" aria-labelledby="tiers-title">
+   <h3 id="tiers-title">Bằng chứng được xếp loại A, B, C, D thế nào?</h3>
+   <p>Mỗi đoạn báo hoặc số liệu tìm được đều được xếp loại riêng cho từng mệnh đề. Loại cho biết <strong>đoạn đó dùng làm căn cứ được đến đâu</strong>, không cho biết tin đúng hay sai và không chấm uy tín của tờ báo. Cùng một báo có thể được loại B ở câu này và loại D ở câu khác.</p>
+   <div class="guide-grid">
+    <div><strong><span class="tier A">A</span>Căn cứ chính</strong><p>Nguồn gốc, do cơ quan phụ trách đúng lĩnh vực công bố, nói trực tiếp và đủ chi tiết. Ví dụ Cục Thống kê công bố CPI, hay Bộ Công an thông báo vụ án do Bộ khởi tố.</p></div>
+    <div><strong><span class="tier B">B</span>Dùng được, có giới hạn</strong><p>Qua hết các điều kiện bắt buộc nhưng còn điểm yếu. Phần lớn bài báo thuộc loại này, vì báo chí thuật lại chứ không phải nguồn gốc. Hai bài loại B viết riêng vẫn đủ để kết luận.</p></div>
+    <div><strong><span class="tier C">C</span>Chỉ để tham khảo</strong><p>Có điều chưa xác định được, như trang ngoài danh mục nguồn, bách khoa mở hoặc không rõ thời điểm. Không dùng để kết luận.</p></div>
+    <div><strong><span class="tier D">D</span>Không dùng</strong><p>Trượt ít nhất một điều kiện bắt buộc, như nói về người khác, năm khác hoặc bài đăng trước khi sự việc xảy ra.</p></div>
+   </div>
+   <details open>
+    <summary>Hệ thống xếp loại theo các bước nào?</summary>
+    <ol>
+     <li><strong>Bảy điều kiện bắt buộc.</strong> Truy được về bài gốc, nội dung nguyên vẹn, đúng người, đúng thời gian, đúng nơi, đúng con số và trả lời đúng việc trong mệnh đề. Mỗi điều kiện có trạng thái riêng: đạt, đạt một phần, không đạt, chưa xác định, hoặc không áp dụng khi mệnh đề không nêu điều đó. Trượt một điều là loại D. Có điều chưa xác định là loại C.</li>
+     <li><strong>Năm mặt chất lượng.</strong> Rõ nguồn gốc tin, hợp với loại mệnh đề, nói trực tiếp, đủ chi tiết, có tựa và ngày đăng. Có mặt bị thiếu hẳn hoặc chưa rõ là loại C.</li>
+     <li><strong>Vai trò của nguồn.</strong> Nguồn gốc đạt trọn bốn mặt chất lượng đầu là loại A. Còn lại là loại B.</li>
+    </ol>
+   </details>
+   <details>
+    <summary>Trang nào có thể được loại A?</summary>
+    <p>Không trang nào luôn được loại A. Trang chỉ được loại A khi công bố <strong>việc thuộc thẩm quyền của chính mình</strong> và không chép lại bài của báo khác.</p>
+    <ul>
+     <li><strong>Cơ quan nhà nước.</strong> Cổng Chính phủ, Quốc hội, các bộ, Ngân hàng Nhà nước, Cục Thống kê, Trung tâm Dự báo khí tượng thủy văn quốc gia. Trang .gov.vn khác được nhận là trang nhà nước nhưng thuộc loại B.</li>
+     <li><strong>Tổ chức phụ trách lĩnh vực.</strong> Liên đoàn Bóng đá Việt Nam với quyết định của Liên đoàn.</li>
+     <li><strong>Báo, đài của một cơ quan.</strong> Báo điện tử Chính phủ với việc của Chính phủ, báo Đại biểu Nhân dân với việc của Quốc hội, báo Công an nhân dân với việc của Bộ Công an, VTV và VOV với việc của chính đài. Tin khác trên các trang này vẫn thuộc loại B.</li>
+    </ul>
+   </details>
+   <details>
+    <summary>Loại bằng chứng ảnh hưởng đến kết luận ra sao?</summary>
+    <p>Một bằng chứng loại A, hoặc hai bằng chứng loại B cùng nói trực tiếp, đủ chi tiết và do hai tòa soạn khác chủ quản viết riêng, thì <strong>đủ căn cứ</strong> và được tính điểm. Bằng chứng loại B khác chỉ cho kết quả <strong>có dấu hiệu</strong>, không có điểm. Loại C và D không tạo ra kết luận, dù AI rất chắc.</p>
+    <p>Hệ thống ghi riêng bốn điều cho mỗi đoạn: <strong>loại</strong> bằng chứng, đoạn <strong>nói gì</strong> về mệnh đề, từng AI <strong>đọc thô</strong> ra sao, và <strong>vai trò</strong> của đoạn trong kết luận. Một đoạn loại B vẫn có thể chưa được dùng vì AI chưa đọc ra chắc chắn. Đó là giới hạn của AI, không phải lỗi của nguồn.</p>
+    <p>Khi đoạn phù hợp mà AI chưa chắc, hệ thống cho hai AI đọc lại đoạn đó kèm tựa bài, giữ nguyên ngưỡng và luật. Lần đọc lại không được đảo chiều lần đọc đầu. Việc xếp loại do luật đọc từ địa chỉ, ngày đăng và câu chữ nên có thể sót. Hãy mở từng nguồn để xem lý do.</p>
+   </details>
+  </section>
+  <details>
+   <summary>Vì sao số câu được đối chiếu có thể ít hơn số câu phát hiện?</summary>
+   <p>Mỗi lượt chỉ chọn tối đa 5 mệnh đề, hoặc 8 khi tra cứu trực tuyến. Câu có chỉ tiêu thống kê được tra thêm ngoài giới hạn vì chỉ cần tra bảng. “Được chọn” là số câu đưa vào kiểm, “Có bằng chứng” là số câu tìm được đoạn để đối chiếu nên có thể ít hơn. Nếu thiếu chỉ tiêu, năm hoặc đơn vị, hệ thống có thể chưa tìm được dữ liệu tương ứng. Hãy viết rõ từng câu, chẳng hạn “Năm 2024, dân số Việt Nam là 101 triệu người.”</p>
+   <p>“Có bằng chứng” đếm số mệnh đề tìm được đoạn nguồn. “Có kết luận” đếm số mệnh đề được ủng hộ hoặc bị bác bỏ. Cả hai đều là số lượng, không phải điểm tin cậy.</p>
+  </details>
+  <details>
+   <summary>Điểm 90/100 có phải là 90% khả năng tin đúng không?</summary>
+   <p>Không. Điểm tóm tắt bằng chứng của các mệnh đề đã có kết luận. Hãy đọc điểm cùng độ phủ. Điểm cao mà độ phủ thấp nghĩa là phần lớn nội dung vẫn chưa được kiểm. Khi không mệnh đề nào đủ căn cứ, hệ thống không cho điểm.</p>
+  </details>
+  <details>
+   <summary>Không tìm thấy bằng chứng có nghĩa là tin sai không?</summary>
+   <p>Không. Có thể báo chưa đưa, trang không cho máy đọc hoặc câu thiếu năm và chủ thể. Kết quả cũng có thể thay đổi khi báo đăng thêm hoặc đính chính.</p>
+  </details>
+  <details>
+   <summary>Nhiều báo cùng đưa một tin có chắc chắn hơn không?</summary>
+   <p>Chưa chắc. Các báo có thể dẫn lại cùng một nguồn. Hệ thống gom bài chép lại, dẫn cùng một hãng hoặc cùng cơ quan chủ quản thành một nhóm và không đếm phiếu theo số báo. Hai nguồn chỉ được coi là củng cố nhau khi mỗi bên có dấu hiệu tự lấy tin. Dấu hiệu này đọc từ câu chữ của bài nên vẫn có thể sót.</p>
+  </details>
+  <details>
+   <summary>Vì sao AI rất chắc mà hệ thống vẫn không kết luận?</summary>
+   <p>AI chỉ đo đoạn văn và mệnh đề có khớp nghĩa hay không. Hệ thống còn xét ai công bố, đăng lúc nào, có đúng người, đúng năm, đúng con số và lấy tin từ đâu. Bài đăng trước khi sự việc xảy ra, trang không rõ ai chịu trách nhiệm hoặc bách khoa mở chỉ để tham khảo, dù AI chắc đến đâu.</p>
+  </details>
+  <details>
+   <summary>Nếu dự đoán AI khác kết quả đối chiếu thì đọc gì trước?</summary>
+   <p>Xem năm, đơn vị và con số trong đoạn nguồn. Với câu nêu chỉ tiêu thống kê, phép so con số quyết định nhãn. Dự đoán của AI chỉ để tham khảo và thường sai ở câu “trên” hoặc “dưới”. Mở <strong>Độ tự tin của AI</strong> hoặc <strong>Dự đoán của mô hình</strong> để xem cặp câu AI đã đọc. Xác suất cao vẫn có thể đi cùng dự đoán sai.</p>
+  </details>
+ </section>
+ <div class="explain">
+  <section class="learn" id="method" aria-labelledby="method-title">
+   <h2 id="method-title">Phương pháp đối chiếu</h2>
+   <ol>
+    <li>Hệ thống chọn tối đa 5 mệnh đề, hoặc 8 khi tra cứu trực tuyến, từ văn bản hoặc phần trích bạn đã xác nhận. Câu có chỉ tiêu thống kê được tra thêm ngoài giới hạn này.</li>
+    <li>Câu có chỉ tiêu, năm và con số được tra trong kho số liệu World Bank và Cục Thống kê về Việt Nam. Hai cơ quan có thể công bố số khác nhau, nên câu nêu một con số chỉ bị bác bỏ khi không khớp nguồn nào. Khi hai nguồn đứng hai phía của ngưỡng trong câu thì hệ thống không kết luận. Câu khác được so<span data-stock> với kho báo trên máy và</span>, khi bật tra cứu trực tuyến, với tối đa ba báo có đoạn liên quan nhất. <span id="source-mode">Chế độ cục bộ dùng dữ liệu đã lưu trên máy.</span></li>
+    <li>Điều kiện như “trên”, “chưa đến” hoặc “từ 5 đến 10” được so bằng phép toán, vì AI chỉ nhận ra hai con số khác nhau chứ không so được lớn nhỏ. Với bài báo, AI phải nhận ra đúng sự việc trước rồi phép toán mới so con số. Hai mô hình AI đọc riêng từng cặp mệnh đề và đoạn báo. Một mô hình đọc chính, PhoBERT đối chứng. Hệ thống chỉ ủng hộ khi con số, tên riêng, nơi chốn và thời gian cũng khớp. Các báo trái nhau thì không kết luận.</li>
+    <li>Đọc nhãn từng câu cùng lý do và đoạn nguồn. Khi chỉ kiểm phần trích, kết quả chỉ áp dụng cho phần đã xác nhận.</li>
+    <li>Máy chủ giữ kết quả văn bản trong bộ nhớ tối đa 5 phút hoặc đến lượt tiếp theo. Chỉ khi bạn bấm tải, trình duyệt mới lưu tệp chứa các mệnh đề và căn cứ.</li>
+   </ol>
+  </section>
+  <section class="learn" id="experiment" aria-labelledby="experiment-title">
+   <h2 id="experiment-title">Mô hình thử nghiệm</h2>
+   <p id="model"></p>
+   <p>AI dự đoán quan hệ giữa một mệnh đề và đoạn bằng chứng đi kèm. Xem mục <strong>Độ tự tin của AI</strong> hoặc <strong>Dự đoán của mô hình</strong> trong kết quả để so sánh với phần đối chiếu số liệu.</p>
+   <p>Khi đọc báo, người đọc chính là mDeBERTa được nhóm cho học thêm trên đoạn hệ thống tự tìm. Mô hình này nằm ngoài danh mục 10 mô hình. PhoBERT-base (M09) giữ vai đối chứng. Độ tự tin của người đọc chính đã hiệu chỉnh trên 360 câu riêng, xác suất của PhoBERT thì chưa. Hệ thống không chấm điểm toàn bài.</p>
+   <a href="#model-list" id="see-models">So sánh 10 mô hình ↓</a>
+  </section>
+ </div>
+ <details id="model-list">
+  <summary>Danh mục thực nghiệm · 10 mô hình · ViFactCheck chia theo bài báo</summary>
+  <div class="switch" role="group" aria-label="Tập đánh giá">
+   <button id="test-view" type="button" aria-pressed="true">Kiểm tra cuối · 1.434 cặp</button>
+   <button id="dev-view" type="button" aria-pressed="false">Phát triển · 705 cặp</button>
+  </div>
+  <p id="study-note"></p>
+  <p id="test-note"></p>
+  <div id="by-class">
+   <section aria-labelledby="chart-title">
+    <label id="chart-title" for="metric">So sánh mười mô hình</label>
+    <select id="metric"></select>
+    <p id="scale-note"></p>
+    <div id="bars" role="group" aria-describedby="scale-note" aria-label="Chọn mô hình để xem lỗi"></div>
+   </section>
+   <section aria-labelledby="matrix-title">
+    <label id="matrix-title" for="inspect-model">Ma trận nhầm lẫn</label>
+    <select id="inspect-model"></select>
+    <p id="axes">Hàng là nhãn tham chiếu, cột là dự đoán. Ô trên đường chéo đếm số cặp đúng. Chọn mô hình ở đây chỉ thay đổi phần phân tích.</p>
+    <table id="matrix" aria-describedby="axes">
+     <thead><tr><th scope="col" aria-label="Nhãn tham chiếu">Nhãn</th><th scope="col" lang="vi">Ủng hộ</th><th scope="col" lang="vi">Bác bỏ</th><th scope="col" lang="vi">Chưa đủ thông tin</th></tr></thead><tbody></tbody>
+    </table>
+    <output id="correct-counts" aria-live="polite"></output>
+    <p id="risk-note"></p>
+    <details><summary>Chỉ số từng lớp và thông tin mô hình</summary>
+     <table id="class-metrics" aria-label="Chỉ số từng lớp">
+      <thead><tr><th scope="col" lang="vi">Lớp</th><th scope="col" lang="en">Precision</th><th scope="col" lang="en">Recall</th><th scope="col" lang="en">F1</th></tr></thead><tbody></tbody>
+     </table>
+     <p>Precision đo tỷ lệ đúng trong các dự đoán cùng lớp. Recall đo tỷ lệ tìm đúng trong các cặp mang nhãn đó. F1 là trung bình điều hòa của hai tỷ lệ. Nếu không có dự đoán nào thuộc một lớp, Precision của lớp đó được quy ước bằng 0.</p>
+     <p id="architecture"></p>
+     <p id="run-info"></p>
+    </details>
+   </section>
+  </div>
+  <p class="hint scroll-hint">Vuốt ngang trong bảng để xem đủ năm độ đo.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Bảng thực nghiệm, cuộn ngang để xem đủ năm độ đo">
+   <table id="dev-results" aria-label="So sánh 10 mô hình" aria-describedby="study-note">
+    <thead><tr><th scope="col">Mô hình</th><th scope="col">Accuracy</th><th scope="col">Precision Macro</th><th scope="col">Recall Macro</th><th scope="col">F1 Macro</th><th scope="col">Log Loss</th></tr></thead>
+    <tbody>
+     <tr><th scope="row"><span>M01</span>Logistic Regression</th><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+     <tr><th scope="row"><span>M02</span>Multinomial Naive Bayes</th><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+     <tr><th scope="row"><span>M03</span>Linear SVM</th><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+     <tr><th scope="row"><span>M04</span>Decision Tree</th><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+     <tr><th scope="row"><span>M05</span>Random Forest</th><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+     <tr><th scope="row"><span>M06</span>K-Nearest Neighbors</th><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+     <tr><th scope="row"><span>M07</span>Multi-Layer Perceptron</th><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+     <tr><th scope="row"><span>M08</span>BiLSTM</th><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+     <tr><th scope="row"><span>M09</span>PhoBERT-base</th><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+     <tr><th scope="row"><span>M10</span>XLM-RoBERTa-base</th><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+    </tbody>
+   </table>
+  </div>
+  <p class="hint">Bốn chỉ số đầu càng cao càng tốt. Log Loss càng thấp càng tốt. Bản trình diễn dùng M09 PhoBERT-base.</p>
+ </details>
+ <footer class="row between">
+  <span>Kiểm Tin · Nhóm 23 · Bản thử nghiệm</span>
+  <a href="#top" class="row">Về đầu trang<svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+ </footer>
+ </div>
+</main>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+// Số tổng hợp do M04/doi_chieu.py nạp từ evaluation/ket_qua_h25.json. Không chứa câu gốc.
+const devScores = {"M01":[0.4978723404255319,0.4964040071770335,0.49732419102350484,0.4963122923887961,0.9997580952072656],"M02":[0.4524822695035461,0.44935649205426076,0.4509133758042055,0.4412523479537335,1.0912120095116018],"M03":[0.5078014184397163,0.5056449394026613,0.5071331801213274,0.5060185301149157,0.9961823726951705],"M04":[0.45390070921985815,0.4536081637350464,0.45306860603180005,0.4532868261811281,19.683413552922133],"M05":[0.5219858156028369,0.5228615010586993,0.5216251274891325,0.5162498689840107,0.9908213594114762],"M06":[0.3773049645390071,0.37453568276268084,0.37062254304924297,0.34399718891595943,4.887557995805548],"M07":[0.46382978723404256,0.465194242445085,0.46430349299968765,0.4630810237131089,2.3507287338681606],"M08":[0.4297872340425532,0.4278337243913804,0.4293679149574346,0.4282460275056032,2.6679992963662236],"M09":[0.8099290780141843,0.8109744321457396,0.8098626403055599,0.810354898419985,0.5581633784588818],"M10":[0.3475177304964539,0.11583924349881797,0.3333333333333333,0.17192982456140352,1.0988207251410977]};
+const devDetail = {"M01":[[[130,60,55],[71,98,62],[55,51,123]],"cpu","c94c8057c50f"],"M02":[[[133,45,67],[88,62,81],[69,36,124]],"cpu","300b58666cdb"],"M03":[[[134,64,47],[67,98,66],[52,51,126]],"cpu","db56ca1a8b99"],"M04":[[[121,66,58],[62,97,72],[55,72,102]],"cpu","20d6c12e8f4f"],"M05":[[[136,42,67],[73,88,70],[48,37,144]],"cpu","d5ba185fcea2"],"M06":[[[167,46,32],[139,55,37],[129,56,44]],"cpu","586856aca5e9"],"M07":[[[110,68,67],[53,97,81],[54,55,120]],"cpu","212e81883cdf"],"M08":[[[112,64,69],[81,82,68],[51,69,109]],"cuda:0","8291ad0fdd1a"],"M09":[[[201,35,9],[40,173,18],[4,28,197]],"cuda:0","c32383ed05be"],"M10":[[[245,0,0],[231,0,0],[229,0,0]],"cuda:0","f67443a813d6"]};
+const devInfo = {"train":4667,"n":705,"groups":104,"best":"M09"};
+const testScores = {"M01":[0.5278940027894002,0.5267995692962839,0.5269901730796103,0.5267993159431122,0.9709489601745099],"M02":[0.4609483960948396,0.4659805801351964,0.4593352296009548,0.45343606878859805,1.08449044055099],"M03":[0.5348675034867504,0.5344919985326823,0.5345934203634872,0.5345390892220739,0.964504797911061],"M04":[0.42329149232914925,0.4234977089487031,0.42309076486688,0.4232188089582532,20.786681557043156],"M05":[0.5181311018131102,0.5186232773480705,0.5174915720573047,0.5146764951919839,0.9980385492877737],"M06":[0.3905160390516039,0.40043372168803626,0.38612631310248696,0.3756093588329747,4.734337140933941],"M07":[0.48675034867503486,0.48652584041000496,0.48700268172413413,0.4859092321161287,2.137357314903342],"M08":[0.42398884239888424,0.4216240380623942,0.4228034449222453,0.421947769565008,2.5094216770237954],"M09":[0.8354253835425384,0.8364636027697054,0.8357773164430872,0.8359407930771571,0.4857701440229878],"M10":[0.34797768479776847,0.11599256159925615,0.3333333333333333,0.17209863769615452,1.0987482884384083]};
+const testDetail = {"M01":[[[285,123,91],[127,222,120],[105,111,250]],"cpu","c94c8057c50f"],"M02":[[[271,70,158],[147,145,177],[140,81,245]],"cpu","300b58666cdb"],"M03":[[[275,136,88],[126,227,116],[95,106,265]],"cpu","db56ca1a8b99"],"M04":[[[216,150,133],[152,193,124],[124,144,198]],"cpu","20d6c12e8f4f"],"M05":[[[277,83,139],[135,192,142],[94,98,274]],"cpu","d5ba185fcea2"],"M06":[[[290,143,66],[239,159,71],[228,127,111]],"cpu","586856aca5e9"],"M07":[[[240,136,123],[124,203,142],[94,117,255]],"cpu","212e81883cdf"],"M08":[[[240,136,123],[164,164,141],[124,138,204]],"cuda:0","8291ad0fdd1a"],"M09":[[[410,59,30],[59,386,24],[20,44,402]],"cuda:0","c32383ed05be"],"M10":[[[499,0,0],[469,0,0],[466,0,0]],"cuda:0","f67443a813d6"]};
+const testInfo = {"n":1434,"groups":209,"source":1446};
+const classNames = ["Ủng hộ","Bác bỏ","Chưa đủ thông tin"];
+const methods = {
+  M01:"Hồi quy logistic chuyển điểm tuyến tính của từng lớp thành xác suất.",
+  M02:"Naive Bayes ước tính xác suất lớp với giả định các đặc trưng độc lập khi biết lớp.",
+  M03:"SVM tìm ranh giới tuyến tính giữa các lớp. Điểm được hiệu chỉnh bằng phần dữ liệu riêng.",
+  M04:"Cây quyết định lần lượt chia nhánh theo giá trị đặc trưng.",
+  M05:"Rừng ngẫu nhiên tổng hợp dự đoán của 100 cây quyết định.",
+  M06:"KNN tìm 5 cặp gần nhất theo khoảng cách cosine.",
+  M07:"Mạng truyền thẳng có hai lớp ẩn 128 và 64 nút.",
+  M08:"Hai nhánh BiLSTM dùng chung bộ mã hóa để đọc mệnh đề và bằng chứng theo cả hai chiều.",
+  M09:"PhoBERT mã hóa ngữ cảnh tiếng Việt sau khi tách từ. Giới hạn mỗi cặp là 256 đơn vị mã hóa.",
+  M10:"XLM-R mã hóa ngữ cảnh bằng mô hình đa ngôn ngữ. Giới hạn mỗi cặp là 512 đơn vị mã hóa."
+};
+const metricNames = Array.from($("dev-results").tHead.rows[0].cells).slice(1).map(c=>c.textContent);
+metricNames.forEach((name,i)=>$("metric").add(new Option(name,String(i))));
+function formatScore(v,i){
+  return (i===4?v.toFixed(4):(v*100).toFixed(2)+"%").replace(".",",");
+}
+let scores=testScores, detail=testDetail;
+function drawBars(){
+  const i=Number($("metric").value);
+  const max=i===4?Math.ceil(Math.max(...Object.values(scores).map(v=>v[i]))):1;
+  $("scale-note").textContent=(i===4?"Thang 0–"+max+" · Càng thấp càng tốt.":"Thang 0–100% · Càng cao càng tốt.")+" Chọn một thanh để xem lỗi.";
+  $("bars").replaceChildren();
+  for(const opt of $("inspect-model").options){
+    const score=scores[opt.value][i], label=formatScore(score,i);
+    const button=element("button"), track=element("span"), bar=element("i");
+    button.type="button";
+    button.value=opt.value;
+    button.setAttribute("aria-label",opt.text+" · "+metricNames[i]+" "+label);
+    button.title=opt.text;
+    bar.style.width=score/max*100+"%";
+    track.append(bar);
+    button.append(element("b",opt.value),track,label);
+    button.onclick=()=>{
+      $("inspect-model").value=opt.value;
+      showClassCounts();
+      if($("matrix-title").getBoundingClientRect().top>=innerHeight){
+        $("inspect-model").focus({preventScroll:true});
+        $("matrix-title").scrollIntoView({block:"start"});
+      }
+    };
+    $("bars").append(button);
+  }
+  showClassCounts();
+}
+function showClassCounts(){
+  const code=$("inspect-model").value;
+  const [matrix,device,hash]=detail[code];
+  const model=$("inspect-model").selectedOptions[0].text;
+  for(const button of $("bars").children)button.setAttribute("aria-pressed",String(button.value===code));
+  $("matrix").setAttribute("aria-label","Ma trận nhầm lẫn · "+model);
+  const counts=$("matrix").tBodies[0], metrics=$("class-metrics").tBodies[0];
+  counts.replaceChildren();
+  metrics.replaceChildren();
+  matrix.forEach((values,i)=>{
+    const row=counts.insertRow(), stats=metrics.insertRow();
+    for(const tr of [row,stats]){
+      const head=element("th",classNames[i]);
+      head.scope="row";
+      tr.append(head);
+    }
+    values.forEach((n,j)=>row.append(element("td",n,i===j?"correct":i===1&&j===0?"risk":"")));
+    const predicted=matrix.reduce((sum,v)=>sum+v[i],0);
+    const total=values.reduce((sum,n)=>sum+n,0);
+    const tp=values[i];
+    for(const v of [predicted?tp/predicted:0,tp/total,2*tp/(predicted+total)])stats.append(element("td",formatScore(v,0)));
+  });
+  const totals=matrix.map(row=>row.reduce((sum,n)=>sum+n,0));
+  const hits=matrix.map((row,i)=>row[i]);
+  const all=totals.reduce((sum,n)=>sum+n,0);
+  $("correct-counts").textContent=code+" đúng "+hits.reduce((sum,n)=>sum+n,0)+"/"+all+hits.map((n,i)=>" · "+classNames[i]+" "+n+"/"+totals[i]).join("");
+  $("risk-note").textContent="Trong "+totals[1]+" cặp bác bỏ, "+matrix[1][0]+" cặp bị dự đoán nhầm là ủng hộ và "+matrix[1][2]+" cặp bị xếp vào nhóm chưa đủ thông tin.";
+  $("architecture").textContent=(code<="M07"?"Đầu vào dùng đặc trưng TF-IDF của cặp văn bản. ":"")+methods[code];
+  $("run-info").textContent=model+" · "+device+" · Seed 42 · Dấu SHA-256 của gói mô hình bắt đầu bằng "+hash+".";
+  for(const row of $("dev-results").tBodies[0].rows){
+    row.classList.toggle("selected",row.querySelector("span").textContent===code);
+  }
+}
+function showDev(isDev){
+  [scores,detail]=isDev?[devScores,devDetail]:[testScores,testDetail];
+  $("study-note").hidden=!isDev;
+  $("test-note").hidden=isDev;
+  $("dev-view").setAttribute("aria-pressed",String(isDev));
+  $("test-view").setAttribute("aria-pressed",String(!isDev));
+  $("dev-results").setAttribute("aria-describedby",isDev?"study-note":"test-note");
+  for(const row of $("dev-results").tBodies[0].rows){
+    const code=row.querySelector("span").textContent;
+    for(let i=0;i<5;i++){
+      row.cells[i+1].textContent=formatScore(scores[code][i],i);
+    }
+  }
+  drawBars();
+}
+for(const row of $("dev-results").tBodies[0].rows){
+  const code=row.querySelector("span").textContent;
+  $("inspect-model").add(new Option(code+" · "+row.cells[0].lastChild.textContent,code));
+}
+$("inspect-model").value=devInfo.best;
+$("study-note").append(element("strong","ViFactCheck · 25/12/2026 · 10 mô hình."),
+  " Học trên "+devInfo.train.toLocaleString("vi-VN")+" cặp, đánh giá trên "+devInfo.n+" cặp thuộc "+devInfo.groups+" nhóm bài không trùng phần học. Tính theo nhãn ViFactCheck. Theo tiêu chí đã khóa, "+devInfo.best+" có F1 Macro cao nhất trên tập này. M10 không học được trong lượt này và dự đoán mọi cặp là ủng hộ. Lượt bổ sung của M10 với cách huấn luyện khác đạt F1 Macro 70,98%, không dùng để chọn mô hình. Đây là tập dùng để chọn mô hình nên chưa phải kết quả cuối.");
+$("test-note").append(element("strong","ViFactCheck · 25/12/2026 · Chấm một lần."),
+  " Đánh giá trên "+testInfo.n.toLocaleString("vi-VN")+" cặp thuộc "+testInfo.groups+" nhóm bài chưa dùng khi học hay chọn mô hình. Đã loại "+(testInfo.source-testInfo.n)+" trong "+testInfo.source.toLocaleString("vi-VN")+" cặp do không mã hóa trọn vẹn hoặc gần trùng chữ. Tính theo nhãn ViFactCheck, có sẵn đoạn bằng chứng. "+devInfo.best+" được chọn từ trước trên tập phát triển. M10 là lượt học hỏng, lượt bổ sung của M10 đạt F1 Macro 73,50%.");
+$("inspect-model").onchange=showClassCounts;
+$("metric").onchange=drawBars;
+$("dev-view").onclick=()=>showDev(true);
+$("test-view").onclick=()=>showDev(false);
+showDev(false);
+const labels = new Map([
+  ["SUPPORTED", ["Ủng hộ", "check"]],
+  ["REFUTED", ["Bác bỏ", "cross"]],
+  ["NEI", ["Chưa đủ bằng chứng", "help"]],
+  ["UNASSESSED", ["Chưa kiểm chứng", "wait"]]
+]);
+// Trạng thái hiển thị theo S06 mục 33. Chỉ đọc từ trường máy chủ đã trả, không suy từ điểm.
+const states = new Map([...labels,
+  ["LEAN_SUPPORTED", ["Có dấu hiệu ủng hộ", "check"]],
+  ["LEAN_REFUTED", ["Có dấu hiệu bác bỏ", "cross"]],
+  ["CONFLICT", ["Nguồn trái chiều", "split"]],
+  ["FAILED", ["AI chưa đọc được", "alert"]],
+  ["SKIPPED", ["Chưa chọn kiểm", "wait"]]
+]);
+function statusOf(row) {
+  const code = labels.has(row.label) ? row.label : "UNASSESSED";
+  const split = Array.isArray(row.parts) && row.parts.length;
+  if (code==="NEI" && !split && sidesOf(row).every(side => side.length)) return "CONFLICT";
+  if (concluded(row) && row.basis?.sufficiency==="LIMITED") return "LEAN_"+code;
+  if (code==="UNASSESSED" && row.selected===false) return "SKIPPED";
+  if (code==="UNASSESSED" && row.evidence?.length && !row.model_label) return "FAILED";
+  return code;
+}
+function sidesOf(row) {
+  const items = Array.isArray(row.sources) ? row.sources : [];
+  return ["SUPPORTED","REFUTED"].map(code => items.filter(s => s.verdict===code));
+}
+const concluded = row => row.label==="SUPPORTED" || row.label==="REFUTED";
+const modelLabels = ["SUPPORTED", "REFUTED", "NEI"];
+const modes = new Map([["OFFLINE","Kho cục bộ"], ["ONLINE","Trực tuyến"], ["MIXED","Kho cục bộ và trực tuyến"]]);
+const number = new Intl.NumberFormat("vi-VN");
+const percent = new Intl.NumberFormat("vi-VN", {style:"percent", maximumFractionDigits:1});
+const isProbability = n => Number.isFinite(n) && n>=0 && n<=1;
+let info = null, urlMode = false, sending = false;
+let previewToken = null, expiry;
+const sessionKey = "kiem-tin-text";
+let taskId = null, clock;
+function remember(token) {
+  // Không đưa văn bản, URL, mã xác nhận hoặc kết quả vào bộ nhớ trình duyệt.
+  try {
+    if (token) sessionStorage.setItem(sessionKey, token);
+    else sessionStorage.removeItem(sessionKey);
+  } catch { /* Phiên riêng tư có thể tắt lưu trữ. */ }
+}
+function forgetPreview() {
+  clearTimeout(expiry);
+  previewToken = null;
+  $("excerpt").textContent = $("excerpt-url").textContent = "";
+  $("preview").hidden = $("consent").hidden = true;
+  $("accept").checked = false;
+}
+const entry = () => $(urlMode ? "url" : "text");
+const online = () => info?.live === true && $("online").checked;
+// Gói không kèm kho báo chỉ tìm được bài khi tra trực tuyến, nên bật sẵn và vẫn hiện dòng báo gửi câu ra mạng.
+const onlineFirst = () => info?.live === true && info.news?.ready === false;
+
+function element(tag, value, cls) {
+  const el = document.createElement(tag);
+  if (value != null) el.textContent = String(value);
+  if (cls) el.className = cls;
+  return el;
+}
+function icon(id) {
+  const ns = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(ns,"svg");
+  svg.setAttribute("class","icon");
+  svg.setAttribute("aria-hidden","true");
+  const use = document.createElementNS(ns,"use");
+  use.setAttribute("href","#i-"+id);
+  svg.append(use);
+  return svg;
+}
+function safeUrl(raw) {
+  if (typeof raw !== "string" || !/^https?:\/\//i.test(raw) || /[\s\\\u0000-\u001f]/.test(raw)) return null;
+  try {
+    const parsed = new URL(raw);
+    return parsed.username || parsed.password ? null : parsed;
+  } catch { return null; }
+}
+function showError(message, retry=false, calm=false) {
+  $("error").classList.toggle("calm",calm);
+  $("error-text").textContent = message;
+  $("error").hidden = !message;
+  $("retry").hidden = !retry;
+}
+function clearReport() {
+  remember(null);
+  taskId = null;
+  $("result").replaceChildren();
+  $("result").hidden = true;
+  if (info) showError("");
+}
+function refresh() {
+  const size = Array.from($("text").value).length;
+  $("chars").textContent = number.format(size)+" / 30.000 ký tự"+(size>30000 ? " · Dài quá "+number.format(size-30000)+" ký tự" : "");
+  $("chars").classList.toggle("over",size>30000);
+  $("clear").hidden = !entry().value;
+  $("online-note").hidden = !online();
+  $("online-note-tavily").hidden = !info?.web?.tavily?.ready;
+  $("consent").hidden = !previewToken;
+  $("accept").disabled = sending || !previewToken;
+  if (!sending) $("submit").querySelector("span").textContent = urlMode
+    ? (previewToken ? "Xác nhận và kiểm chứng" : "Đọc phần trích") : "Kiểm chứng";
+  $("url-note").textContent = !info?.live
+    ? "Chế độ trực tuyến chưa khả dụng. Chuyển sang Văn bản và dán đoạn tin bạn được phép sử dụng."
+    : "Bật tra cứu trực tuyến rồi dán địa chỉ bài báo công khai. Trang cần đăng nhập, thu phí hoặc không cho máy đọc sẽ không mở được.";
+  $("submit").disabled = !info || sending || (urlMode && !info.live);
+}
+function switchInput(toUrl) {
+  if (sending) return;
+  urlMode = toUrl;
+  forgetPreview();
+  $("by-url").setAttribute("aria-pressed",String(toUrl));
+  $("by-text").setAttribute("aria-pressed",String(!toUrl));
+  $("text-block").hidden = toUrl;
+  $("url-block").hidden = !toUrl;
+  $("accept").checked = false;
+  $("online").checked = onlineFirst();
+  clearReport();
+  refresh();
+  entry().focus();
+}
+function busy(active) {
+  sending = active;
+  $("submit").setAttribute("aria-busy", String(active));
+  document.querySelectorAll("#editor input,#editor textarea,#editor button,.sample").forEach(x => x.disabled = active);
+  $("tracking").hidden = !active;
+  $("busy").textContent = active ? "Đang kết nối máy chủ cục bộ…" : "";
+  $("progress-counts").textContent = $("elapsed").textContent = "";
+  $("steps").hidden = true;
+  $("steps").replaceChildren();
+  clearInterval(clock);
+  $("cancel").hidden = true;
+  $("submit").querySelector("span").textContent = active ? "Đang kiểm tra" : "Kiểm chứng";
+  refresh();
+}
+async function request(path, payload) {
+  const init = {cache:"no-store",redirect:"error",signal:AbortSignal.timeout(15000)};
+  if (payload) {
+    init.method = "POST";
+    init.headers = {"Content-Type":"application/json"};
+    init.body = JSON.stringify(payload);
+  }
+  let response, data;
+  try {
+    response = await fetch(path,init);
+    data = await response.json();
+  } catch {
+    throw new Error("Không nhận được phản hồi từ máy chủ trên máy này. Hãy thử lại. Nếu cửa sổ lệnh đã đóng, hãy chạy lại Mo-Kiem-Tin.cmd và dùng trang mới mở.");
+  }
+  if (!response.ok) throw new Error(typeof data?.detail === "string" ? data.detail : "Máy chủ chưa xử lý được yêu cầu này.");
+  return data;
+}
+function fillExample(text) {
+  if (sending || !info) return;
+  $("text").value = text;
+  switchInput(false);
+  $("text").scrollIntoView({block:"nearest"});
+}
+const oppositePair = "Dân số của Việt Nam năm 2019 trên 97,5 triệu người. Dân số của Việt Nam năm 2019 dưới 97,5 triệu người.";
+$("opposite-pair").onclick = () => fillExample(oppositePair);
+$("see-models").onclick = () => { $("model-list").open = true; };
+function addExamples(examples) {
+  $("samples").replaceChildren();
+  for (const item of examples.slice(0,4)) {
+    if (!item?.text || typeof item.text !== "string") continue;
+    const button = element("button", null, "sample");
+    button.type = "button";
+    button.title = item.text;
+    button.append(element("span",String($("samples").childElementCount+1).padStart(2,"0"),"index"),
+      element("span",item.title || item.text),icon("go"));
+    button.addEventListener("click", () => fillExample(item.text));
+    $("samples").append(button);
+  }
+  $("opposite-pair").disabled = false;
+  $("example-area").hidden = false;
+}
+function modelString(model) {
+  return [model?.name,model?.device].filter(Boolean).join(" · ");
+}
+async function init() {
+  showError("");
+  $("busy").textContent = "Đang mở kho nguồn…";
+  $("tracking").hidden = false;
+  try {
+    const data = await request("/demo/info");
+    if (!data?.model || !Array.isArray(data.examples)) throw new Error("Chưa đọc được thông tin hệ thống.");
+    info = data;
+    $("model").textContent = [modelString(info.model),info.model.loaded ? "Đã nạp mô hình" : "Nạp mô hình khi cần"].filter(Boolean).join(" · ");
+    if (info.model.revision) $("model").textContent += " · Phiên bản " + info.model.revision.slice(0,12);
+    if (Number.isInteger(info.sources)) $("count").textContent = number.format(info.sources)+" số liệu · World Bank và Cục Thống kê"+
+      (info.news?.ready ? " · "+number.format(info.news.articles)+" bài báo" : "")+
+      (info.web?.ready ? " · Tra được "+number.format(info.web.articles)+" bài của "+info.web.hosts+" báo"+(info.web.tavily?.ready ? " và Tavily" : "") : "");
+    $("live-option").hidden = !info.live;
+    $("local").hidden = !!info.live;
+    $("source-mode").textContent = info.live
+      ? "Nếu bật tra cứu trực tuyến, hệ thống tìm thêm bài trên các báo và cập nhật số liệu."
+      : "Bản ngoại tuyến dùng số liệu đã lưu. Hãy nhập văn bản vì chế độ này không đọc đường dẫn.";
+    if (onlineFirst()) {
+      $("online").checked = true;
+      for (const part of document.querySelectorAll("[data-stock]")) part.hidden = true;
+      $("source-mode").textContent = "Bản này tìm bài trên các báo trực tuyến nên cần kết nối mạng. Khi tắt tra cứu trực tuyến, hệ thống chỉ đối chiếu số liệu thống kê đã lưu.";
+      $("lede").textContent = "Nhập tin cần kiểm. Hệ thống tách từng mệnh đề, tìm bằng chứng trên các báo trực tuyến và trong số liệu World Bank, Cục Thống kê lưu trên máy, rồi cho biết bằng chứng ủng hộ hay bác bỏ.";
+    }
+    addExamples(info.examples);
+  } catch (error) {
+    info = null;
+    showError(error.message,true);
+  } finally {
+    $("tracking").hidden = true;
+    refresh();
+  }
+  let saved;
+  try { saved = sessionStorage.getItem(sessionKey); } catch {}
+  if (info && /^[0-9a-f]{64}$/.test(saved)) {
+    taskId = saved;
+    busy(true);
+    await track();
+  }
+}
+function validPair(claim, model) {
+  const values = claim.probabilities;
+  const evidence = claim.evidence[0];
+  return claim.evidence.length===1 && !!evidence.passage && !!claim.claim_id &&
+    evidence.evidence_id===claim.claim_id+"-E01" && !!model?.revision &&
+    claim.model_input_ref===evidence.evidence_id+"-"+model.revision &&
+    model.labels?.join()===modelLabels.join() && modelLabels.includes(claim.model_label) &&
+    Array.isArray(values) && values.length===3 && values.every(isProbability) &&
+    Math.abs(values.reduce((a,b) => a+b, 0)-1)<0.001 &&
+    Math.max(...values)===claim.confidence && values[modelLabels.indexOf(claim.model_label)]===claim.confidence;
+}
+function calibratedOf(item) {
+  // Độ tự tin đã hiệu chỉnh của người đọc quyết định, theo thứ tự nhãn của modelLabels.
+  const values = item?.calibrated;
+  if (!Array.isArray(values) || values.length!==3 || !values.every(isProbability) || Math.abs(values.reduce((a,b) => a+b, 0)-1)>=0.001) return null;
+  const top = Math.max(...values);
+  return {values,top,label:modelLabels[values.indexOf(top)]};
+}
+function readersOf(data) {
+  // Tên mô hình thực sự quyết định kết luận từ báo, nếu khác mô hình đang nạp ở trang.
+  return [...new Set(data.claims.map(c => c.reader).filter(x => typeof x==="string" && x!==data.model.name))];
+}
+function prediction(claim, model) {
+  const reader = claim.reader ? calibratedOf(claim) : null;
+  const values = reader ? reader.values : claim.probabilities;
+  const said = reader ? reader.label : claim.model_label;
+  const technical = element("details",null,"ai");
+  const byFigure = claim.by_figure===true || !reader && !claim.evidence[0].kind;  // nhãn do phép so số quyết định, AI chỉ đọc thử
+  const title = [byFigure ? "AI đọc thử, không dùng để kết luận" : reader ? "Độ tự tin của AI" : "Dự đoán của mô hình", labels.get(said)[0]];
+  if (reader) title.push(percent.format(reader.top)+" (đã hiệu chỉnh)");
+  else if (isProbability(claim.confidence)) title.push(percent.format(claim.confidence));
+  technical.append(element("summary",title.join(" · ")));
+  technical.append(element("p",[reader ? "Người đọc chính: "+claim.reader : modelString(model),"Đọc đoạn của "+(claim.evidence[0].title || "nguồn đã nêu")].filter(Boolean).join(" · "),"meta"));
+  if (claim.number_rule) {
+    technical.append(element("p",!claim.number_rule.phrase ? "AI đọc câu đã thay mốc thời gian bằng “"+claim.number_rule.said+"” để nhận ra sự việc. Kết luận do phép so hai mốc thời gian quyết định."
+      : "AI đọc câu đã thay “"+claim.number_rule.phrase+"” bằng “"+claim.number_rule.said+"” để nhận ra sự việc. Kết luận do phép so hai con số quyết định.","hint"));
+  } else if (byFigure) {
+    technical.append(element("p","Kết luận bên trên lấy từ phép so con số. Mô hình chỉ thấy hai con số khác nhau chứ không so được lớn nhỏ, nên có thể nói ngược.","hint"));
+  } else if (said !== claim.label) {
+    technical.open = true;
+    technical.append(element("p",statusOf(claim)==="CONFLICT" ? "Đây chỉ là dự đoán cho một trong các nguồn trái chiều, không phải kết luận của mệnh đề." : "AI nghiêng về nhãn khác nhưng chưa đủ chắc, hoặc phần kiểm con số, tên riêng, thời gian và mô hình đối chứng không đồng ý. Hãy đọc đoạn nguồn."));
+  }
+  const grid = element("div",null,"distribution");
+  values.forEach((value,i) => {
+    const label = labels.get(modelLabels[i])[0];
+    const bar = element("meter");
+    bar.setAttribute("aria-label",label);
+    bar.value = value;
+    grid.append(element("span",label),bar,element("span",percent.format(value)));
+  });
+  const pair = element("details");
+  pair.append(element("summary","Xem cặp câu AI đã đọc"),
+    element("p","Đoạn nguồn · "+claim.evidence[0].passage),
+    element("p","Mệnh đề · "+(claim.model_text || claim.text)),element("p","Mã cặp · "+claim.model_input_ref,"meta"));
+  technical.append(grid);
+  if (reader && claim.reader!==model.name) technical.append(element("p","Mô hình đối chứng "+modelString(model)+" nghiêng về “"+labels.get(claim.model_label)[0]+"” "+percent.format(claim.confidence)+" (chưa hiệu chỉnh). Nếu mô hình này nghiêng mạnh về chiều ngược lại thì hệ thống không kết luận.","hint"));
+  technical.append(pair);
+  technical.append(element("p","Độ tự tin chỉ mô tả dự đoán cho mệnh đề và đoạn bằng chứng này. Con số đó không cho biết xác suất tin đúng ngoài đời.","hint"));
+  return technical;
+}
+function dayText(raw) {
+  const day = /^(\d{4})-(\d\d)-(\d\d)/.exec(raw || "");
+  return day ? day[3]+"/"+day[2]+"/"+day[1] : raw;
+}
+function sourceLink(item, url) {
+  // Chrome và Edge tự cuộn tới đoạn trích nếu trang còn giữ nguyên chữ. Phần sau dấu # không gửi tới máy chủ của báo.
+  const words = String(item.passage || "").split(" […] ")[0].trim().split(/\s+/).slice(0,8).join(" ");
+  if (!item.host || url.hash || !words.isWellFormed()) return url.href;
+  return url.href+"#:~:text="+encodeURIComponent(words).replace(/-/g,"%2D");
+}
+function quote(text) {
+  const box = element("div");
+  const body = element("blockquote",text);
+  box.append(body);
+  if (text.length>420) {
+    body.classList.add("clamp");
+    const more = element("button","Xem đủ đoạn trích","more");
+    more.type = "button";
+    more.setAttribute("aria-expanded","false");
+    more.onclick = () => {
+      const short = body.classList.toggle("clamp");
+      more.textContent = short ? "Xem đủ đoạn trích" : "Thu gọn đoạn trích";
+      more.setAttribute("aria-expanded",String(!short));
+    };
+    box.append(more);
+  }
+  return box;
+}
+function sourceBlock(item,role="Bằng chứng") {
+  const block = element("section", null, "source");
+  const url = safeUrl(item.url);
+  const origin = new Map([["OFFLINE","Kho cục bộ"],["LOCAL","Kho cục bộ"],["ONLINE","Trực tuyến"],["WEB","Trực tuyến"]]);
+  const date = item.host ? (item.date ? "Ngày "+dayText(item.date) : "Chưa rõ ngày đăng") : item.date && "Số liệu cập nhật "+dayText(item.date);
+  const meta = [role,item.title?.includes(item.host) ? "" : item.host,origin.get(item.origin) || item.origin,date,item.license].filter(Boolean);
+  block.append(element("div",meta.join(" · "),"meta"));
+  const heading = element("h4");
+  if (url) {
+    const link = element("a",item.title || url.hostname);
+    link.href = sourceLink(item,url);
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.append(icon("go"),element("span"," (mở trang mới)","sr"));
+    heading.append(link);
+  } else heading.textContent = item.title || "Nguồn chưa có liên kết hợp lệ";
+  block.append(heading);
+  if (item.passage) block.append(quote(String(item.passage)));
+  const rated = rating(item);
+  if (rated) block.append(rated);
+  return block;
+}
+// Đánh giá nguồn theo S04. Mọi chữ hiện ra đều đọc từ trường quality do máy chủ tính, thiếu trường thì không hiện.
+const uses = new Map([["MAIN","Căn cứ chính"],["LIMITED","Dùng được, kèm giới hạn"],["REFERENCE","Chỉ để tham khảo"],
+  ["REJECTED","Không dùng làm căn cứ"],["UNKNOWN","Chưa đánh giá được"]]);
+const tiers = {A:"nguồn gốc, qua mọi điều kiện, nói trực tiếp và đủ chi tiết",B:"qua các điều kiện bắt buộc nhưng còn giới hạn",
+  C:"còn điều chưa xác định được nên chỉ để tham khảo",D:"trượt ít nhất một điều kiện bắt buộc nên không dùng"};
+const checkNames = {HC01:"Truy được về bài gốc",HC02:"Nội dung nguyên vẹn, không phải thuật lại tin sai",HC03:"Đúng người, đội, tổ chức",HC04:"Đúng thời gian",
+  HC05:"Đúng nơi và phạm vi",HC06:"Nói về cùng loại số liệu, con số có thể khác",HC07:"Trả lời đúng việc trong mệnh đề"};
+const checkStates = {PASS:"đạt",PART:"đạt một phần",FAIL:"không đạt",UNKNOWN:"chưa xác định","N/A":"không áp dụng, mệnh đề không nêu điều này"};
+// Vai trò của đoạn trong kết luận, tính sau khi tổng hợp. Khác với loại bằng chứng và khác với nhãn AI đọc ra.
+const parts = {DECISIVE:"Căn cứ quyết định",SUPPORTING:"Góp vào kết luận",DISPUTED:"Đang trái chiều",HELD:"Chưa dùng để kết luận",
+  REFERENCE:"Chỉ để tham khảo",EXCLUDED:"Không dùng",UNREAD:"AI chưa đọc được"};
+const relations = {SUPPORTED:"Ủng hộ mệnh đề",REFUTED:"Trái với mệnh đề",NEI:"Chưa xác định được chiều nào"};
+const gaps = {QUALITY:"Có đoạn nói về việc này nhưng nguồn hoặc đoạn chưa đủ điều kiện",MODEL:"Nguồn phù hợp nhưng AI chưa đọc ra chắc chắn",
+  DOUBT:"Các nguồn nghiêng về hai phía",CONFLICT:"Các nguồn trái chiều",TOPIC:"Các đoạn tìm được chưa trả lời đúng việc này"};
+function rawReading(models) {
+  return models.map(m => m.name+": "+(labels.get(m.label)?.[0] || m.label)+" "+percent.format(Math.max(...m.probabilities))).join(" · ");
+}
+function facts(rows) {
+  const list = element("dl",null,"facts");
+  for (const [name,value] of rows) if (value) list.append(element("dt",name),element("dd",value));
+  return list;
+}
+const scoreNames = {EQ01:"Rõ nguồn gốc tin",EQ02:"Nguồn hợp với loại mệnh đề",EQ03:"Nói trực tiếp",EQ04:"Đủ chi tiết",EQ05:"Có tựa và ngày đăng"};
+const scoreStates = {2:"đạt",1:"một phần",0:"không",UNKNOWN:"chưa rõ","N/A":"không áp dụng"};
+const roles = {PRIMARY:"nguồn gốc",SECONDARY:"nguồn thứ cấp",TERTIARY:"nguồn tổng hợp",UNCLEAR:"chưa rõ vai trò"};
+function bullets(values) {
+  const list = element("ul");
+  for (const value of values) list.append(element("li",value));
+  return list;
+}
+function rating(item) {
+  const q = item.quality;
+  if (!q || !uses.has(q.use)) return null;
+  const box = element("details",null,"rating");
+  const checks = Object.entries(q.checks || {}).filter(([key]) => checkNames[key]);
+  const limits = Array.isArray(q.limits) ? q.limits : [], reasons = Array.isArray(q.reasons) ? q.reasons : [];
+  const head = element("summary");
+  if (tiers[q.tier]) {
+    const mark = element("span",q.tier,"tier "+q.tier);
+    mark.setAttribute("aria-hidden","true");
+    head.append(mark,"Bằng chứng loại "+q.tier+" · "+(parts[item.part] || uses.get(q.use)));
+  } else head.append("Đánh giá nguồn · "+uses.get(q.use));
+  box.append(head);
+  if (tiers[q.tier]) {
+    const why = element("p","Loại "+q.tier+": "+tiers[q.tier]+". "), link = element("a","Cách phân loại");
+    link.href = "#evidence-classes";
+    // Đủ loại A hoặc B mà vẫn để tham khảo là do nhãn AI, không phải do đoạn (H-37).
+    if (q.use==="REFERENCE" && q.tier<"C") why.append("Đoạn đạt điều kiện, nhưng AI chưa xác định được đoạn ủng hộ hay bác bỏ nên chưa dùng để kết luận. ");
+    why.append(link);
+    box.append(why);
+  }
+  if (parts[item.part]) box.append(facts([
+    ["Đoạn nói gì",relations[item.relation]],
+    ["AI đọc thô",Array.isArray(item.models) && item.models.length ? rawReading(item.models) : ""],
+    ["Đọc lại kèm tựa",item.reread ? rawReading(item.reread.models) : ""],
+    ["Vai trò",parts[item.part]+". "+(item.part_why || "")]]));
+  box.append(element("p",[q.type_name,roles[q.role]].filter(Boolean).join(", ")+". "+(item.part ? "" : reasons.join(" "))));
+  if (limits.length) box.append(element("h5",q.use==="REJECTED" ? "Vì sao không dùng" : "Giới hạn"),bullets(limits));
+  const more = element("details");
+  more.append(element("summary","Từng điều kiện đã xét"),
+    bullets(checks.map(([key,state]) => checkNames[key]+": "+(checkStates[state] || state))),
+    bullets(Object.entries(q.scores || {}).filter(([key]) => scoreNames[key]).map(([key,score]) => scoreNames[key]+": "+(scoreStates[score] ?? score))),
+    element("p","Các mức này không cộng thành điểm và không phải xác suất nguồn nói đúng.","hint"));
+  box.append(more);
+  return box;
+}
+const groundMethods = {STATISTICS:"So con số với bảng số liệu chính thức. AI không tham gia quyết định.",
+  NUMBER:"AI nhận ra cùng sự việc, phép so số quyết định chiều.",
+  MODEL:"Hai mô hình AI đọc đoạn, luật kiểm tên, ngày, nơi và con số, rồi xét chất lượng nguồn.",
+  PARTS:"Tách câu thành từng ý, mỗi ý xét riêng."};
+const levels = {SUFFICIENT:"Đủ căn cứ để kết luận",LIMITED:"Căn cứ còn hạn chế",CONFLICTED:"Căn cứ trái chiều",INSUFFICIENT:"Chưa đủ căn cứ"};
+function groundBlock(claim) {
+  // Khối này trả lời ba câu: đủ căn cứ chưa, nhờ đâu, còn thiếu gì (S06 §22–33).
+  const b = claim.basis;
+  if (!b || !levels[b.sufficiency] || !claim.evidence?.length) return null;
+  const box = element("div",null,"ground");
+  const cause = gaps[claim.gap];
+  box.append(element("strong",cause || levels[b.sufficiency]));
+  // Khi chưa kết luận, dòng lý do ngay trên đã nêu nguyên nhân cụ thể nên không lặp câu chung.
+  if (!cause || claim.gap==="CONFLICT") box.append(element("p",String(b.reason || "").replace(/^(Đủ căn cứ|Căn cứ hạn chế)\. /,"")));
+  const facts = [];
+  if (b.documents>1) facts.push("Dựa trên "+b.documents+" bài thuộc "+b.groups+" nhóm nguồn gốc");
+  if (concluded(claim)) facts.push(b.sufficiency==="SUFFICIENT" ? "Được tính vào điểm" : "Không tính vào điểm");
+  if (facts.length) box.append(element("p",facts.join(" · "),"meta"));
+  const more = element("details");
+  more.append(element("summary","Cách kết luận và điều chưa kiểm được"),element("p",groundMethods[b.method] || ""));
+  if (Array.isArray(b.limits) && b.limits.length) more.append(bullets(b.limits));
+  box.append(more);
+  return box;
+}
+function judgedSource(item) {
+  const block = sourceBlock(item,"Nguồn đã đọc");
+  block.prepend(verdictBadge(item.verdict));
+  const seen = calibratedOf(item);
+  if (seen) block.append(element("p","Độ tự tin của AI với đoạn này: "+labels.get(seen.label)[0]+" "+percent.format(seen.top),"meta"));
+  return block;
+}
+function opposing(claim) {
+  const grid = element("div",null,"sides");
+  sidesOf(claim).forEach((items,i) => {
+    const side = element("div");
+    side.append(verdictBadge(i ? "REFUTED" : "SUPPORTED"));
+    for (const item of items) side.append(sourceBlock(item,i ? "Nguồn bác bỏ" : "Nguồn ủng hộ"));
+    grid.append(side);
+  });
+  return grid;
+}
+function tally(claim) {
+  const items = Array.isArray(claim.sources) ? claim.sources : [];
+  if (items.length<2 || claim.parts?.length) return null;
+  const counts = modelLabels.map(code => [items.filter(s => (labels.has(s.verdict) ? s.verdict : "NEI")===code).length,labels.get(code)[0]]);
+  const ranks = Object.keys(tiers).map(t => [items.filter(s => s.quality?.tier===t).length,t]).filter(([n]) => n);
+  return element("p","Đã đọc "+items.length+" nguồn · "+counts.filter(([n]) => n).map(([n,name]) => n+" "+name.toLocaleLowerCase("vi-VN")).join(" · ")
+    +(ranks.length ? ". Xếp loại · "+ranks.map(([n,t]) => n+" loại "+t).join(" · ") : ""),"tally");
+}
+function otherSources(claim) {
+  if (Array.isArray(claim.parts) && claim.parts.length) return null;
+  const split = statusOf(claim)==="CONFLICT";
+  const items = (Array.isArray(claim.sources) ? claim.sources : []).filter(s => split ? s.verdict==="NEI" : s.url!==claim.evidence[0]?.url || s.passage!==claim.evidence[0]?.passage);
+  if (!items.length) return null;
+  const block = element("details",null,"others");
+  block.open = !split && claim.sources.some(s => s.verdict!==claim.label && s.verdict!=="NEI");
+  block.append(element("summary","Các báo khác đã đọc ("+items.length+")"),
+    element("p","Bài chép lại, dẫn lại nhau hoặc cùng cơ quan chủ quản được gom thành một nhóm. Nhiều bài không có nghĩa là nhiều xác nhận độc lập.","hint"));
+  for (const item of items) block.append(judgedSource(item));
+  return block;
+}
+function suggestion(claim) {
+  // Chỉ gợi ý. Người dùng tự chọn, hệ thống không sửa câu đã nhập.
+  if (!claim.suggest) return null;
+  const box = element("div",null,"suggest"), button = element("button","Điền câu này để kiểm lại");
+  button.type = "button";
+  button.onclick = () => { fillExample(claim.suggest); $("online").checked = true; refresh(); };
+  box.append(element("p","Có thể câu bị gõ nhầm một chữ. Các báo viết: “"+claim.suggest+"”"),button);
+  return box;
+}
+function verdictBadge(code) {
+  const known = states.has(code) ? code : "NEI";
+  const [name,mark] = states.get(known);
+  const badge = element("span",name,"badge "+known);
+  badge.prepend(icon(mark));
+  return badge;
+}
+function ideaList(claim) {
+  if (!Array.isArray(claim.parts) || !claim.parts.length) return null;
+  const list = element("ol",null,"ideas");
+  claim.parts.forEach((part,i) => {
+    const row = element("li");
+    const head = element("div",null,"row between");
+    head.append(element("strong","Ý "+(i+1)+" · "+part.text),verdictBadge(statusOf(part)));
+    row.append(head,element("p",part.reason));
+    if (part.basis && concluded(part)) row.append(element("p",part.basis.reason,"hint"));
+    const better = suggestion(part);
+    if (better) row.append(better);
+    if (part.sources.length) {
+      const block = element("details");
+      block.open = statusOf(part)==="CONFLICT";
+      block.append(element("summary","Nguồn của ý "+(i+1)+" ("+part.sources.length+")"));
+      for (const item of part.sources) {
+        block.append(judgedSource(item));
+      }
+      row.append(block);
+    }
+    list.append(row);
+  });
+  return list;
+}
+function nearest(claim) {
+  if (!Array.isArray(claim.near) || !claim.near.length) return null;
+  const block = element("details",null,"others");
+  block.open = true;
+  block.append(element("summary","Bài gần nhất đã đọc ("+claim.near.length+") · chưa đủ để kết luận"));
+  for (const item of claim.near) block.append(sourceBlock(item,"Tham khảo"));
+  return block;
+}
+const sourceRoles = new Map([["SUPPORTED","Nguồn ủng hộ"],["REFUTED","Nguồn bác bỏ"],["LEAN_SUPPORTED","Nguồn ủng hộ"],["LEAN_REFUTED","Nguồn bác bỏ"],["NEI","Nguồn đã đọc"],["FAILED","Nguồn tìm được, AI chưa đọc"]]);
+function claimCard(claim,index,model) {
+  const article = element("article", null, "claim");
+  const top = element("div", null, "row between");
+  const code = statusOf(claim);
+  article.id = "claim-"+(index+1);
+  article.tabIndex = -1;
+  article.dataset.status = code;
+  const heading = "Mệnh đề "+(index+1)+(claim.critical ? " · Có thể là trọng tâm" : "");
+  top.append(element("span",heading,"claim-number"+(claim.critical && claim.label!=="SUPPORTED" ? " critical" : "")),verdictBadge(code));
+  const title = element("h3",claim.text);
+  title.id = article.id+"-title";
+  article.setAttribute("aria-labelledby",title.id);
+  article.append(top,title,element("p",claim.reason || "Chưa có diễn giải từ hệ thống."));
+  const ground = groundBlock(claim);
+  if (ground) article.append(ground);
+  const better = claim.parts?.length ? null : suggestion(claim);
+  if (better) article.append(better);
+  const read = tally(claim);
+  if (read) article.append(read);
+  const evidence = Array.isArray(claim.evidence) ? claim.evidence : [];
+  const split = ideaList(claim);
+  if (split) article.append(split);
+  else if (code==="CONFLICT") article.append(opposing(claim));
+  else for (const item of evidence) article.append(sourceBlock(item,item.kind || item.host ? sourceRoles.get(code) : "Số liệu đối chiếu"));
+  if (!split && Array.isArray(claim.figures)) for (const item of claim.figures) article.append(sourceBlock(item,"Số công bố khác"));
+  const others = otherSources(claim);
+  if (others) article.append(others);
+  const near = nearest(claim);
+  if (near) article.append(near);
+  if (validPair(claim,model)) {
+    article.append(prediction(claim,model));
+  } else if (!evidence.length && near || split && !claim.model_label) {}
+  else if (!evidence.length) article.append(element("p","Chưa có đoạn bằng chứng để hiển thị.","hint"));
+  else article.append(element("p",claim.model_label ? "Thiếu thông tin để đối chiếu cặp AI. Đã ẩn dự đoán."
+    : "Mô hình chưa trả được dự đoán cho cặp này.","hint"));
+  if (claim.original) {
+    const context = element("details");
+    context.append(element("summary","Xem câu gốc và vai trò"),element("p",claim.original),element("p",claim.critical_reason,"hint"));
+    article.append(context);
+  }
+  return article;
+}
+function comparison(data) {
+  if (data.input_type !== "text") return null;
+  const block = element("section",null,"comparison");
+  block.append(element("h3","Kết luận theo con số và phần AI đọc thử"));
+  let count = 0;
+  data.claims.forEach((claim,i) => {
+    if (!validPair(claim,data.model)) return;
+    if (claim.evidence[0].kind) return;  // chỉ số liệu World Bank, không gồm báo hay Wikipedia
+    count++;
+    const pair = element("dl");
+    const text = element("dt");
+    text.append(element("b","Câu "+(i+1)+" · "),claim.text);
+    pair.append(text);
+    for (const [title,code] of [["Kết luận (so con số)",claim.label],["AI đọc thử",claim.model_label]]) {
+      const value = element("dd");
+      if (code!==claim.label) value.className="different";
+      value.append(element("span",title),element("strong",labels.get(code)[0]));
+      pair.append(value);
+    }
+    block.append(pair);
+  });
+  if (count<2) return null;
+  block.append(element("p","Hệ thống lấy cột “Kết luận”. Cột “AI đọc thử” chỉ để so sánh: mô hình chỉ thấy hai con số khác nhau chứ không so được lớn nhỏ, nên có thể nói ngược ở câu “trên” hoặc “dưới”.","hint"));
+  return block;
+}
+function coverage(data) {
+  const list = element("dl",null,"coverage");
+  list.setAttribute("aria-label","Số mệnh đề qua từng bước");
+  const c = data.counts;
+  for (const [name,value,total] of [["Phát hiện",c.detected],["Được chọn",c.selected,c.detected],
+      ["Có bằng chứng",c.compared,c.detected],["Có kết luận",data.claims.filter(concluded).length,c.detected]]) {
+    const group = element("div");
+    const count = element("dd",number.format(value));
+    if (total) count.append(element("small"," / "+number.format(total)));
+    group.append(element("dt",name),count);
+    list.append(group);
+  }
+  return list;
+}
+function outcomes(rows) {
+  return [...states].map(([code,[name]]) => {
+    const count = rows.filter(row => statusOf(row)===code).length;
+    return count ? number.format(count)+" "+(code==="FAILED" ? name : name.toLocaleLowerCase("vi-VN")) : "";
+  }).filter(Boolean).join(" · ");
+}
+function jumpTo(index) {
+  const card = $("claim-"+(index+1));
+  if (!card) return;
+  if (card.hidden) $("result").querySelector(".filters button")?.click();
+  card.focus({preventScroll:true});
+  card.scrollIntoView({block:"start"});
+}
+function banner(data) {
+  // Trọng tâm bị bác bỏ, trái chiều hoặc chưa rõ phải đứng trước con số (S09 mục 16 và 27).
+  const main = data.claims.map((row,i) => ({row,i,code:statusOf(row)})).filter(x => x.row.critical);
+  const titles = [["REFUTED","Nội dung có thể là trọng tâm bị bằng chứng bác bỏ"],
+    ["LEAN_REFUTED","Có dấu hiệu bác bỏ nội dung có thể là trọng tâm, căn cứ còn hạn chế"],
+    ["CONFLICT","Các nguồn trái chiều về nội dung có thể là trọng tâm"],
+    ["NEI","Nội dung có thể là trọng tâm chưa đủ bằng chứng"],
+    ["FAILED","Nội dung có thể là trọng tâm chưa được AI đọc"],
+    ["UNASSESSED","Nội dung có thể là trọng tâm chưa được kiểm chứng"],
+    ["SKIPPED","Nội dung có thể là trọng tâm chưa được chọn kiểm"]];
+  let [code,title] = titles.find(([key]) => main.some(x => x.code===key)) || [];
+  if (!code) {
+    const done = data.claims.filter(concluded).length;
+    if (!data.claims.length) [code,title] = ["UNASSESSED","Chưa tìm thấy mệnh đề để kiểm chứng"];
+    else if (!done) [code,title] = [data.claims.length===1 ? statusOf(data.claims[0]) : "NEI","Chưa đủ căn cứ để kết luận"];
+    else if (data.claims.length===1) {
+      code = statusOf(data.claims[0]);
+      title = {SUPPORTED:"Mệnh đề được bằng chứng ủng hộ",REFUTED:"Mệnh đề bị bằng chứng bác bỏ",
+        LEAN_SUPPORTED:"Có dấu hiệu ủng hộ, căn cứ còn hạn chế",LEAN_REFUTED:"Có dấu hiệu bác bỏ, căn cứ còn hạn chế"}[code];
+    } else {
+      const part = n => number.format(n)+"/"+number.format(data.claims.length)+" mệnh đề ";
+      const count = state => data.claims.filter(row => statusOf(row)===state).length;
+      const [no,maybeNo,yes,maybeYes] = ["REFUTED","LEAN_REFUTED","SUPPORTED","LEAN_SUPPORTED"].map(count);
+      if (no) [code,title] = ["REFUTED",part(no)+"bị bằng chứng bác bỏ"];
+      else if (maybeNo) [code,title] = ["LEAN_REFUTED",part(maybeNo)+"có dấu hiệu bị bác bỏ, căn cứ còn hạn chế"];
+      else if (yes) [code,title] = [yes===data.claims.length ? "SUPPORTED" : "PARTIAL",part(yes)+"được bằng chứng ủng hộ"];
+      else [code,title] = ["PARTIAL",part(maybeYes)+"có dấu hiệu được ủng hộ, căn cứ còn hạn chế"];
+    }
+  }
+  const box = element("div",null,"verdict "+code);
+  const heading = element("h3");
+  heading.append(icon(code==="PARTIAL" ? "book" : states.get(code)[1]),element("span",title));
+  box.append(heading);
+  if (data.claims.length>1) box.append(element("p",outcomes(data.claims)));
+  if (data.claims.length && !data.claims.some(concluded)) box.append(element("p","Chưa kết luận được không có nghĩa là tin sai."));
+  if (data.claims.length) box.append(element("p",(data.input_type==="url" ? "" : "Chỉ xét văn bản bạn gửi, không suy ra cả bài báo gốc. ")+"Kết quả có thể sai, hãy đọc nguồn.","hint"));
+  if (data.claims.length>1) for (const {i,code:state} of main) {
+    if (state==="SUPPORTED" || state==="LEAN_SUPPORTED") continue;
+    const jump = element("button","Xem mệnh đề "+(i+1),"jump");
+    jump.type = "button";
+    jump.onclick = () => jumpTo(i);
+    box.append(jump);
+  }
+  return box;
+}
+function scorePanel(data) {
+  const s = data.content_score;
+  const done = data.claims.filter(concluded).length;
+  const limited = data.claims.filter(row => statusOf(row).startsWith("LEAN_")).length;
+  const box = element("div",null,"score");
+  const part = (name,value,unit,note) => {
+    const cell = element("div"), list = element("dl"), main = element("dd",value,unit==null ? "none" : "");
+    if (unit) main.append(element("small",unit));
+    list.append(element("dt",name),main,element("dd",note));
+    cell.append(list);
+    box.append(cell);
+  };
+  part("Điểm phần đã kiểm",s ? number.format(s.value) : "Chưa xác lập",s ? "/100" : null,
+    s ? "Tính trên "+s.claims+" mệnh đề đủ căn cứ. Không phải xác suất tin đúng." :
+      done ? "Căn cứ hiện có còn hạn chế nên không cho điểm. Xác suất cao của AI không bù được nguồn chưa đủ." : "Chưa mệnh đề nào có kết luận ủng hộ hoặc bác bỏ.");
+  part("Độ phủ theo trọng số",s ? percent.format(s.coverage) : "Chưa xác lập",s ? "" : null,
+    done+"/"+data.claims.length+" mệnh đề có kết luận"+(limited ? ", trong đó "+limited+" căn cứ còn hạn chế" : "")+"."+(s && s.coverage<1 ? " Điểm không nói gì về phần còn lại." : ""));
+  const help = element("details");
+  help.append(element("summary","Đọc hai con số này thế nào?"),
+    element("p","Điểm từ 0 đến 100. Trên 50 là bằng chứng nghiêng về ủng hộ, dưới 50 là nghiêng về bác bỏ. Điểm chỉ tính các mệnh đề đủ căn cứ, tức có nguồn gốc chính thức hoặc hai nguồn có dấu hiệu độc lập. Mệnh đề quan trọng hơn có trọng số lớn hơn."),
+    element("p","Độ phủ cho biết phần nội dung đủ căn cứ để tính điểm, theo trọng số"+(data.input_type==="url" ? " trong phần trích" : " trong văn bản bạn gửi")+". Hãy đọc nhãn và nguồn của từng mệnh đề trước khi dùng điểm."));
+  box.append(help);
+  return box;
+}
+function overview(rows, shown) {
+  const list = element("ol",null,"overview");
+  for (const i of shown) {
+    const item = element("li"), go = element("button"), text = element("span");
+    go.type = "button";
+    if (rows[i].critical) text.append(element("em","Trọng tâm · "));
+    text.append(rows[i].text);
+    go.append(element("span",i+1,"index"),text,verdictBadge(statusOf(rows[i])));
+    go.onclick = () => jumpTo(i);
+    item.append(go);
+    list.append(item);
+  }
+  return list;
+}
+function filters(rows, nodes, group) {
+  const box = element("div");
+  const choices = element("div",null,"filters");
+  const note = element("p",null,"sr");
+  note.setAttribute("role","status");
+  choices.setAttribute("role","group");
+  choices.setAttribute("aria-label","Lọc mệnh đề");
+  const options = [["Tất cả",() => true],["Trọng tâm",r => r.critical===true],
+    ...[...states].map(([code,[name]]) => [name,r => statusOf(r)===code])];
+  for (const [name,match] of options) {
+    const n = rows.filter(match).length;
+    if (!n) continue;
+    const button = element("button",name+" ("+n+")");
+    button.type = "button";
+    button.setAttribute("aria-pressed",String(!choices.childElementCount));
+    button.onclick = () => {
+      for (const choice of choices.children) choice.setAttribute("aria-pressed",String(choice===button));
+      rows.forEach((item,i) => nodes[i].hidden = !match(item));
+      if (group) {
+        group.hidden = !group.querySelector("li:not([hidden])");
+        group.open = name===states.get("SKIPPED")[0];
+      }
+      note.textContent = "Đang hiện "+n+"/"+rows.length+" mệnh đề.";
+    };
+    choices.append(button);
+  }
+  box.append(choices,note);
+  return box;
+}
+function skippedGroup(rows, hidden, nodes) {
+  if (!hidden.length) return null;
+  const group = element("details",null,"skipped");
+  const list = element("ol");
+  group.append(element("summary",number.format(hidden.length)+" câu chưa chọn kiểm trong lượt này"),
+    element("p","Các câu này chưa được đối chiếu. Đó không phải kết luận đúng hay sai. Muốn kiểm câu nào, hãy nhập riêng câu đó.","hint"),list);
+  for (const i of hidden) {
+    const item = nodes[i] = element("li",(i+1)+" · "+rows[i].text);
+    item.append(element("small",rows[i].reason));
+    list.append(item);
+  }
+  return group;
+}
+function scoreNote(data) {
+  const s = data.content_score;
+  if (!s) return "Chưa có mệnh đề đủ căn cứ để tính điểm nội dung.";
+  return "Điểm nội dung đã kiểm: "+number.format(s.value)+"/100, tính trên "+s.claims+" mệnh đề đủ căn cứ, phủ "+
+    percent.format(s.coverage)+" nội dung theo trọng số. Dưới 50 nghĩa là bằng chứng nghiêng về bác bỏ. Đây không phải xác suất tin đúng.";
+}
+function saveReport(data) {
+  if (data.input_type!=="text" || data.completeness!=="FULL" || !data.counts.compared) return;
+  const c = data.counts;
+  const lines = ["KIỂM TIN · BÁO CÁO THỬ NGHIỆM", data.checked_at, modes.get(data.mode),
+    ...readersOf(data).map(x => "Đọc chính: "+x),modelString(data.model)+" · "+data.model.revision, "", outcomes(data.claims),data.scope,scoreNote(data),
+    "Phát hiện "+c.detected+" mệnh đề · Chọn "+c.selected+" · Có bằng chứng "+c.compared+"/"+c.detected+
+      " · AI dự đoán "+c.predicted+"/"+c.compared+" cặp", ...data.warnings.map(value => "Lưu ý · "+value),
+    "Xác suất chỉ mô tả quan hệ giữa mệnh đề và đoạn bằng chứng đi kèm, không đo xác suất tin đúng."];
+  data.claims.forEach((row,i) => {
+    lines.push("", "Mệnh đề "+(i+1)+" · "+states.get(statusOf(row))[0],row.text,row.reason,row.critical_reason);
+    if (row.basis?.reason && row.evidence.length) lines.push("Mức đủ căn cứ · "+levels[row.basis.sufficiency]+". "+row.basis.reason,...(row.basis.limits || []).map(x => "Giới hạn · "+x));
+    if (row.original!==row.text) lines.push("Câu gốc · "+row.original);
+    (row.parts || []).forEach((p,k) => {
+      lines.push("Ý "+(k+1)+" · "+states.get(statusOf(p))[0]+" · "+p.text,p.reason);
+      for (const s of p.sources) lines.push("Nguồn · "+labels.get(s.verdict)[0]+" · "+s.title,s.passage,s.url);
+    });
+    for (const e of row.evidence) {
+      lines.push([e.title,e.date,modes.get(e.origin),e.license].filter(Boolean).join(" · "),e.passage,e.url);
+      if (e.quality) lines.push((tiers[e.quality.tier] ? "Bằng chứng loại "+e.quality.tier : "Đánh giá nguồn")+" · "+e.quality.type_name+" · "+(parts[e.part] || uses.get(e.quality.use))+(e.part_why ? ". "+e.part_why : ""),...(e.models?.length ? ["AI đọc thô · "+rawReading(e.models)] : []),...e.quality.limits.map(x => "Giới hạn của nguồn · "+x));
+      for (const f of row.figures || []) lines.push("Số công bố khác · "+f.title,f.passage,f.url);
+      for (const s of row.sources || []) if (s.url!==e.url || s.passage!==e.passage) lines.push((s.url===e.url ? "Đoạn khác cùng bài · " : "Báo khác · ")+labels.get(s.verdict)[0]+(s.quality?.tier ? " · loại "+s.quality.tier : "")+(parts[s.part] ? " · "+parts[s.part] : "")+" · "+s.title,s.passage,s.url);
+      if (validPair(row,data.model)) {
+        lines.push("Dự đoán AI · "+labels.get(row.model_label)[0]+" · "+row.model_input_ref,
+          row.probabilities.map((p,j) => labels.get(modelLabels[j])[0]+" "+percent.format(p)).join(" · "));
+        const reader = row.reader && calibratedOf(row);
+        if (reader) lines.push("Độ tự tin của AI đọc chính, đã hiệu chỉnh · "+reader.values.map((p,j) => labels.get(modelLabels[j])[0]+" "+percent.format(p)).join(" · "));
+        if (row.model_label!==row.label) lines.push("Dự đoán AI khác kết luận của hệ thống.");
+      } else lines.push("Chưa có dự đoán AI có thể truy nguyên.");
+    }
+  });
+  const link = element("a");
+  link.href = URL.createObjectURL(new Blob(["\ufeff",lines.join("\r\n")],{type:"text/plain;charset=utf-8"}));
+  link.download = "kiem-tin-"+data.checked_at.slice(0,10)+".txt";
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href),1000);
+}
+function render(data) {
+  const counts = data?.counts;
+  if (!Array.isArray(data?.claims) || !modes.has(data.mode) || !data.model?.revision ||
+      !Array.isArray(data.warnings) || !data.scope || !Number.isFinite(Date.parse(data.checked_at)) ||
+      data.input_type !== (urlMode ? "url" : "text") || data.completeness !== (urlMode ? "PARTIAL" : "FULL") ||
+      counts?.detected !== data.claims.length ||
+      (data.content_score && !(data.content_score.value>=0 && data.content_score.value<=100 && isProbability(data.content_score.coverage))) ||
+      data.claims.some(r => !labels.has(r.label) || !Array.isArray(r.evidence)) ||
+      counts.selected !== data.claims.filter(r => r.selected).length ||
+      counts.compared !== data.claims.filter(r => r.evidence.length).length ||
+      counts.predicted !== data.claims.filter(r => r.model_label).length)
+    throw new Error("Thiếu dữ liệu về phạm vi hoặc kết quả. Hãy kiểm tra máy chủ và thử lại.");
+  const section = $("result");
+  if (data.model.loaded) $("model").textContent = modelString(data.model)+" · Đã nạp mô hình · Phiên bản "+data.model.revision.slice(0,12);
+  const title = element("h2","Kết quả đối chiếu");
+  title.id = "result-title";
+  const mode = element("div", modes.get(data.mode),"kicker");
+  const details = [new Date(data.checked_at).toLocaleString("vi-VN"),...readersOf(data).map(x => "Đọc chính: "+x),modelString(data.model),data.model.revision.slice(0,12)];
+  if (Number.isFinite(data.elapsed_ms)) details.push(number.format(data.elapsed_ms)+" ms");
+  const head = element("div",null,"row between report-head");
+  const intro = element("div");
+  intro.append(mode,title,element("div",details.filter(Boolean).join(" · "),"meta"));
+  head.append(intro);
+  if (data.input_type==="text" && counts.compared) {
+    const download = element("button","Tải báo cáo .txt","download row");
+    download.type = "button";
+    download.title = "Lưu các mệnh đề, căn cứ và dự đoán trên máy này";
+    download.prepend(icon("download"));
+    download.onclick = () => saveReport(data);
+    head.append(download);
+  }
+  section.replaceChildren(head);
+  section.append(banner(data));
+  const scope = element("div",null,"scope"+(urlMode ? " partial" : ""));
+  if (urlMode) scope.append(element("strong","Chỉ xét phần trích đã xác nhận. Không xác định được độ phủ toàn bài."));
+  scope.append(element("p",data.scope));
+  if (urlMode) scope.append(element("p","Không hỗ trợ tải báo cáo chứa phần trích từ URL."));
+  if (urlMode) section.append(scope);
+  if (data.claims.length) section.append(scorePanel(data));
+  // Cảnh báo về trọng tâm đã nằm ở khung đầu, kèm nút mở đúng mệnh đề.
+  const notes = data.warnings.filter(note => !/^Mệnh đề \d+ có thể là trọng tâm và /.test(note));
+  if (notes.length) {
+    const list = element("ul",null,"warnings");
+    for (const note of notes) list.append(element("li",note));
+    section.append(list);
+  }
+  const claims = element("div", null, "claims");
+  const nodes = [], shown = [], skipped = [];
+  data.claims.forEach((row,i) => (statusOf(row)==="SKIPPED" && !row.critical ? skipped : shown).push(i));
+  for (const i of shown) claims.append(nodes[i] = claimCard(data.claims[i],i,data.model));
+  const group = skippedGroup(data.claims,skipped,nodes);
+  if (data.claims.length>1) {
+    section.append(element("h3","Kết quả theo mệnh đề","section-title"));
+    if (shown.length) section.append(overview(data.claims,shown));
+  }
+  const compare = comparison(data);
+  if (compare) section.append(compare);
+  if (data.claims.length>3) section.append(filters(data.claims,nodes,group));
+  if (!data.claims.length) claims.append(element("p","Chưa tìm thấy mệnh đề có thể kiểm chứng. Thử một câu nêu rõ đối tượng, thời gian và dữ kiện."));
+  section.append(claims);
+  if (group) section.append(group);
+  if (data.claims.length) section.append(element("h3","Phạm vi đã kiểm","section-title"),coverage(data),
+    element("p","AI đã đọc "+counts.predicted+"/"+counts.compared+" cặp mệnh đề và bằng chứng. Số mệnh đề tính sau khi loại câu trùng.","hint"));
+  if (!urlMode) section.append(scope);
+  if (data.text) {
+    const original = element("details");
+    original.append(element("summary",data.input_type==="url" ? "Xem phần đã trích từ bài báo" : "Xem văn bản đã gửi"),element("p",data.text));
+    section.append(original);
+  }
+  const back = element("button","Kiểm chứng tin khác","back row");
+  back.prepend(icon("up"));
+  back.type = "button";
+  back.addEventListener("click", () => { entry().focus(); entry().select(); });
+  section.append(back);
+  section.hidden = false;
+  section.focus({preventScroll:true});
+  section.scrollIntoView({block:"start"});
+}
+function invalid(message, target) {
+  showError(message);
+  target.focus();
+}
+const stages = new Map([
+  ["STARTING","Đang chuẩn bị kiểm chứng…"],
+  ["READING","Đang đọc nội dung…"],
+  ["EXTRACTING","Đang tách và chọn mệnh đề…"],
+  ["LOOKUP","Đang tìm chỉ tiêu phù hợp…"],
+  ["FETCHING","Đang tra số liệu thống kê…"],
+  ["SEARCHING","Đang tìm và đọc bài trên các báo…"],
+  ["COMPARING","Đang đối chiếu với bằng chứng…"],
+  ["LOADING","Đang nạp mô hình AI trên máy…"],
+  ["READY","Đang chuẩn bị cặp mệnh đề và bằng chứng…"],
+  ["PREDICTING","AI đang so sánh mệnh đề với bằng chứng…"],
+  ["REPORT","Đang tổng hợp kết quả…"]
+]);
+const steps = ["Đọc nội dung","Tách mệnh đề","Tìm bằng chứng","Đối chiếu và AI đọc","Tổng hợp"];
+const stepOf = new Map([["STARTING",0],["READING",0],["EXTRACTING",1],["LOOKUP",2],["FETCHING",2],["SEARCHING",2],
+  ["COMPARING",3],["LOADING",3],["READY",3],["PREDICTING",3],["REPORT",4]]);
+function drawSteps(state) {
+  // Nạp mô hình trước khi tách câu vẫn thuộc bước đọc.
+  const at = state.stage==="LOADING" && !Number.isInteger(state.detected) ? 0 : stepOf.get(state.stage);
+  $("steps").hidden = at===undefined;
+  if (at===undefined || $("steps").dataset.at===String(at) && $("steps").childElementCount) return;
+  const first = !$("steps").childElementCount;
+  $("steps").dataset.at = at;
+  $("steps").replaceChildren(...steps.map((name,i) => {
+    const item = element("li",name,i<at ? "done" : "");
+    if (i<at) item.append(element("span"," (xong)","sr"));
+    if (i===at) item.setAttribute("aria-current","step");
+    return item;
+  }));
+  if (first) $("tracking").scrollIntoView({block:"nearest"});  // giữ nút Hủy trong màn hình
+}
+function displayProgress(state) {
+  drawSteps(state);
+  const stopping = state.status === "CANCEL_REQUESTED";
+  const message = stopping ? "Đã nhận yêu cầu hủy. Đang chờ dừng ở điểm an toàn…"
+    : stages.get(state.stage) || "Đang xử lý…";
+  const counts = [];
+  if (Number.isInteger(state.detected)) counts.push("Chọn "+state.selected+"/"+state.detected+" mệnh đề");
+  if (Number.isInteger(state.indicators)) counts.push(state.indicators+" chỉ tiêu");
+  if (Number.isInteger(state.compared)) counts.push("Đã đối chiếu "+state.compared);
+  if (Number.isInteger(state.predicted)) counts.push("AI đã dự đoán "+state.predicted+" cặp");
+  if ($("busy").textContent !== message) $("busy").textContent = message;
+  if ($("progress-counts").textContent !== counts.join(" · ")) $("progress-counts").textContent = counts.join(" · ");
+  if (stopping) $("cancel").disabled = true;
+}
+$("cancel").onclick = async () => {
+  const task = taskId;
+  if (!task || !sending) return;
+  $("cancel").disabled = true;
+  $("busy").textContent = "Đang gửi yêu cầu hủy…";
+  try {
+    const state = await request("/demo/cancel",{task});
+    if (task === taskId && sending && state.status === "CANCEL_REQUESTED") displayProgress(state);
+  } catch {
+    if (task === taskId && sending) {
+      $("cancel").disabled = false;
+      showError("Chưa nhận được xác nhận hủy. Hãy kiểm tra kết nối hoặc thử hủy lại.");
+    }
+  }
+};
+function showPreview(data) {
+  if (!data.text || !/^[a-f0-9]{64}$/.test(data.excerpt_token)) throw new Error("Chưa nhận được phần trích hợp lệ.");
+  previewToken = data.excerpt_token;
+  $("excerpt-url").textContent = data.url;
+  $("excerpt").textContent = data.text;
+  $("preview").hidden = false;
+  $("excerpt").scrollTop = 0;
+  $("excerpt").focus();
+  expiry = setTimeout(() => {
+    forgetPreview(); refresh(); showError("Phần trích đã hết hạn. Hãy đọc lại để tiếp tục.");
+  }, 300000);
+}
+async function track(started) {
+  let lost = 0;
+  // Thời gian đã chạy thật. Không đoán thời gian còn lại. Tải lại trang thì không biết mốc đầu nên không hiện.
+  if (started) clock = setInterval(() => { $("elapsed").textContent = "Đã chạy "+Math.round((performance.now()-started)/1000)+" giây"; },1000);
+  $("cancel").hidden = $("cancel").disabled = false;
+  $("tracking").scrollIntoView({block:"nearest"});
+  try {
+    for (;;) {
+      let state;
+      try {
+        state = await request("/demo/progress", {task:taskId});
+      } catch {
+        if (++lost >= 3) {
+          showError("Chưa thể theo dõi tác vụ. Máy chủ có thể vẫn đang xử lý. Bấm Thử lại để kết nối lại.",true);
+          return;
+        }
+        $("busy").textContent = "Mất kết nối. Đang thử kết nối lại…";
+        await new Promise(resolve => setTimeout(resolve, 1000));
+        continue;
+      }
+      lost = 0;
+      if (["RUNNING","CANCEL_REQUESTED"].includes(state.status)) {
+        displayProgress(state);
+        await new Promise(resolve => setTimeout(resolve, 400));
+        continue;
+      }
+      const id = taskId;
+      taskId = null;
+      remember(null);
+      showError("");
+      if (state.status === "CANCELLED") {
+        showError("Đã hủy phân tích. Bạn có thể sửa nội dung và kiểm chứng lại.",false,true);
+        return;
+      }
+      if (state.status === "EXPIRED") throw new Error("Không còn tác vụ này trong phiên. Hãy nhập lại nội dung nếu muốn kiểm tra.");
+      if (state.status === "FAILED") throw new Error(state.detail || "Chưa xử lý được nội dung này.");
+      if (state.status !== "COMPLETED") throw new Error("Tác vụ bị gián đoạn. Hãy kiểm tra máy chủ trước khi chạy lại.");
+      const data = state.result;
+      if (urlMode && data?.status === "NEED_USER_ACTION") showPreview(data);
+      else {
+        render(data);
+        if (data.input_type === "text") remember(id);
+      }
+      return;
+    }
+  } catch (error) {
+    showError(error.message);
+  } finally {
+    busy(false);
+    $("accept").checked = false;
+  }
+}
+$("editor").addEventListener("submit", async event => {
+  event.preventDefault();
+  if (!info || sending) return;
+  const content = entry().value.trim();
+  clearReport();
+  if (!content) return invalid(urlMode ? "Hãy dán một đường dẫn bài báo." : "Hãy nhập văn bản hoặc chọn một ví dụ.", entry());
+  if (Array.from(content).length > 30000) return invalid("Nội dung vượt quá 30.000 ký tự. Hãy nhập đoạn ngắn hơn.", entry());
+  if (urlMode && safeUrl(content)?.protocol !== "https:") return invalid("Hãy nhập đường dẫn HTTPS của bài báo.", $("url"));
+  if (!urlMode && /^https?:\/\/\S+$/i.test(content)) return invalid("Hãy chọn Đường dẫn để kiểm tra bài báo từ URL.", $("by-url"));
+  if (urlMode && !online()) return invalid("Hãy bật Tra cứu trực tuyến để đọc đường dẫn này.", $("online"));
+  if (previewToken && !$("accept").checked) return invalid("Hãy xác nhận phạm vi phần trích trước khi tiếp tục.", $("accept"));
+  const body = {content, online:online()};
+  if (urlMode && previewToken) body.accept_excerpt = previewToken;
+  forgetPreview();
+  busy(true);
+  if (urlMode && !body.accept_excerpt) $("busy").textContent = "Đang đọc bài để bạn xem và xác nhận phần trích…";
+  try {
+    const started = performance.now();
+    const data = await request("/demo/start",body);
+    if (!/^[0-9a-f]{64}$/.test(data?.task)) throw new Error("Máy chủ chưa trả mã tác vụ hợp lệ.");
+    taskId = data.task;
+    if (!urlMode) remember(taskId);
+    await track(started);
+  } catch (error) {
+    showError(error.message);
+    busy(false);
+  }
+});
+$("by-text").onclick = () => switchInput(false);
+$("by-url").onclick = () => switchInput(true);
+$("retry").onclick = () => {
+  if (!taskId) return init();
+  showError("");
+  busy(true);
+  return track();
+};
+$("clear").onclick = () => {
+  forgetPreview();
+  entry().value = "";
+  $("accept").checked = false;
+  $("online").checked = onlineFirst();
+  clearReport(); refresh(); entry().focus();
+};
+for (const input of [$("text"),$("url"),$("online")]) {
+  input.addEventListener("input", () => {
+    forgetPreview();
+    clearReport(); refresh();
+  });
+}
+$("accept").addEventListener("change", () => showError(""));
+$("text").addEventListener("keydown", e => {
+  if (!e.isComposing && !e.repeat && e.key==="Enter" && (e.ctrlKey || e.metaKey)) {
+    e.preventDefault();
+    $("editor").requestSubmit();
+  }
+});
+$("online").checked = $("accept").checked = false;
+init();
+</script>
+</body>
+</html>

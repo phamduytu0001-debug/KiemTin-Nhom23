@@ -1,0 +1,164 @@
+{
+ "given": {
+  "accuracy_all": 0.750354609929078,
+  "confusion_on_valid": [
+   [
+    216,
+    6,
+    23
+   ],
+   [
+    82,
+    110,
+    39
+   ],
+   [
+    22,
+    3,
+    203
+   ]
+  ],
+  "correct": 529,
+  "f1_macro_on_valid": 0.7389008700825462,
+  "failures": {
+   "NLI_OVERFLOW": 1
+  },
+  "n": 705,
+  "predicted": 704
+ },
+ "labels": "Theo nhãn ViFactCheck",
+ "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+ "product": {
+  "answered": 620,
+  "rejected_without_source": 625,
+  "right_article": 607,
+  "threshold": 0.55,
+  "total": 705,
+  "verdict": {
+   "accuracy_all": 0.6693548387096774,
+   "confusion_on_valid": [
+    [
+     175,
+     0,
+     48
+    ],
+    [
+     78,
+     91,
+     41
+    ],
+    [
+     25,
+     6,
+     149
+    ]
+   ],
+   "correct": 415,
+   "f1_macro_on_valid": 0.6681184436399191,
+   "failures": {
+    "NLI_OVERFLOW": 7
+   },
+   "n": 620,
+   "predicted": 613
+  }
+ },
+ "retrieval": {
+  "article_hit_1": 0.9645390070921985,
+  "article_hit_3": 0.9843971631205674,
+  "article_hit_5": 0.9872340425531915,
+  "mrr_5": 0.9739243498817967,
+  "n": 705
+ },
+ "retrieved": {
+  "0": {
+   "accuracy_all": 0.6709219858156028,
+   "confusion_on_valid": [
+    [
+     181,
+     1,
+     60
+    ],
+    [
+     80,
+     100,
+     50
+    ],
+    [
+     26,
+     8,
+     192
+    ]
+   ],
+   "correct": 473,
+   "evidence_overlap": 0.8909644345809408,
+   "f1_macro_on_valid": 0.6671844158837484,
+   "failures": {
+    "NLI_OVERFLOW": 7
+   },
+   "n": 705,
+   "predicted": 698
+  },
+  "120": {
+   "accuracy_all": 0.6539007092198581,
+   "confusion_on_valid": [
+    [
+     182,
+     2,
+     58
+    ],
+    [
+     85,
+     95,
+     50
+    ],
+    [
+     31,
+     10,
+     184
+    ]
+   ],
+   "correct": 461,
+   "evidence_overlap": 0.9148643829406805,
+   "f1_macro_on_valid": 0.6498903777056859,
+   "failures": {
+    "NLI_OVERFLOW": 8
+   },
+   "n": 705,
+   "predicted": 697
+  },
+  "200": {
+   "accuracy_all": 0.5404255319148936,
+   "confusion_on_valid": [
+    [
+     126,
+     2,
+     101
+    ],
+    [
+     70,
+     84,
+     66
+    ],
+    [
+     25,
+     11,
+     171
+    ]
+   ],
+   "correct": 381,
+   "evidence_overlap": 0.9444009753041164,
+   "f1_macro_on_valid": 0.5724971300128305,
+   "failures": {
+    "NLI_OVERFLOW": 49
+   },
+   "n": 705,
+   "predicted": 656
+  }
+ },
+ "scope": "DEV_ONLY",
+ "store": {
+  "articles": 832,
+  "passages": 15667,
+  "ready": true
+ }
+}

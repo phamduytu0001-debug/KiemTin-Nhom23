@@ -1,0 +1,90 @@
+{
+ "ma": "H-31",
+ "khoa": "2026-12-25, trước khi học và trước khi xem bất kỳ điểm nào của bản mới.",
+ "can_cu": {
+  "quan_ly": "Tự lập kế hoạch cải thiện đầu ra, độ tự tin, truy vấn, tách câu và kiểm chứng, ưu tiên chuẩn xác, tiệm cận đặc tả khi có căn cứ.",
+  "dac_ta": [
+   "S02 §3–4: tách mà giữ chủ thể, thời gian, điều kiện",
+   "S03 §4: truy vấn trực tiếp và truy vấn trung lập",
+   "S05 §34: hiệu chỉnh nhiệt độ trên tập riêng",
+   "S06 §14–20: chặn theo độ tự tin, lấy tín hiệu mạnh nhất, giữ trái chiều"
+  ]
+ },
+ "chan_doan": "Hai mô hình đọc chưa từng học trên đoạn do hệ thống tự tìm nên kết luận nhầm khi đoạn cùng chủ đề nhưng thiếu căn cứ.",
+ "hoc": {
+  "ma_nguon": "evaluation/hoc_doan_tim.py",
+  "sha256": "27aef64dd1e9b6ec4e019ea72bda0c2e09c690421d2b3a56b4a5f85771522878",
+  "cap_hoc_sha256": "3eefe23b303f887998b76cf61cc21262a0269de2fd931ade83c9e6b08eb5a9eb",
+  "n": 13257,
+  "nguon": "Chỉ phần học H25. Không đọc hiệu chỉnh, phát triển, kiểm tra.",
+  "sua_truoc_khi_co_diem": "Lượt đầu dừng khi khởi động vì thư viện đòi tải mã từ mạng, đã tắt. Giới hạn mDeBERTa đổi từ 256 lên 512 để không mất 24% cặp.",
+  "sua_truoc_khi_co_diem_2": "mDeBERTa hết 8 GB với lô 16. Giữ nguyên bảng từ, chia lô thành phần 8, cỡ lô hiệu dụng vẫn 16. PhoBERT học bằng mã trước lần sửa này, công thức không đổi."
+ },
+ "chon": "Nhiệt độ, ngưỡng và luật ghép chọn trên 360 câu hiệu chỉnh, cùng các bộ câu trực tuyến đã xem ở H-29 và H-30.",
+ "do": {
+  "phat_trien": "705 câu phát triển, tự tìm bằng chứng trong kho, chấm một lần sau khi khóa. Bản cũ từng được chọn trên chính tập này nên phép so nghiêng về bản cũ.",
+  "truc_tuyen": "Tiêu đề mới tháng 1 và 2/2026, hạt giống 505, cùng cách tạo câu sai như H-29, và câu tự viết mới. Viết và khóa trước khi chạy."
+ },
+ "nhan_ban_moi": "Chỉ thay bản cũ nếu trên cả hai phép đo số kết luận sai chiều không tăng và số kết luận đúng không giảm. Nếu lệch nhau thì báo cáo cả hai và ưu tiên ít sai chiều.",
+ "khong_doi": "Mười mô hình H25, lựa chọn M09, mọi điểm đã công bố. Không mở lại tập kiểm tra H28.",
+ "bo_do": {
+  "tu_viet": "evaluation/cau_tu_viet_h31.json: 24 cặp câu đơn, 10 cặp câu ghép",
+  "tu_viet_sha256": "9cf2ddb18a0088d162cf0064b4ad106d8790fbab106b654685e82a26148ed335",
+  "tieu_de": "40 tiêu đề tháng 1–2/2026, hạt giống 505, 100 câu, lưu ngoài Git",
+  "tieu_de_sha256": "15f7cbc9d2a1bdff4235f1ec795e9d541b4ffbb3994b81186f896fa4092b6d85",
+  "cach_do": "Bản cũ là commit 98509de, bản mới là commit khóa luật. Hai bản chạy cùng các câu, có Tavily cho câu tự viết, không Tavily cho tiêu đề. Tiêu đề đo hai cách: cho phép và cấm báo gốc."
+ },
+ "khoa_luat": {
+  "tep": {
+   "ket_luan_tin.py": "692e4f356dbcfca3a7f4582a85fceac46d07795bcbc3dfe1dd642d89baa23d97",
+   "khop_tin.py": "2318b721b29500447e6b591200d9537635e7dec8ca27e087a7fa96b404f85972",
+   "tach_y.py": "2126a3c1ae827dfce280057489842078d79b1430519c64ea6ee64ce24b9f7f49",
+   "bao_truc_tuyen.py": "ccfedc7ebc14029cb1b51870c8b3f64a01049dcf570b09e4c9be59a3ef7b99c9",
+   "chi_muc_bao.py": "8976dcd55890d67f6f7f514db58b7603b9494119ecc4a33b87338f82621ec07d",
+   "doc_doan.py": "ef09b9e764cacb05a8a12de4f43fc1add058781ceae41e1e95b0cee4f691b3fb",
+   "kiem_tin.py": "ecb322eccbbad5f831ebc03ad9b2b9c1a01536376ad0fc069a2661d3df2b1bdc"
+  },
+  "mo_hinh_doc": "2cad3fc6d13def33f43add8c2070728131fac2494b783b1b95ebd87f17458cba",
+  "chinh": {
+   "ghi_chu": "Đúng chiều, sai chiều trên dữ liệu dùng để chỉnh. Không phải kết quả nghiệm thu.",
+   "nhom_kho": {
+    "cu": [
+     258,
+     33
+    ],
+    "moi": [
+     299,
+     27
+    ]
+   },
+   "co_bai_goc": {
+    "cu": [
+     489,
+     5
+    ],
+    "moi": [
+     489,
+     4
+    ]
+   }
+  },
+  "mo_hinh_360_cau_hieu_chinh": {
+   "bang_chung_goc": {
+    "mdeberta_cu": 265,
+    "mdeberta_moi": 312,
+    "phobert_m09": 286,
+    "phobert_hoc_them": 285
+   },
+   "doan_tu_tim": {
+    "mdeberta_cu": 225,
+    "mdeberta_moi": 274,
+    "phobert_m09": 253,
+    "phobert_hoc_them": 251
+   }
+  },
+  "khong_dung": [
+   "PhoBERT học thêm: không hơn M09 gốc",
+   "Hai đoạn mỗi bài: không tăng số đúng"
+  ]
+ }
+}

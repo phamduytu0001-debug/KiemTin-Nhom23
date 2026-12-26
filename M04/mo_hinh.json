@@ -1,0 +1,11 @@
+{
+ "model_id": "M09",
+ "name": "PhoBERT-base (M09)",
+ "run": "CONTROLLED_DEV_ONLY-20261225T104619474964Z",
+ "checkpoint_sha256": "c32383ed05be79515a3ca187982a90bbc1c5e2f0dbc039beb829c7bfbe5c0e6f",
+ "files": {
+  "neural.json": "0872721ecd0cf3c715d7c7053f400f94d84e0e71dfe0ec880f054128af3bf30d",
+  "neural.safetensors": "2013377b10aef5d3b37b971f9eb6f2569a5495776cb1ed427a12adb56660d719",
+  "schema.json": "eccc2b13ba281bb3c3213f3003cb3573e11de5fc743a44cfb9a8f65ac7ce27e0"
+ }
+}

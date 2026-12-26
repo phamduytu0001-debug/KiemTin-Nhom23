@@ -1,0 +1,37 @@
+{
+ "ghi_chu": "Câu do trợ lý lập trình soạn ngày 25/12/2026 để thử tình huống người dùng tự gõ. Mỗi cặp gồm một câu đúng và một câu sai theo hiểu biết phổ thông hoặc tin đã đăng rộng rãi. Không thuộc ViFactCheck, không dùng để huấn luyện. Nửa chinh dùng để chỉnh luật, nửa xac_nhan chỉ chấm sau khi khóa luật.",
+ "chinh": [
+  ["Hà Nội là thủ đô của Việt Nam.", "Đà Nẵng là thủ đô của Việt Nam."],
+  ["Đội tuyển Việt Nam vô địch AFF Cup 2024.", "Đội tuyển Thái Lan vô địch AFF Cup 2024."],
+  ["Từ 1/7/2025, cả nước có 34 tỉnh, thành phố.", "Từ 1/7/2025, cả nước có 45 tỉnh, thành phố."],
+  ["Bão Yagi đổ bộ vào miền Bắc Việt Nam tháng 9/2024.", "Bão Yagi đổ bộ vào Cà Mau tháng 9/2024."],
+  ["Uống nước chanh không chữa khỏi ung thư.", "Uống nước chanh chữa khỏi ung thư."],
+  ["Ông Donald Trump đắc cử Tổng thống Mỹ năm 2024.", "Bà Kamala Harris đắc cử Tổng thống Mỹ năm 2024."],
+  ["Tuyến metro số 1 Bến Thành - Suối Tiên vận hành từ tháng 12/2024.", "Tuyến metro số 1 Bến Thành - Suối Tiên vận hành từ tháng 12/2020."],
+  ["Argentina vô địch World Cup 2022.", "Pháp vô địch World Cup 2022."],
+  ["Paris là nơi tổ chức Olympic 2024.", "London là nơi tổ chức Olympic 2024."],
+  ["Trịnh Thu Vinh là vận động viên bắn súng của Việt Nam.", "Trịnh Thu Vinh là vận động viên bơi lội của Việt Nam."],
+  ["Bà Trương Mỹ Lan bị tuyên án trong vụ Vạn Thịnh Phát.", "Bà Trương Mỹ Lan được tuyên vô tội trong vụ Vạn Thịnh Phát."],
+  ["Giáo hoàng Francis qua đời tháng 4/2025.", "Giáo hoàng Francis qua đời tháng 4/2023."],
+  ["Phở được nhiều du khách nước ngoài yêu thích khi đến Việt Nam.", "Việt Nam cấm bán phở cho du khách nước ngoài."],
+  ["VinFast là hãng xe điện của Việt Nam.", "VinFast là hãng xe điện của Hàn Quốc."],
+  ["Vịnh Hạ Long thuộc tỉnh Quảng Ninh.", "Vịnh Hạ Long thuộc tỉnh Nghệ An."]
+ ],
+ "xac_nhan": [
+  ["Đỉnh Fansipan nằm ở Lào Cai.", "Đỉnh Fansipan nằm ở Tây Ninh."],
+  ["Giáo hoàng Leo XIV được bầu vào tháng 5/2025.", "Giáo hoàng Leo XIV được bầu vào tháng 5/2021."],
+  ["Đội tuyển Tây Ban Nha vô địch Euro 2024.", "Đội tuyển Anh vô địch Euro 2024."],
+  ["Sông Mê Kông chảy qua Việt Nam.", "Sông Mê Kông chảy qua Hàn Quốc."],
+  ["Hàn Quốc từng ban bố thiết quân luật vào tháng 12/2024.", "Nhật Bản từng ban bố thiết quân luật vào tháng 12/2024."],
+  ["Tổng thống Hàn Quốc Yoon Suk Yeol bị phế truất năm 2025.", "Tổng thống Hàn Quốc Yoon Suk Yeol tái đắc cử năm 2025."],
+  ["Sân bay Long Thành được xây dựng ở Đồng Nai.", "Sân bay Long Thành được xây dựng ở Hải Phòng."],
+  ["Vaccine không gây bệnh tự kỷ.", "Vaccine gây bệnh tự kỷ."],
+  ["Nguyễn Xuân Son ghi bàn cho đội tuyển Việt Nam tại AFF Cup 2024.", "Nguyễn Xuân Son ghi bàn cho đội tuyển Indonesia tại AFF Cup 2024."],
+  ["Việt Nam kỷ niệm 50 năm thống nhất đất nước vào ngày 30/4/2025.", "Việt Nam kỷ niệm 80 năm thống nhất đất nước vào ngày 30/4/2025."],
+  ["Đường dây 500kV mạch 3 kéo dài đến Hưng Yên.", "Đường dây 500kV mạch 3 kéo dài đến Cà Mau."],
+  ["Hút thuốc lá làm tăng nguy cơ ung thư phổi.", "Hút thuốc lá làm giảm nguy cơ ung thư phổi."],
+  ["Apple ra mắt iPhone 16 vào tháng 9/2024.", "Samsung ra mắt iPhone 16 vào tháng 9/2024."],
+  ["Từ 1/1/2025, người vượt đèn đỏ bằng ô tô bị phạt đến 20 triệu đồng.", "Từ 1/1/2025, người vượt đèn đỏ bằng ô tô bị phạt đến 200 triệu đồng."],
+  ["Hoàng Sa và Trường Sa là quần đảo của Việt Nam.", "Phú Quốc là đảo của Thái Lan."]
+ ]
+}

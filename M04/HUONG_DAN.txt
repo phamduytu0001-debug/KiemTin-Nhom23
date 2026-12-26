@@ -1,0 +1,133 @@
+KIỂM TIN - HỆ THỐNG KIỂM CHỨNG TIN TỨC TIẾNG VIỆT
+Nhóm 23 - Đồ án học phần Trí tuệ nhân tạo
+
+
+1. CÁCH CHẠY
+
+  Bước 1. Bấm chuột phải vào tệp zip, chọn Extract All (Giải nén tất cả).
+          Nên giải nén vào thư mục có đường dẫn ngắn, ví dụ D:\KiemTin.
+  Bước 2. Mở thư mục KiemTin vừa giải nén, bấm đúp Mo-Kiem-Tin.cmd.
+  Bước 3. Trình duyệt tự mở trang Kiểm Tin sau vài giây. Nếu không tự mở,
+          chép địa chỉ http://127.0.0.1:... trong cửa sổ đen vào trình duyệt.
+
+  Nếu đường dẫn thư mục có dấu tiếng Việt hoặc khoảng trắng, lần đầu chương trình tự chép
+  tối đa 80 MB sang C:\Users\Public\KiemTin-62bbc58f vì bộ tách từ không chạy được từ đó.
+
+  Giữ cửa sổ đen trong lúc dùng. Đóng cửa sổ đó là tắt chương trình.
+  Lượt kiểm đầu tiên chậm hơn vì phải nạp mô hình AI, có thể mất vài phút trên máy yếu.
+
+  Không cần cài Python, Java hay thư viện nào. Mọi thứ đã nằm trong thư mục.
+
+
+2. YÊU CẦU MÁY
+
+  - Windows 10 hoặc 11, bản 64-bit.
+  - RAM 8 GB trở lên. Chương trình dùng khoảng 3 GB.
+  - Ổ đĩa còn trống khoảng 7 GB cho cả tệp zip và thư mục giải nén.
+  - Kết nối Internet để tìm bài báo. Không có mạng thì chỉ kiểm được
+    câu về số liệu thống kê.
+  - Không cần card đồ họa. Gói luôn chạy bằng CPU nên chậm hơn máy của nhóm.
+  - Mỗi lần mở, chương trình tự chọn một cổng trống và chỉ mở cho chính máy này.
+
+
+3. CÁCH DÙNG
+
+  Kiểm một đoạn tin:
+    Chọn Văn bản, nhập hoặc dán đoạn tin, bấm Kiểm chứng.
+
+  Kiểm một bài báo:
+    Chọn Đường dẫn, dán địa chỉ bài báo công khai, bấm Đọc phần trích,
+    xem phần trích, đánh dấu xác nhận rồi bấm Xác nhận và kiểm chứng.
+
+  Tra cứu trực tuyến đã bật sẵn. Khi bật, chương trình tìm và đọc bài công khai trên
+  các báo. Câu nhập vào không được lưu lại trên máy.
+
+  Câu mẫu để thử:
+    Dân số Việt Nam năm 2024 là 101 triệu người.
+    GDP của Việt Nam năm 2024 tăng 12%.
+    Đội tuyển Việt Nam vô địch AFF Cup 2024.
+    Đội tuyển Thái Lan vô địch AFF Cup 2024.
+    Bão Yagi đổ bộ vào Quảng Ninh tháng 9/2024.
+    Han Kang đoạt giải Nobel Văn học năm 2024.
+
+  Mỗi câu nhận một trong các kết quả:
+    Ủng hộ              Nguồn tìm được nói giống câu đã nhập.
+    Bác bỏ              Nguồn tìm được nói ngược với câu đã nhập.
+    Chưa đủ bằng chứng  Chưa có nguồn đủ rõ để kết luận.
+  Đoạn nguồn và đường dẫn hiện ngay dưới kết quả để đối chiếu.
+
+
+4. LƯU Ý VỀ KẾT QUẢ
+
+  - Kết quả cho biết nguồn ủng hộ hay bác bỏ câu, không phải phán quyết tuyệt đối
+    đúng hay sai. Hệ thống vẫn có thể nhầm, nên hãy đọc đoạn nguồn.
+  - Khi chưa chắc, hệ thống trả lời Chưa đủ bằng chứng. Việc này xảy ra thường xuyên
+    với tin ít báo đăng hoặc câu quá chung.
+  - Nên nhập câu có tên, thời gian và một ý rõ ràng.
+  - Hệ thống không kiểm ý kiến, dự báo tương lai, ảnh, video, trang thu phí hoặc
+    trang cần đăng nhập.
+  - Kết quả tin tức phụ thuộc bài báo đọc được lúc chạy nên có thể khác nhau
+    giữa các lần.
+
+
+5. XỬ LÝ LỖI
+
+  Windows hiện "Windows protected your PC"
+    Windows cảnh báo với tệp tải từ mạng chưa có chữ ký. Bấm More info, chọn Run anyway.
+
+  Báo "Chua giai nen day du"
+    Tệp cmd đang được mở ngay trong zip. Hãy giải nén toàn bộ rồi mở lại.
+
+  Lỗi đường dẫn quá dài khi giải nén
+    Giải nén vào thư mục ngắn hơn, ví dụ D:\KiemTin.
+
+  Báo không nạp được AI hoặc thiếu bộ nhớ
+    Đóng bớt ứng dụng rồi mở lại. Nếu vẫn lỗi, giải nén lại vì có thể thiếu tệp.
+
+  Mọi câu đều hiện "Chưa có dự đoán AI"
+    Đóng cửa sổ đen rồi mở lại. Nếu còn bị, chuyển thư mục sang đường dẫn ngắn không dấu,
+    ví dụ D:\KiemTin.
+
+  Báo không đọc được báo trực tuyến
+    Kiểm tra mạng. Một số mạng trường hoặc cơ quan chặn các trang báo.
+
+
+  Gỡ chương trình
+    Xóa thư mục KiemTin và thư mục C:\Users\Public\KiemTin-62bbc58f nếu có. Chương trình
+    không cài gì vào Windows.
+
+
+6. TÌM THÊM NGUỒN BẰNG TAVILY (KHÔNG BẮT BUỘC)
+
+  Chương trình đã tìm được trên hai mươi trang báo và trang chính thức mà không cần khóa. Muốn tìm rộng hơn, đăng ký
+  khóa miễn phí tại https://app.tavily.com rồi mở Nhap-Khoa-Tavily.cmd để nhập.
+  Khóa được mã hóa và chỉ lưu trên máy này. Khi có khóa, câu nhập vào được gửi tới Tavily.
+  Gói không kèm khóa của nhóm.
+
+
+7. TRONG THƯ MỤC CÓ GÌ
+
+  Mo-Kiem-Tin.cmd         Mở chương trình
+  Nhap-Khoa-Tavily.cmd    Nhập khóa tìm kiếm, không bắt buộc
+  backend\app\            Mã xử lý. Bắt đầu đọc từ kiem_tin.py
+  M04\kiem_tin.html       Giao diện
+  M03\                    Máy chủ cục bộ demo.py và số liệu World Bank, Cục Thống kê
+  M02\                    Thông tin kiểm tra mô hình và bộ tách từ
+  runtime\mo-hinh\        PhoBERT, mô hình được chọn trong 10 mô hình của đồ án
+  runtime\mo-hinh-doc\    mDeBERTa đã học thêm, đọc đoạn báo do hệ thống tìm
+  runtime\lab\nli\        mDeBERTa gốc và bộ tách từ của nó
+  runtime\bao\            Chỉ mục địa chỉ bài của hai mươi trang, không chứa nội dung bài
+  runtime\kho-bao\        Tần suất từ dùng để tính độ liên quan
+  runtime\python\ java\   Python và Java đi kèm
+
+  Trình tự xử lý:
+    Văn bản hoặc đường dẫn -> tách câu -> tìm số liệu hoặc bài báo -> hai mô hình đọc
+    từng đoạn -> các luật kiểm tra tên, số, thời gian -> kết luận từng câu.
+
+
+8. THÀNH PHẦN CỦA BÊN THỨ BA
+
+  Python (PSF), PyTorch (BSD), Transformers (Apache 2.0), mDeBERTa-v3-base-mnli-xnli (MIT),
+  PhoBERT của VinAI, VnCoreNLP (GPL 3), Eclipse Temurin Java (GPL 2 kèm Classpath Exception),
+  Microsoft Visual C++ Runtime. Số liệu World Bank theo CC BY 4.0.
+  Bộ dữ liệu ViFactCheck không kèm trong gói.

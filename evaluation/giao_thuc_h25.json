@@ -1,0 +1,159 @@
+{
+ "analysis": {
+  "baseline": "Luôn đoán lớp đông nhất của phần học",
+  "limits": [
+   "Dev từng được dùng khi rà nhãn và quy tắc cắt đoạn, không thay test độc lập",
+   "Không so trực tiếp với kết quả bài báo gốc vì cách chia khác",
+   "Đo phân loại cặp có sẵn bằng chứng, không đo tìm nguồn hay độ tin cậy cả bài"
+  ],
+  "metrics": [
+   "accuracy",
+   "precision_macro",
+   "recall_macro",
+   "f1_macro",
+   "log_loss"
+  ],
+  "primary": "f1_macro trên dev, hòa thì xét log_loss thấp hơn",
+  "runs": "Một cấu hình cố định cho mỗi mô hình, seed 42, một lượt. Giữ cả lượt lỗi.",
+  "sensitivity": "Báo thêm kết quả dev khi bỏ các dòng HOLD_C của C2. Không thay kết quả chính.",
+  "uncertainty": "Bootstrap 2.000 lần theo nhóm bài trên dev, khoảng 95% cho f1_macro, seed 42"
+ },
+ "code": {
+  "chi_so.py": "a3bd038f5c05da43205b2365a499eafe74bac6ee5f96f44db6987144b3198515",
+  "dac_trung.py": "acff341808db95d0a193f165b7a4b82350059965ea68f8c5d1cc28c672d271ed",
+  "huan_luyen.py": "70353b3aad3cec50f0fc1c282158a569b1c040fba623dbcae6d0e16dc98ced70",
+  "mang.py": "66720d657df0ea15e6c9f545f34391bd1345676430f367968a05b07364309f00",
+  "thuc_nghiem.py": "8feb91696192a863e5c6b1f8538c08018e748acb98e5ca33026a44bce6bd38b7"
+ },
+ "decision": "H-25",
+ "dev_coverage": [
+  705,
+  720
+ ],
+ "dropped": {
+  "calibration": {
+   "M09_SEGMENTATION_DRIFT": 2
+  },
+  "dev": {
+   "M09_REVIEW_UNKNOWN_OR_SPECIAL_TOKEN": 15
+  },
+  "train": {
+   "M09_PAIR_OVERFLOW": 1,
+   "M09_REVIEW_UNKNOWN_OR_SPECIAL_TOKEN": 28,
+   "M09_SEGMENTATION_DRIFT": 3
+  }
+ },
+ "dropped_ids": [
+  "06a8060c353d480ea5b306a78b7650aaf04a66e29c618b5fa726a40aeb013adc",
+  "0889c892d06d3fa04cfa6d21e74e762afc4a02caa85d850aa9855fa8b2cdaefc",
+  "0e5e9323624b12027bf12f4381409396dca2cf9d9444a73ff5690cbd324c5b0b",
+  "0f9dec26c920c51568af15845da76332f70b17f50769e783612769934a4676c8",
+  "10303f96c1414992e4633b75c4c15423f66c8ea65a2a7c78ec3b4f09bb8dfdda",
+  "1920f76c548b502644fa99f6da524a281a9bf57416afeda6ac7fc851656490e2",
+  "1a8f2663d2ecaca606b05c03149894712f1893f19439e5194f5dd8da8ce5cfa1",
+  "28a72b9caee38eae4e7986d2a2982ba0c5acb43c8b1122ab733a955c138a615c",
+  "3221e440d63b169b581f203ae0a90d19a3c4f3e2b7c434bbd8f13f500f4c98c3",
+  "36a38acd94fbb2540419186b1a1f3e0307e720f5c6e32eb14a9b22faf807d966",
+  "39559769556b1129ba98cde4fb31a12710ed484db12ed21613c743a912a0d8c7",
+  "43a9bdbee45bd1c23ea9ba29785541ce564be7c8dacc77f659254e11d11064a5",
+  "46e4e87c9a655e9735998c07662be1ea5cc54d8e0a811b9c56c5d8a331b62e49",
+  "4c7321fb11bf679685db7cac67b709e81853c960837248a191d62bb7a705e6d2",
+  "56d2bd7b64a6f3f09500b2f705a09ab5b844c0945d745e9f1da55c85ac18c2b2",
+  "653f0e5ca0a9dd02fa86a70a64a3d36845b544f87e4518a25eb1b16050cdfc8a",
+  "65b6d067754b7f36e0f85459237173e7aa552f6b14e3002af9b73d8d1349bbf3",
+  "68b8fc8c3e9683165104bb13b3a653b0c622fcc037fdcaf783ce8f0682f016ea",
+  "6981a38d547e821bd75de7678c6b41c22a0c22db75e07452dd5ccaef7e0832d8",
+  "69b8bf5c72e4a12db80021e467f9fa32276f0e72edde8504659994f014a73119",
+  "6b8f28761c1ea0e7b664860e006bc8c36d35f8d9b374a7da2af08efb0bf4a77b",
+  "6bd298633f4c939158ff419e421b168269334bd0027d085cb2f783c558d30863",
+  "71b0a7a36c5750aa8f55c30487cc9d772542420327e2480645a2a7e7fd0f98b2",
+  "80fe70c338f9ed8260547e7888f44a9efb03e6654172368547f244fac25a5013",
+  "82424b6fa7f762e395c0734e8c37432c84c3ba80d90810503a492a70743370cb",
+  "8804366fbab24ad7a7a808b097bde5283a507f8bac7d2bb9e77f66733b779fd2",
+  "8a98395204c09a9310dc2a05824ceefc65ea0ba28e3eaa0b0de36d6cbd335760",
+  "8c670ad377b99b6f4aebffb63250caacb908ecff692b1b96a12ea086b8c1df5b",
+  "8c79c5bc79a68fab70f55d62126a7935b22d283f4936ecfb702b83503c3a11fc",
+  "95053069c58e47301b7367248d60bae077d7dcd8b1bfe9354302554e466b76a8",
+  "9a970f633faee1c58953c8d47051dd0b3d39fadc998a23093745ad01c66cfc42",
+  "9c35943cb5944d6f482f5d61786b07cc7fa7b325d3de72e6a77413b1ac098ca9",
+  "9ff4d7fd1ab2bb4c5daf3837be9cf4e993f218b0be728ef7dc88fe698bf54f5d",
+  "a94b4d3156c34c77bee66eeae84524f31cd26eab26538aee17f531d18905e35b",
+  "af80c268efdec42525237d9edca733f6bf5abc642aa1e1bbefe2a4328745c850",
+  "b12eeb20d22143ca5dc639072248b82fe1bb216fba2eafe5e3f1f264edeb654a",
+  "b48e85fc740f13b61544c8afa7cd2760b9f628b8bd0aa05fdfe2e89e7f3529cd",
+  "c185e7c209f501c68012646115dc23334f39f6323d8a31dc3b1a8b39b097edbf",
+  "c1d86f2782e69eea1566866c9492709f3fec7a4168723f62248ef2828e99b49c",
+  "c9bd480bbb2bae76422cc974a456929ffc117fb3367e77c8ba8197b039557728",
+  "cf642a38772f2610d4fff8f8441e87cf32cbf483499dc362475ea74689656327",
+  "cf82f3d1655935998b29727ff34b63304729e105cd487f01ef039a82d100b1d6",
+  "d378dad4bd94ceb53c33b4b10ee4aa2603dd22a1d41864f62720c2f9f77178b6",
+  "d7a67defb489b6046001072100c91f66994140b049658b9f2f3e100dcd4bc100",
+  "e630287e70b2def51db85dd038c91180cc391f3c79e00eb3c05d48a605dd8c00",
+  "ea8a1795445756b5e89e7e2eb5bd9bdf25d906b8950d8bd8100d8de4ae1435c7",
+  "ec1daab90662f0d804ca1f1e276928bad8f2cb3287e85d1b52c27e7f1dd43e04",
+  "f2ed6902e9fdbfff647e4b7059e001b333d14c55de45925e07172bcb6b20abc7",
+  "fd980f58235ec0c38da8e1ad4b1fa21ead1ecd3125fa516abf7a814066fe4b16"
+ ],
+ "files": {
+  "calibration.json": "54629a10104330a852152a82df7db5b2260ad8c353dd51e4915b835162b08c46",
+  "dev.json": "3a22d4eb81bb1c4f8890912c8c0ae35cc371fb72265a56cec4674245a34770e4",
+  "train.json": "a92a178c92dbdcf05879d7f2ef6cc528833968f02ad8419e9cca34bfab49036e"
+ },
+ "groups": {
+  "calibration": 49,
+  "dev": 104,
+  "train": 678
+ },
+ "labels": {
+  "calibration": {
+   "NEI": 118,
+   "REFUTED": 119,
+   "SUPPORTED": 123
+  },
+  "dev": {
+   "NEI": 229,
+   "REFUTED": 231,
+   "SUPPORTED": 245
+  },
+  "train": {
+   "NEI": 1511,
+   "REFUTED": 1529,
+   "SUPPORTED": 1627
+  }
+ },
+ "models": {
+  "M01": "Logistic Regression",
+  "M02": "Multinomial Naive Bayes",
+  "M03": "Linear SVM",
+  "M04": "Decision Tree",
+  "M05": "Random Forest",
+  "M06": "K-Nearest Neighbors",
+  "M07": "Multi-Layer Perceptron",
+  "M08": "BiLSTM",
+  "M09": "PhoBERT-base",
+  "M10": "XLM-RoBERTa-base"
+ },
+ "rows": {
+  "calibration": 360,
+  "dev": 705,
+  "train": 4667
+ },
+ "seed": 42,
+ "source": {
+  "calibration_plan_sha256": "8b285f801a287ed67ae5349e9398076a36e60ecd83e04407c419dd7e0f2a0e34",
+  "fingerprint": "2e7d333476a3d11f41dcb6e6c177b5fa3ea832fbc571a26178d44924d8dc4659",
+  "labels": "Nhãn ViFactCheck, nhóm chưa kiểm toàn bộ",
+  "split": "V1 article_group_v1"
+ },
+ "status": "LOCKED_NOT_TRAINED",
+ "test": {
+  "opened": false,
+  "rule": "Mở một lần sau khi khóa mô hình và được duyệt riêng. Áp dụng cùng quy tắc mã hóa, báo cả số cặp bị loại. Chưa kiểm gần trùng với phần học."
+ },
+ "training_approved": false,
+ "version": "VF-BAI-BAO-v1",
+ "weights": {
+  "M09_sha256": "a0b0f0912c710147fbaac015b0a4011216a0061a56c03b840b639e40d3bb49cc",
+  "M10_sha256": "6fd4797bc397c3b8b55d6bb5740366b57e6a3ce91c04c77f22aafc0c128e6feb"
+ }
+}

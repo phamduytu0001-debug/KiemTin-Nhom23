@@ -1,0 +1,315 @@
+{
+ "ma": "H-29",
+ "ngay": "2026-12-25",
+ "giao_thuc": "giao_thuc_h29.json",
+ "dau_ma_hien_hanh": {
+  "ket_luan_tin.py": "32b2b9bf156cf0c5a346bce2f135806f9481331fde0839db435316bda57c6299",
+  "khop_tin.py": "5cd809d8db1957de3eb276cf15843964dcf4883743219dc015e8411061f70944"
+ },
+ "dau_ma_khi_cham_xac_nhan": [
+  "0154c3b1f2d81e6ba7364738de4492d053843c57e410e3280cdaa35e22f4fdac *backend/app/ket_luan_tin.py",
+  "a1b3bae4dd84b4a2c2578ab85c656bdb8a20d738797d5cfe134112b0897142ef *backend/app/khop_tin.py",
+  "fb139765dff414586676292a20b4eaab634a5083270159beeab2666f8526e87a *evaluation/giao_thuc_h29.json",
+  ""
+ ],
+ "sua_sau_khi_cham": "Thêm hai điều kiện chỉ có thể đổi ủng hộ thành chưa đủ: mô hình thứ hai nghiêng bác bỏ, hoặc đoạn chỉ nêu giả định. Thêm một điều kiện chỉ có thể đổi bác bỏ thành chưa đủ: đoạn gắn với một năm mà mệnh đề không nêu và lệch con số. Bộ tiêu đề xác nhận không đổi số nào, bộ chỉnh đổi 1 câu. Bộ tự viết xác nhận đổi 2 câu sai từ ủng hộ sang chưa đủ, nên số hiện hành của bộ này không còn là số xác nhận độc lập.",
+ "tieu_de": {
+  "chinh_moi_bao": {
+   "dung": {
+    "n": 93,
+    "luat": {
+     "SUPPORTED": 83,
+     "TRONG": 4,
+     "NEI": 5,
+     "REFUTED": 1
+    },
+    "phobert_nguon_dau": {
+     "SUPPORTED": 83,
+     "TRONG": 4,
+     "REFUTED": 5,
+     "NEI": 1
+    }
+   },
+   "sai_so": {
+    "n": 93,
+    "luat": {
+     "REFUTED": 78,
+     "NEI": 9,
+     "TRONG": 4,
+     "SUPPORTED": 1,
+     "CONFLICT": 1
+    },
+    "phobert_nguon_dau": {
+     "REFUTED": 86,
+     "TRONG": 4,
+     "SUPPORTED": 3
+    }
+   },
+   "sai_ten": {
+    "n": 32,
+    "luat": {
+     "REFUTED": 15,
+     "NEI": 14,
+     "TRONG": 3
+    },
+    "phobert_nguon_dau": {
+     "REFUTED": 26,
+     "TRONG": 3,
+     "NEI": 1,
+     "SUPPORTED": 2
+    }
+   },
+   "sai_nghia": {
+    "n": 22,
+    "luat": {
+     "NEI": 4,
+     "REFUTED": 18
+    },
+    "phobert_nguon_dau": {
+     "REFUTED": 19,
+     "SUPPORTED": 2,
+     "NEI": 1
+    }
+   }
+  },
+  "chinh_bao_khac": {
+   "dung": {
+    "n": 93,
+    "luat": {
+     "TRONG": 30,
+     "NEI": 42,
+     "SUPPORTED": 20,
+     "REFUTED": 1
+    },
+    "phobert_nguon_dau": {
+     "TRONG": 30,
+     "REFUTED": 28,
+     "NEI": 5,
+     "SUPPORTED": 30
+    }
+   },
+   "sai_so": {
+    "n": 93,
+    "luat": {
+     "TRONG": 33,
+     "REFUTED": 16,
+     "NEI": 43,
+     "CONFLICT": 1
+    },
+    "phobert_nguon_dau": {
+     "TRONG": 33,
+     "REFUTED": 48,
+     "SUPPORTED": 9,
+     "NEI": 3
+    }
+   },
+   "sai_ten": {
+    "n": 32,
+    "luat": {
+     "TRONG": 15,
+     "NEI": 12,
+     "REFUTED": 5
+    },
+    "phobert_nguon_dau": {
+     "TRONG": 15,
+     "REFUTED": 14,
+     "SUPPORTED": 3
+    }
+   },
+   "sai_nghia": {
+    "n": 22,
+    "luat": {
+     "TRONG": 7,
+     "NEI": 15
+    },
+    "phobert_nguon_dau": {
+     "TRONG": 7,
+     "REFUTED": 12,
+     "SUPPORTED": 2,
+     "NEI": 1
+    }
+   }
+  },
+  "xac_nhan_moi_bao": {
+   "dung": {
+    "n": 69,
+    "luat": {
+     "SUPPORTED": 61,
+     "CONFLICT": 6,
+     "NEI": 2
+    },
+    "phobert_nguon_dau": {
+     "SUPPORTED": 68,
+     "NEI": 1
+    }
+   },
+   "sai_so": {
+    "n": 69,
+    "luat": {
+     "REFUTED": 59,
+     "NEI": 9,
+     "SUPPORTED": 1
+    },
+    "phobert_nguon_dau": {
+     "REFUTED": 66,
+     "SUPPORTED": 3
+    }
+   },
+   "sai_ten": {
+    "n": 25,
+    "luat": {
+     "NEI": 9,
+     "REFUTED": 16
+    },
+    "phobert_nguon_dau": {
+     "REFUTED": 24,
+     "NEI": 1
+    }
+   },
+   "sai_nghia": {
+    "n": 13,
+    "luat": {
+     "REFUTED": 12,
+     "NEI": 1
+    },
+    "phobert_nguon_dau": {
+     "REFUTED": 12,
+     "NEI": 1
+    }
+   }
+  },
+  "xac_nhan_bao_khac": {
+   "dung": {
+    "n": 69,
+    "luat": {
+     "NEI": 34,
+     "CONFLICT": 4,
+     "TRONG": 16,
+     "SUPPORTED": 12,
+     "REFUTED": 3
+    },
+    "phobert_nguon_dau": {
+     "REFUTED": 15,
+     "SUPPORTED": 33,
+     "TRONG": 16,
+     "NEI": 5
+    }
+   },
+   "sai_so": {
+    "n": 69,
+    "luat": {
+     "NEI": 38,
+     "REFUTED": 14,
+     "TRONG": 16,
+     "SUPPORTED": 1
+    },
+    "phobert_nguon_dau": {
+     "REFUTED": 39,
+     "TRONG": 16,
+     "SUPPORTED": 9,
+     "NEI": 5
+    }
+   },
+   "sai_ten": {
+    "n": 25,
+    "luat": {
+     "NEI": 15,
+     "TRONG": 9,
+     "REFUTED": 1
+    },
+    "phobert_nguon_dau": {
+     "REFUTED": 14,
+     "SUPPORTED": 1,
+     "TRONG": 9,
+     "NEI": 1
+    }
+   },
+   "sai_nghia": {
+    "n": 13,
+    "luat": {
+     "TRONG": 7,
+     "REFUTED": 2,
+     "NEI": 4
+    },
+    "phobert_nguon_dau": {
+     "TRONG": 7,
+     "SUPPORTED": 2,
+     "REFUTED": 3,
+     "NEI": 1
+    }
+   }
+  }
+ },
+ "cau_tu_viet": {
+  "khi_khoa": {
+   "xac_nhan": {
+    "dung": {
+     "SUPPORTED": 9,
+     "NEI": 4,
+     "KHONG_CO_BAI": 1,
+     "REFUTED": 1
+    },
+    "sai": {
+     "REFUTED": 2,
+     "NEI": 10,
+     "KHONG_CO_BAI": 1,
+     "SUPPORTED": 2
+    }
+   }
+  },
+  "hien_hanh": {
+   "chinh": {
+    "dung": {
+     "SUPPORTED": 8,
+     "NEI": 7
+    },
+    "sai": {
+     "NEI": 7,
+     "REFUTED": 7,
+     "KHONG_CO_BAI": 1
+    }
+   },
+   "xac_nhan": {
+    "dung": {
+     "SUPPORTED": 9,
+     "NEI": 4,
+     "KHONG_CO_BAI": 1,
+     "REFUTED": 1
+    },
+    "sai": {
+     "REFUTED": 2,
+     "NEI": 12,
+     "KHONG_CO_BAI": 1
+    }
+   }
+  }
+ },
+ "kho_tren_may_705_dev": {
+  "luat": {
+   "SUPPORTED": {
+    "SUPPORTED": 157,
+    "NEI": 69,
+    "KHONG_CO_BAI": 19
+   },
+   "REFUTED": {
+    "SUPPORTED": 27,
+    "REFUTED": 37,
+    "NEI": 147,
+    "KHONG_CO_BAI": 20
+   },
+   "NEI": {
+    "SUPPORTED": 11,
+    "NEI": 172,
+    "KHONG_CO_BAI": 46
+   }
+  },
+  "ghi_chu": "Dùng để chọn luật, không phải bộ kiểm tra độc lập. Nhãn ViFactCheck."
+ },
+ "chi_muc": {
+  "so_bai": 1784474,
+  "so_bao": 8,
+  "tu": "2023-10-05",
+  "den": "2026-12-25"
+ },
+ "gioi_han": "Tiêu đề gần nguyên văn với bài đã có trong chỉ mục nên dễ hơn câu người dùng tự nghĩ. Câu đúng sai do script tạo hoặc do người làm tự viết, không có người gán độc lập."
+}

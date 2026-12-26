@@ -1,0 +1,53 @@
+{
+ "ma": "H-29",
+ "chot": "2026-12-25. Bản luật đầu chấm trên bộ tiêu đề 11-12/2026 rồi bị sửa vì sai trên câu tự viết. Bản luật này khóa trước khi chấm bộ xác nhận mới.",
+ "luat": {
+  "lien_quan_toi_thieu_de_hien": 0.55,
+  "lien_quan_de_ket_luan": 0.75,
+  "diem_trung_binh_de_bac_bo": 0.9,
+  "phobert_bac_bo_chan_ung_ho": 0.9,
+  "ten_rieng_vang_toi_da": 0.34,
+  "phan_con_lai_khi_khac_ten": 0.95,
+  "khac_ngay_thang_nam": "không kết luận",
+  "doan_la_cau_hoi": "không kết luận",
+  "so_bai_moi_cau": 6,
+  "so_nguon_moi_cau": 3
+ },
+ "mo_hinh": [
+  "M09 PhoBERT-base",
+  "mDeBERTa-v3-base-mnli-xnli, người đọc thứ hai"
+ ],
+ "bo_chinh": {
+  "tieu_de": {
+   "ngay_dang": "2026-09-01 đến 2026-10-31",
+   "hat_giong": 101,
+   "so": 93
+  },
+  "dev_vifactcheck": 705,
+  "cau_tu_viet": "nửa chinh, 30 câu"
+ },
+ "bo_xac_nhan": {
+  "tieu_de": {
+   "ngay_dang": "2026-06-01 đến 2026-08-31",
+   "hat_giong": 303,
+   "bao": "trừ Dân trí vì không kết nối được lúc lấy mẫu"
+  },
+  "cau_tu_viet": "nửa xac_nhan, 30 câu"
+ },
+ "cau": {
+  "dung": "Tiêu đề nguyên văn của bài báo có con số",
+  "sai_so": "Đổi một con số trong tiêu đề",
+  "sai_ten": "Đổi một địa danh",
+  "sai_nghia": "Đảo động từ chính"
+ },
+ "tinh_huong": {
+  "moi_bao": "Được đọc mọi báo, kể cả bài gốc. Gần với lúc người dùng nhập tin.",
+  "bao_khac": "Cấm mọi bài của báo đã đăng tiêu đề."
+ },
+ "gioi_han": "Câu đúng sai do script tạo, không do người gán. Tiêu đề đúng được coi là đúng theo báo, không kiểm ngoài đời. Câu tự viết của người dùng khó hơn tiêu đề.",
+ "bo_da_dung_cho_ban_luat_dau": {
+  "ngay_dang": "2026-11-01 đến 2026-12-24",
+  "hat_giong": 202,
+  "so": 69
+ }
+}

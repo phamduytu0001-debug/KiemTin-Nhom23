@@ -1,0 +1,83 @@
+{
+  "source": "World Bank, World Development Indicators",
+  "attribution": "World Bank and original data providers, via World Development Indicators. See each series for the contributing agencies. Selection, Vietnamese wording and rounding by Nhóm 23. Not endorsed by the World Bank.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "updated": "2026-12-16",
+  "accessed": "2026-12-21",
+  "country": "VNM",
+  "api": "https://api.worldbank.org/v2/country/VNM/indicator/{code}?format=json&date=2019:2024",
+  "years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "series": {
+    "SP.POP.TOTL": [
+      97173776,
+      98079191,
+      98935098,
+      99680655,
+      100352192,
+      100987686
+    ],
+    "NY.GDP.MKTP.KD.ZG": [
+      7.35926270105006,
+      2.86541320912272,
+      2.55372852648131,
+      8.53750041218142,
+      4.97865959483225,
+      7.03955197123018
+    ],
+    "FP.CPI.TOTL.ZG": [
+      2.79582367452243,
+      3.22093436652514,
+      1.83471554810461,
+      3.15650749963111,
+      3.25289282667662,
+      3.62109273885843
+    ],
+    "SP.DYN.LE00.IN": [
+      74.211,
+      75.383,
+      74.145,
+      74.502,
+      74.588,
+      74.736
+    ],
+    "NY.GDP.MKTP.CD": [
+      334365270496.667,
+      346615738537.796,
+      366474752771.009,
+      413445230668.578,
+      433805036898.465,
+      476324572783.807
+    ],
+    "SP.URB.TOTL.IN.ZS": [
+      34.6239134999511,
+      35.5706676299742,
+      36.6540656426603,
+      37.5478515625,
+      38.1298904418945,
+      38.4900703430176
+    ],
+    "SP.POP.GROW": [
+      0.968366698803348,
+      0.927434295850725,
+      0.868883560805873,
+      0.750756665157789,
+      0.671429250652247,
+      0.631267006487247
+    ],
+    "AG.LND.TOTL.K2": [
+      313429,
+      313429,
+      313429,
+      313429,
+      313429,
+      313429
+    ]
+  }
+}

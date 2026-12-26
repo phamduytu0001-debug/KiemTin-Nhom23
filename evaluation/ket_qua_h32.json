@@ -1,0 +1,134 @@
+{
+ "ma": "H-32",
+ "ngay": "2026-12-26",
+ "ban_kiem": {
+  "vong_1": "7fed70a",
+  "vong_2": "fdc9046",
+  "vong_3": "793287e",
+  "nghiem_thu_1": "3be145b",
+  "vong_4": "7c0a661",
+  "nghiem_thu_2": "a522903",
+  "nghiem_thu_3": "f29c460",
+  "ban_cuoi": "f83e881"
+ },
+ "y_nghia": "Câu do agent kiểm thử tự viết, tự đặt đáp án và khóa trước khi chạy. Chọn theo rủi ro, không đại diện, không gộp với H31. Đúng kỳ vọng gồm cả câu cần từ chối kết luận.",
+ "cau_moi": {
+  "vong_2": {
+   "muc": 100,
+   "dung": 73,
+   "khong_ket_luan": 27,
+   "sai_nghia": 0,
+   "sha256": "a197f6c866eff16f7756a347a0092066613149a9242f3fe688f9979baef4149e"
+  },
+  "vong_3": {
+   "muc": 44,
+   "dung": 37,
+   "khong_ket_luan": 1,
+   "sai_nghia": 6,
+   "sha256": "1397ddc12ce8403bb9c732d514c50f7b1d9d14a4956ed5d3d41c68544b504610"
+  },
+  "nghiem_thu_1": {
+   "muc": 28,
+   "dung": 19,
+   "khong_ket_luan": 8,
+   "sai_nghia": 1
+  },
+  "vong_4_truc_tuyen": {
+   "muc": 25,
+   "dung": 7,
+   "khong_ket_luan": 17,
+   "sai_nghia": 1
+  },
+  "nghiem_thu_2": {
+   "muc": 50,
+   "dung": 32,
+   "khong_ket_luan": 16,
+   "sai_nghia": 2
+  },
+  "nghiem_thu_3": {
+   "muc": 30,
+   "dung": 13,
+   "khong_ket_luan": 15,
+   "sai_nghia": 2
+  }
+ },
+ "hoi_quy_ban_cuoi": {
+  "kiem_thu_m03": {
+   "dat": 619,
+   "tong": 619
+  },
+  "bo_ca_qa": {
+   "dat": 275,
+   "tong": 276,
+   "truot": "Trái đất quay quanh Mặt trời."
+  },
+  "cau_vong_3_chay_lai": {
+   "dat": 42,
+   "tong": 44
+  },
+  "phat_trien_705_da_xem": {
+   "ket_luan": 235,
+   "dung": 221,
+   "sai": 14,
+   "ung_ho_sai": 13,
+   "H31": {
+    "ket_luan": 241,
+    "dung": 227,
+    "sai": 14,
+    "ung_ho_sai": 13
+   }
+  },
+  "vong_4_truc_tuyen_chay_lai": {
+   "muc": 25,
+   "dung": 8,
+   "khong_ket_luan": 17,
+   "sai_nghia": 0
+  },
+  "nghiem_thu_2_chay_lai": {
+   "muc": 50,
+   "dung": 32,
+   "khong_ket_luan": 18,
+   "sai_nghia": 0
+  },
+  "nghiem_thu_3_chay_lai": {
+   "muc": 30,
+   "dung": 13,
+   "khong_ket_luan": 17,
+   "sai_nghia": 0
+  }
+ },
+ "so_do_lon": {
+  "so_cap": 168,
+  "so_cau": 336,
+  "PhoBERT": {
+   "cap_cung_nhan": 168,
+   "cau_trai_phep_tinh": 168
+  },
+  "mDeBERTa_doc_chinh": {
+   "cap_cung_nhan": 157,
+   "cau_trai_phep_tinh": 167
+  }
+ },
+ "hai_nguon_thong_ke": {
+  "so_cua_cuc_thong_ke": 39,
+  "luat_cu_bac_bo": 32,
+  "luat_moi_ung_ho": 39,
+  "ghi_chu": "Chọn để lập bảng, không phải mẫu ngẫu nhiên."
+ },
+ "cap_gia_lap_vong_4": {
+  "truoc_khi_sua": {
+   "muc": 85,
+   "dung": 52,
+   "khong_ket_luan": 16,
+   "sai_nghia": 17
+  },
+  "ban_cuoi": {
+   "muc": 85,
+   "dung": 66,
+   "khong_ket_luan": 15,
+   "sai_nghia": 4
+  },
+  "ghi_chu": "Cặp do agent kiểm thử viết, giả định độ liên quan 0,8. Số sau là hồi quy."
+ },
+ "ghi_chu_ban_cuoi": "Bản cuối sửa thêm hai lỗi của nghiệm thu lần ba nên chỉ có số hồi quy, chưa có bộ câu mới riêng."
+}

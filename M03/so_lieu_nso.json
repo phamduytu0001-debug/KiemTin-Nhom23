@@ -1,0 +1,399 @@
+{
+ "publisher": "Cục Thống kê (nso.gov.vn)",
+ "read_on": "2026-12-26",
+ "sources": {
+  "2019": {
+   "title": "Thông cáo kinh tế - xã hội năm 2019",
+   "url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/12/thong-cao-bao-chi-ve-tinh-hinh-kinh-te-xa-hoi-quy-iv-va-nam-2019/"
+  },
+  "2019en": {
+   "title": "Socio-economic situation 2019",
+   "url": "https://www.nso.gov.vn/en/data-and-statistics/2020/01/socio-economic-situation-in-the-fourth-quarter-and-the-whole-year-2019/"
+  },
+  "TDT": {
+   "title": "Kết quả Tổng điều tra dân số và nhà ở 2019",
+   "url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/12/thong-cao-bao-chi-ket-qua-tong-dieu-tra-dan-so-va-nha-o-nam-2019/"
+  },
+  "2020en": {
+   "title": "Socio-economic situation 2020",
+   "url": "https://www.nso.gov.vn/en/data-and-statistics/2021/01/socio-economic-situation-in-the-fourth-quarter-and-the-whole-year-2020/"
+  },
+  "GIA2020": {
+   "title": "Thông cáo giá năm 2020",
+   "url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/12/thong-cao-bao-chi-ve-tinh-hinh-gia-thang-12-quy-iv-va-nam-2020/"
+  },
+  "2021en": {
+   "title": "Socio-economic situation 2021",
+   "url": "https://www.nso.gov.vn/en/data-and-statistics/2022/01/socio-economic-situation-in-the-fourth-quarter-and-2021/"
+  },
+  "2022": {
+   "title": "Thông cáo kinh tế - xã hội năm 2022",
+   "url": "https://www.nso.gov.vn/tin-tuc-thong-ke/2022/12/thong-cao-bao-chi-ve-tinh-hinh-kinh-te-xa-hoi-quy-iv-va-nam-2022/"
+  },
+  "2022en": {
+   "title": "Socio-economic situation 2022",
+   "url": "https://www.nso.gov.vn/en/data-and-statistics/2023/01/socio-economic-situation-in-the-fourth-quarter-and-2022/"
+  },
+  "2023": {
+   "title": "Thông cáo kinh tế - xã hội năm 2023",
+   "url": "https://www.nso.gov.vn/tin-tuc-thong-ke/2023/12/thong-cao-bao-chi-ve-tinh-hinh-kinh-te-xa-hoi-quy-iv-va-nam-2023/"
+  },
+  "2024": {
+   "title": "Báo cáo kinh tế - xã hội năm 2024",
+   "url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2025/01/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-iv-va-nam-2024/"
+  }
+ },
+ "rows": [
+  {
+   "code": "SP.POP.TOTL",
+   "year": 2019,
+   "value": "96.48",
+   "unit": "triệu người",
+   "source": "2019",
+   "note": "dân số trung bình, ước tính cuối năm",
+   "current": true
+  },
+  {
+   "code": "SP.POP.TOTL",
+   "year": 2019,
+   "value": "96.208984",
+   "unit": "triệu người",
+   "source": "TDT",
+   "note": "Tổng điều tra ngày 1/4/2019",
+   "current": false
+  },
+  {
+   "code": "SP.POP.TOTL",
+   "year": 2020,
+   "value": "97.58",
+   "unit": "triệu người",
+   "source": "2020en",
+   "note": "dân số trung bình, ước tính cuối năm",
+   "current": true
+  },
+  {
+   "code": "SP.POP.TOTL",
+   "year": 2021,
+   "value": "98.51",
+   "unit": "triệu người",
+   "source": "2021en",
+   "note": "dân số trung bình, ước tính cuối năm",
+   "current": true
+  },
+  {
+   "code": "SP.POP.TOTL",
+   "year": 2022,
+   "value": "99.46",
+   "unit": "triệu người",
+   "source": "2022",
+   "note": "dân số trung bình, ước tính cuối năm",
+   "current": true
+  },
+  {
+   "code": "SP.POP.TOTL",
+   "year": 2023,
+   "value": "100.3",
+   "unit": "triệu người",
+   "source": "2023",
+   "note": "dân số trung bình, ước tính cuối năm",
+   "current": true
+  },
+  {
+   "code": "SP.POP.TOTL",
+   "year": 2024,
+   "value": "101.3",
+   "unit": "triệu người",
+   "source": "2024",
+   "note": "dân số trung bình, ước tính cuối năm",
+   "current": true
+  },
+  {
+   "code": "SP.POP.GROW",
+   "year": 2020,
+   "value": "1.14",
+   "unit": "%",
+   "source": "2020en",
+   "note": "",
+   "current": true
+  },
+  {
+   "code": "SP.POP.GROW",
+   "year": 2022,
+   "value": "0.97",
+   "unit": "%",
+   "source": "2022",
+   "note": "",
+   "current": true
+  },
+  {
+   "code": "SP.POP.GROW",
+   "year": 2023,
+   "value": "0.84",
+   "unit": "%",
+   "source": "2023",
+   "note": "",
+   "current": true
+  },
+  {
+   "code": "SP.POP.GROW",
+   "year": 2024,
+   "value": "1.03",
+   "unit": "%",
+   "source": "2024",
+   "note": "",
+   "current": true
+  },
+  {
+   "code": "SP.URB.TOTL.IN.ZS",
+   "year": 2019,
+   "value": "34.7",
+   "unit": "%",
+   "source": "2019",
+   "note": "ước tính cuối năm",
+   "current": true
+  },
+  {
+   "code": "SP.URB.TOTL.IN.ZS",
+   "year": 2019,
+   "value": "34.4",
+   "unit": "%",
+   "source": "TDT",
+   "note": "Tổng điều tra ngày 1/4/2019",
+   "current": false
+  },
+  {
+   "code": "SP.URB.TOTL.IN.ZS",
+   "year": 2020,
+   "value": "36.8",
+   "unit": "%",
+   "source": "2020en",
+   "note": "",
+   "current": true
+  },
+  {
+   "code": "SP.URB.TOTL.IN.ZS",
+   "year": 2022,
+   "value": "37.3",
+   "unit": "%",
+   "source": "2022",
+   "note": "",
+   "current": true
+  },
+  {
+   "code": "SP.URB.TOTL.IN.ZS",
+   "year": 2023,
+   "value": "38.1",
+   "unit": "%",
+   "source": "2023",
+   "note": "",
+   "current": true
+  },
+  {
+   "code": "SP.DYN.LE00.IN",
+   "year": 2019,
+   "value": "73.6",
+   "unit": "tuổi",
+   "source": "TDT",
+   "note": "Tổng điều tra ngày 1/4/2019",
+   "current": true
+  },
+  {
+   "code": "SP.DYN.LE00.IN",
+   "year": 2022,
+   "value": "73.6",
+   "unit": "tuổi",
+   "source": "2022",
+   "note": "",
+   "current": true
+  },
+  {
+   "code": "SP.DYN.LE00.IN",
+   "year": 2023,
+   "value": "73.7",
+   "unit": "tuổi",
+   "source": "2023",
+   "note": "",
+   "current": true
+  },
+  {
+   "code": "FP.CPI.TOTL.ZG",
+   "year": 2019,
+   "value": "2.79",
+   "unit": "%",
+   "source": "2019en",
+   "note": "",
+   "current": true
+  },
+  {
+   "code": "FP.CPI.TOTL.ZG",
+   "year": 2020,
+   "value": "3.23",
+   "unit": "%",
+   "source": "GIA2020",
+   "note": "",
+   "current": true
+  },
+  {
+   "code": "FP.CPI.TOTL.ZG",
+   "year": 2021,
+   "value": "1.84",
+   "unit": "%",
+   "source": "2021en",
+   "note": "",
+   "current": true
+  },
+  {
+   "code": "FP.CPI.TOTL.ZG",
+   "year": 2022,
+   "value": "3.15",
+   "unit": "%",
+   "source": "2022",
+   "note": "",
+   "current": true
+  },
+  {
+   "code": "FP.CPI.TOTL.ZG",
+   "year": 2023,
+   "value": "3.25",
+   "unit": "%",
+   "source": "2023",
+   "note": "",
+   "current": true
+  },
+  {
+   "code": "FP.CPI.TOTL.ZG",
+   "year": 2024,
+   "value": "3.63",
+   "unit": "%",
+   "source": "2024",
+   "note": "",
+   "current": true
+  },
+  {
+   "code": "NY.GDP.MKTP.KD.ZG",
+   "year": 2019,
+   "value": "7.36",
+   "unit": "%",
+   "source": "2024",
+   "note": "số đã điều chỉnh, công bố đầu năm 2025",
+   "current": true
+  },
+  {
+   "code": "NY.GDP.MKTP.KD.ZG",
+   "year": 2019,
+   "value": "7.02",
+   "unit": "%",
+   "source": "2019",
+   "note": "ước tính công bố cuối năm, sau đó được điều chỉnh",
+   "current": false
+  },
+  {
+   "code": "NY.GDP.MKTP.KD.ZG",
+   "year": 2020,
+   "value": "2.87",
+   "unit": "%",
+   "source": "2024",
+   "note": "số đã điều chỉnh, công bố đầu năm 2025",
+   "current": true
+  },
+  {
+   "code": "NY.GDP.MKTP.KD.ZG",
+   "year": 2020,
+   "value": "2.91",
+   "unit": "%",
+   "source": "2020en",
+   "note": "ước tính công bố cuối năm, sau đó được điều chỉnh",
+   "current": false
+  },
+  {
+   "code": "NY.GDP.MKTP.KD.ZG",
+   "year": 2021,
+   "value": "2.55",
+   "unit": "%",
+   "source": "2024",
+   "note": "số đã điều chỉnh, công bố đầu năm 2025",
+   "current": true
+  },
+  {
+   "code": "NY.GDP.MKTP.KD.ZG",
+   "year": 2021,
+   "value": "2.58",
+   "unit": "%",
+   "source": "2021en",
+   "note": "ước tính công bố cuối năm, sau đó được điều chỉnh",
+   "current": false
+  },
+  {
+   "code": "NY.GDP.MKTP.KD.ZG",
+   "year": 2022,
+   "value": "8.54",
+   "unit": "%",
+   "source": "2024",
+   "note": "số đã điều chỉnh, công bố đầu năm 2025",
+   "current": true
+  },
+  {
+   "code": "NY.GDP.MKTP.KD.ZG",
+   "year": 2022,
+   "value": "8.02",
+   "unit": "%",
+   "source": "2022",
+   "note": "ước tính công bố cuối năm, sau đó được điều chỉnh",
+   "current": false
+  },
+  {
+   "code": "NY.GDP.MKTP.KD.ZG",
+   "year": 2023,
+   "value": "5.07",
+   "unit": "%",
+   "source": "2024",
+   "note": "số đã điều chỉnh, công bố đầu năm 2025",
+   "current": true
+  },
+  {
+   "code": "NY.GDP.MKTP.KD.ZG",
+   "year": 2023,
+   "value": "5.05",
+   "unit": "%",
+   "source": "2023",
+   "note": "ước tính công bố cuối năm, sau đó được điều chỉnh",
+   "current": false
+  },
+  {
+   "code": "NY.GDP.MKTP.KD.ZG",
+   "year": 2024,
+   "value": "7.09",
+   "unit": "%",
+   "source": "2024",
+   "note": "ước tính công bố đầu năm 2025",
+   "current": true
+  },
+  {
+   "code": "NY.GDP.MKTP.CD",
+   "year": 2022,
+   "value": "409",
+   "unit": "tỷ USD",
+   "source": "2022en",
+   "note": "",
+   "current": true
+  },
+  {
+   "code": "NY.GDP.MKTP.CD",
+   "year": 2023,
+   "value": "430",
+   "unit": "tỷ USD",
+   "source": "2023",
+   "note": "",
+   "current": true
+  },
+  {
+   "code": "NY.GDP.MKTP.CD",
+   "year": 2024,
+   "value": "476.3",
+   "unit": "tỷ USD",
+   "source": "2024",
+   "note": "",
+   "current": true
+  }
+ ]
+}
